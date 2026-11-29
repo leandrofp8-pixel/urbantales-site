@@ -1,0 +1,89 @@
+{
+ "slug": "chicago-cultural-center",
+ "format": "A",
+ "landmark": "Chicago Cultural Center (skip: Cloud Gate / the Bean, about 300 m walk)",
+ "city": "Chicago",
+ "hook_type": "dilemma",
+ "story": "After the 1871 fire, British donors sent about 8,000 books to replace a library Chicago had never had; the first public library opened in 1873 inside an old iron water tank, and in 1897 the books got a palace with glass domes, today's free Chicago Cultural Center.",
+ "sources": [
+  "https://interactive.wttw.com/node/30371",
+  "https://www.chipublib.org/cpl-history/water-tank-book-room",
+  "https://en.wikipedia.org/wiki/Chicago_Public_Library",
+  "https://www.chicago.gov/city/en/depts/dca/supp_info/peoples_palace.html",
+  "https://www.chicago.gov/city/en/depts/dca/supp_info/pbh.html (largest Tiffany glass dome)",
+  "https://www.chicago.gov/city/en/depts/dca/supp_info/gar.html (G.A.R. dome, 40 ft, Healy & Millet)",
+  "https://chicago.gov/city/en/depts/dca/supp_info/ccc.html (free admission, daily 10-17)",
+  "https://chicago.suntimes.com/entertainment-and-culture/2025/01/29/chicago-cultural-center-tiffany-dome-mosaics-renovation-project-preston-bradley-hall",
+  "https://www.latlong.net/place/cloud-gate-chicago-il-usa-33049.html + https://www.wikiwand.com/en/Chicago_Cultural_Center (coordinates: ~195 m straight line, ~300 m on foot via Washington St crossing)",
+  "https://www.chicago.gov/content/dam/city/depts/dca/MillenniumPark/tours/selfguidedpublicarttour.pdf (route: exit the park, cross Michigan Ave at Washington)"
+ ],
+ "week": "2026-W49",
+ "created": "2026-11-29T10:28",
+ "media_sha": "898e4c934a7d9eba46b873e2ae14c222c5609fc7",
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/898e4c934a7d9eba46b873e2ae14c222c5609fc7/reels/chicago-cultural-center-es.mp4",
+  "caption": "Todos hacen fila en el Bean. ¿Cambiarlo por una biblioteca: acierto o error? 👇\n\nTras el gran incendio de 1871, donantes británicos enviaron unos 8.000 libros creyendo que reponían una biblioteca quemada, pero Chicago no tenía biblioteca pública: la primera abrió en 1873 dentro de un viejo tanque de agua de hierro. En 1897 esos libros estrenaron palacio, hoy el Centro Cultural de Chicago, con la cúpula Tiffany más grande del mundo.\n\nCada monumento tiene una historia así. Urban Tales te la cuenta mientras caminas.\n.\n.\n.\n#Chicago #ChicagoCulturalCenter #CloudGate #viajes #historia",
+  "dm": "La colecta de libros la organizó en Gran Bretaña el parlamentario Thomas Hughes, y la propia reina Victoria envió un libro con su firma. El edificio tiene además una segunda cúpula de vidrio, en la rotonda del G.A.R.: mide unos 12 metros de diámetro, más que la de Tiffany."
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/898e4c934a7d9eba46b873e2ae14c222c5609fc7/reels/chicago-cultural-center-en.mp4",
+  "caption": "Everyone queues at the Bean. Skipping it for a library: smart or a mistake? 👇\n\nAfter the Great Chicago Fire of 1871, British donors sent about 8,000 books, believing they were replacing a library that had burned. Chicago had no public library yet: the first one opened in 1873 inside an old iron water tank. In 1897 the books got a palace, now the Chicago Cultural Center, home to the largest Tiffany glass dome in the world.\n\nEvery landmark has a story like this. Urban Tales plays them as you walk past.\n.\n.\n.\n#Chicago #ChicagoCulturalCenter #CloudGate #travel #history",
+  "dm": "The book drive was organised in Britain by MP Thomas Hughes, and Queen Victoria herself sent a book bearing her signature. The building also has a second glass dome, in the G.A.R. rotunda: 40 feet across, bigger than the Tiffany one."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-5926471.mp4",
+   "url": "https://www.pexels.com/video/the-stain-glass-dome-of-chicago-cultural-center-5926471/",
+   "author": "Adam Fackelman",
+   "w": 1280,
+   "h": 720,
+   "dur": 22,
+   "query": "Chicago Cultural Center"
+  },
+  {
+   "file": "pexels-37410308.mp4",
+   "url": "https://www.pexels.com/video/majestic-interior-with-historical-architecture-37410308/",
+   "author": "Airam Dato-on",
+   "w": 1280,
+   "h": 720,
+   "dur": 24,
+   "query": "Chicago Cultural Center"
+  },
+  {
+   "file": "pexels-5926472.mp4",
+   "url": "https://www.pexels.com/video/a-low-angle-shot-of-a-glass-dome-5926472/",
+   "author": "Adam Fackelman",
+   "w": 1280,
+   "h": 720,
+   "dur": 12,
+   "query": "Tiffany dome Chicago"
+  },
+  {
+   "file": "pexels-37410227.mp4",
+   "url": "https://www.pexels.com/video/vibrant-day-at-chicago-s-cloud-gate-37410227/",
+   "author": "Airam Dato-on",
+   "w": 720,
+   "h": 1080,
+   "dur": 9,
+   "query": "Cloud Gate Chicago"
+  },
+  {
+   "file": "pexels-37410221.mp4",
+   "url": "https://www.pexels.com/video/cloud-gate-at-millennium-park-chicago-37410221/",
+   "author": "Airam Dato-on",
+   "w": 720,
+   "h": 1080,
+   "dur": 17,
+   "query": "Cloud Gate morning empty"
+  },
+  {
+   "file": "pexels-11795083.mp4",
+   "url": "https://www.pexels.com/video/skyscrapers-in-chicago-11795083/",
+   "author": "CityXcape",
+   "w": 1280,
+   "h": 720,
+   "dur": 42,
+   "query": "Michigan Avenue Chicago"
+  }
+ ]
+}

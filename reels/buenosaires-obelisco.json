@@ -1,0 +1,106 @@
+{
+ "slug": "buenosaires-obelisco",
+ "format": "B",
+ "landmark": "Obelisco de Buenos Aires",
+ "city": "Buenos Aires",
+ "hook_type": "own_story",
+ "story": "Built in just 31 days in 1936; its stone slabs began falling off in 1938, and in June 1939 the city council passed an ordinance to demolish it that was never carried out. Today it is where the city celebrates.",
+ "sources": [
+  "https://turismo.buenosaires.gob.ar/es/otros-establecimientos/obelisco",
+  "https://buenosaires.gob.ar/plaza-de-la-republica/historia-del-obelisco",
+  "https://sacyr.com/-/los-secretos-del-obelisco-de-buenos-aires",
+  "https://billiken.lat/mi-pais/obelisco-de-buenos-aires-el-gigante-de-hormigon-que-se-convirtio-en-un-icono-mundial/",
+  "https://www.canal26.com/historia/2026/05/23/el-obelisco-estuvo-a-diez-dias-de-ser-demolido-en-1939-el-rechazo-estetico-de-los-portenos-y-que-lo-freno/",
+  "https://en.wikipedia.org/wiki/Obelisco_de_Buenos_Aires",
+  "https://www.ellitoral.com/nacionales/obelisco-dentro-descubriendo-secretos-simbolo-argentina_0_NEKtuNTIgk.html (DM: 206-step ladder)",
+  "https://turismo.buenosaires.gob.ar/es/article/mirador-obelisco (DM: lift and top windows, open since 2025)",
+  "https://www.lanacion.com.ar/sociedad/ascensor-interno-y-mirador-asi-sera-la-obra-que-permitira-subir-hasta-la-punta-del-obelisco-nid31072024/ (DM)"
+ ],
+ "week": "2026-W49",
+ "created": "2026-11-29T10:28",
+ "media_sha": "898e4c934a7d9eba46b873e2ae14c222c5609fc7",
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/898e4c934a7d9eba46b873e2ae14c222c5609fc7/reels/buenosaires-obelisco-es.mp4",
+  "caption": "Lo levantaron en 31 días. ¿Lo adivinaste antes del final? Cuéntanos 👇\n\nEl Obelisco se inauguró en mayo de 1936 para los 400 años de la primera fundación de Buenos Aires, y se construyó en solo 31 días. En junio de 1939 el Concejo Deliberante sancionó una ordenanza para demolerlo, pero nunca se cumplió. Hoy es donde la ciudad sale a festejar.\n\nCada monumento tiene una historia así. Urban Tales te la cuenta mientras caminas.\n.\n.\n.\n#BuenosAires #Obelisco #Argentina #viajes #historia",
+  "dm": "Hasta hace poco, la única forma de llegar a la punta era una escalera marinera de 206 escalones en siete tramos, estrecha y a oscuras. Desde 2025 un pequeño ascensor sube hasta cuatro visitantes casi hasta arriba, y en la cima cuatro ventanas miran hacia los cuatro puntos cardinales de la ciudad."
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/898e4c934a7d9eba46b873e2ae14c222c5609fc7/reels/buenosaires-obelisco-en.mp4",
+  "caption": "They built it in 31 days. Did you guess it before the end? Tell us 👇\n\nThe Obelisco opened in May 1936 for the 400th anniversary of the first founding of Buenos Aires, and it went up in just 31 days. In June 1939 the city council passed an ordinance to demolish it, but it was never carried out. Today it is where the city comes out to celebrate.\n\nEvery landmark has a story like this. Urban Tales plays them as you walk past.\n.\n.\n.\n#BuenosAires #Obelisco #Argentina #travel #history",
+  "dm": "Until recently, the only way to the tip was a narrow, dark ladder of 206 steps in seven flights. Since 2025 a small lift carries up to four visitors most of the way, and at the top four windows look out toward the four points of the compass over the city."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-31463613.mp4",
+   "url": "https://www.pexels.com/video/urban-life-at-buenos-aires-obelisk-31463613/",
+   "author": "Aleksandr Fedorov",
+   "w": 720,
+   "h": 1280,
+   "dur": 8,
+   "query": "Obelisco Buenos Aires"
+  },
+  {
+   "file": "pexels-4762114.mp4",
+   "url": "https://www.pexels.com/video/drone-footage-of-traffic-in-the-city-s-intersecting-road-4762114/",
+   "author": "Juan Manuel Ferraro",
+   "w": 1280,
+   "h": 720,
+   "dur": 30,
+   "query": "Obelisco Buenos Aires"
+  },
+  {
+   "file": "pexels-4762116.mp4",
+   "url": "https://www.pexels.com/video/the-downtown-area-of-buenos-aires-argentina-4762116/",
+   "author": "Juan Manuel Ferraro",
+   "w": 1280,
+   "h": 720,
+   "dur": 59,
+   "query": "Avenida 9 de Julio"
+  },
+  {
+   "file": "pexels-35137052.mp4",
+   "url": "https://www.pexels.com/video/argentina-world-cup-victory-celebration-2022-35137052/",
+   "author": "Martin Sanchez",
+   "w": 1280,
+   "h": 720,
+   "dur": 20,
+   "query": "Avenida 9 de Julio"
+  },
+  {
+   "file": "pexels-36490871.mp4",
+   "url": "https://www.pexels.com/video/nighttime-view-of-paseo-de-la-reforma-mexico-city-36490871/",
+   "author": "Israyosoy S.",
+   "w": 720,
+   "h": 1280,
+   "dur": 15,
+   "query": "Avenida 9 de Julio"
+  },
+  {
+   "file": "pexels-19909623.mp4",
+   "url": "https://www.pexels.com/video/buenos-aires-aerial-19909623/",
+   "author": "Aaron Hairston",
+   "w": 1280,
+   "h": 720,
+   "dur": 49,
+   "query": "Buenos Aires street aerial"
+  },
+  {
+   "file": "pexels-4762119.mp4",
+   "url": "https://www.pexels.com/video/drone-footage-of-a-city-traffic-4762119/",
+   "author": "Juan Manuel Ferraro",
+   "w": 1280,
+   "h": 720,
+   "dur": 32,
+   "query": "Buenos Aires street aerial"
+  },
+  {
+   "file": "pexels-4762118.mp4",
+   "url": "https://www.pexels.com/video/drone-footage-of-a-road-network-4762118/",
+   "author": "Juan Manuel Ferraro",
+   "w": 1280,
+   "h": 720,
+   "dur": 55,
+   "query": "Buenos Aires street aerial"
+  }
+ ]
+}
