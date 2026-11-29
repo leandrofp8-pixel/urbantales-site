@@ -1,0 +1,88 @@
+{
+ "slug": "paris-sacre-coeur",
+ "format": "C",
+ "landmark": "Sacré-Cœur (Basilique du Sacré-Cœur de Montmartre)",
+ "city": "Paris",
+ "hook_type": "pick_one",
+ "story": "Tip: the basilica opens at 6:30, the Square Louise-Michel garden at 8 on weekdays (9 at weekends), and queues come between 10:30 and 17:00. Story: its Château-Landon stone releases calcite in the rain, so the basilica keeps getting whiter.",
+ "sources": [
+  "https://www.sortiraparis.com/en/lieux/52352-sacre-coeur (hours 6:30-22:30)",
+  "https://www.sortiraparis.com/en/what-to-visit-in-paris/history-heritage/articles/330447-can-you-visit-the-sacre-coeur-without-waiting-in-line-yes-provided-you-respect-the-site (queues 10:30-17:00)",
+  "https://www.paris.fr/lieux/square-louise-michel-1762 (garden hours)",
+  "https://www.visitparisregion.com/fr/square-louise-michel",
+  "https://www.fodors.com/community/europe/montmartre-sacr-coeur-in-the-morning-or-the-evening-1716554/ (early morning quietest)",
+  "https://sortiraparis.com/en/what-to-visit-in-paris/history-heritage/articles/324954-did-you-know-sacre-coeur-cleans-itself-here-s-the-secret-to-its-whiteness",
+  "https://parissecret.com/en/why-the-sacre-coeur-is-whiter-and-whiter/",
+  "https://paccard.com/en/portfolio/la-savoyarde-la-plus-grosse-cloche-de-france/ (DM: bell)",
+  "https://www.sortiraparis.com/en/what-to-visit-in-paris/history-heritage/articles/212698-did-you-know-3-unusual-facts-about-sacre-coeur (DM: 28 horses)"
+ ],
+ "week": "2026-W49",
+ "created": "2026-11-29T10:28",
+ "media_sha": "898e4c934a7d9eba46b873e2ae14c222c5609fc7",
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/898e4c934a7d9eba46b873e2ae14c222c5609fc7/reels/paris-sacre-coeur-es.mp4",
+  "caption": "Sagrado Corazón a las 4 de la tarde o a las 8 de la mañana: ¿cuál eliges? 👇\n\nLa basílica abre todos los días a las 6:30, y el jardín de abajo, el Square Louise-Michel, a las 8 entre semana (9 los fines de semana). Las filas llegan entre las 10:30 y las 17. Su piedra de Château-Landon suelta calcita con la lluvia, y por eso la basílica se ve cada vez más blanca.\n\nCada monumento tiene una historia así. Urban Tales te la cuenta mientras caminas.\n.\n.\n.\n#París #SagradoCorazón #Montmartre #viajes #tipsdeviaje",
+  "dm": "Su gran campana, la Savoyarde, pesa casi 19 toneladas y sigue siendo la campana más grande de Francia. Llegó a París en 1895 desde Annecy, donde la fundieron, y hicieron falta 28 caballos para arrastrarla hasta la basílica."
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/898e4c934a7d9eba46b873e2ae14c222c5609fc7/reels/paris-sacre-coeur-en.mp4",
+  "caption": "Sacré-Cœur at 4 p.m. or at 8 a.m.: which one are you picking? 👇\n\nThe basilica opens every day at 6:30 a.m., and the garden below it, Square Louise-Michel, at 8 on weekdays (9 at weekends). The queues come between 10:30 and 5. Its Château-Landon stone releases calcite when it rains, which is why the basilica keeps getting whiter.\n\nEvery landmark has a story like this. Urban Tales plays them as you walk past.\n.\n.\n.\n#Paris #SacreCoeur #Montmartre #travel #traveltips",
+  "dm": "Its great bell, La Savoyarde, weighs almost 19 tonnes and is still the largest bell in France. It arrived in Paris in 1895 from Annecy, where it was cast, and it took a team of 28 horses to haul it to the basilica."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-29101999.mp4",
+   "url": "https://www.pexels.com/video/majestic-view-of-the-sacre-coeur-basilica-exterior-29101999/",
+   "author": "BAE  JUN",
+   "w": 720,
+   "h": 1280,
+   "dur": 4,
+   "query": "Sacre Coeur morning"
+  },
+  {
+   "file": "pexels-29101995.mp4",
+   "url": "https://www.pexels.com/video/peaceful-day-at-sacre-coeur-basilica-paris-29101995/",
+   "author": "BAE  JUN",
+   "w": 720,
+   "h": 1280,
+   "dur": 3,
+   "query": "Sacre Coeur morning"
+  },
+  {
+   "file": "pexels-32545651.mp4",
+   "url": "https://www.pexels.com/video/crowds-at-sacre-coeur-basilica-in-paris-32545651/",
+   "author": "Aniestla✨ ‎",
+   "w": 720,
+   "h": 1280,
+   "dur": 18,
+   "query": "Sacre Coeur morning"
+  },
+  {
+   "file": "pexels-16502624.mp4",
+   "url": "https://www.pexels.com/video/the-saint-pierre-carousel-and-the-basilica-of-the-sacred-heart-in-paris-france-16502624/",
+   "author": "BAE  JUN",
+   "w": 720,
+   "h": 1280,
+   "dur": 4,
+   "query": "Sacre Coeur morning"
+  },
+  {
+   "file": "pexels-35821474.mp4",
+   "url": "https://www.pexels.com/video/stunning-view-of-sacre-coeur-basilica-in-paris-35821474/",
+   "author": "BAE  JUN",
+   "w": 720,
+   "h": 1280,
+   "dur": 5,
+   "query": "Sacre Coeur morning"
+  },
+  {
+   "file": "pexels-38605283.mp4",
+   "url": "https://www.pexels.com/video/sacre-coeur-basilica-in-paris-with-tourists-38605283/",
+   "author": "Efrem  Efre",
+   "w": 720,
+   "h": 1280,
+   "dur": 11,
+   "query": "Sacre Coeur stairs tourists"
+  }
+ ]
+}
