@@ -1,0 +1,156 @@
+{
+ "slug": "days-rio",
+ "landmark": "Rio · 3 days",
+ "city": "Rio de Janeiro",
+ "series": "days",
+ "hook_style": "wrong_order",
+ "hook_type": "pick_one",
+ "story": "Lapa and downtown (CCBB closed Tuesdays), the port with AquaRio at 9 a.m., then Copacabana to Arpoador Rock for the sunset applause.",
+ "sources": [
+  "https://www.quintoandar.com.br/guias/?p=483439",
+  "https://www.riotimesonline.com/rio-de-janeiro-daily-brief-for-tuesday-march-3-2026",
+  "https://www.aquariomarinhodorio.com.br/wp-content/uploads/2026/02/miniguia-acessibilidade-externo-final.pdf",
+  "https://sopacultural.com/?p=79273",
+  "https://brasilturis.com.br/2026/07/10/aquario-amplia-horario-visitacao-ferias-julho/",
+  "https://www.timeout.com/rio-de-janeiro/attractions/praia-do-arpoador",
+  "https://riomemorias.com.br/the-arpoador-rock/",
+  "https://riodejaneirobycariocas.com/arpoador-the-favorite-sunset-of-the-cariocas/"
+ ],
+ "week": "2026-12-02",
+ "created": "2026-12-03T05:28",
+ "media_sha": "2303a205e415aaeb99bb8c02485456330ae66587",
+ "ig_lang": "en",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=e01b1b60-f977-4db2-8e56-822ed0b7462d&lang=en",
+  "bundle": "e01b1b60-f977-4db2-8e56-822ed0b7462d",
+  "lang": "en"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/2303a205e415aaeb99bb8c02485456330ae66587/reels/days-rio-en.mp4",
+  "caption": "Most people see Rio in the wrong order. Sunset at Arpoador or at the Ruínas? 👇\n\nThree days that beat the crowds: the CCBB is closed on Tuesdays, AquaRio at 9 a.m. with your ticket bought online, and Arpoador Rock before sunset, when the crowd applauds.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#riodejaneiro #rioitinerary #braziltravel #traveltips #urbantales",
+  "dm": "Rio · 3 days\nDay 1: Selarón Steps → Lapa Arches → Metropolitan Cathedral → CCBB → Parque das Ruínas\nDay 2: AquaRio at 9 a.m. → Pedra do Sal → Rio Art Museum → Museum of Tomorrow\nDay 3: Copacabana Beach → Copacabana Fort → Tom Jobim Statue → Arpoador Rock at sunset\nTip: the CCBB is closed on Tuesdays, so don't make day 1 a Tuesday."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/2303a205e415aaeb99bb8c02485456330ae66587/reels/days-rio-es.mp4",
+  "caption": "La mayoría recorre Río en el orden equivocado. ¿Atardecer en Arpoador o en las Ruínas? 👇\n\nTres días para ganarle a las multitudes: el CCBB cierra los martes, el AquaRio a las 9 con el boleto comprado en línea y la Piedra del Arpoador antes del atardecer, cuando la gente aplaude.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#riodejaneiro #viajeabrasil #tipsdeviaje #itinerario #urbantales"
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-39865838.mp4",
+   "url": "https://www.pexels.com/video/scenic-view-of-rio-de-janeiro-harbor-area-39865838/",
+   "author": "Joaquim Pacheco",
+   "w": 1280,
+   "h": 720,
+   "dur": 17,
+   "query": "Museum of Tomorrow Rio"
+  },
+  {
+   "file": "pexels-37595365.mp4",
+   "url": "https://www.pexels.com/video/modern-architecture-at-niteroi-contemporary-museum-37595365/",
+   "author": "Marcelo Aut",
+   "w": 720,
+   "h": 1280,
+   "dur": 5,
+   "query": "Museum of Tomorrow Rio"
+  },
+  {
+   "file": "pexels-37595377.mp4",
+   "url": "https://www.pexels.com/video/sunset-view-of-rio-de-janeiro-waterfront-37595377/",
+   "author": "Marcelo Aut",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "Museum of Tomorrow Rio"
+  },
+  {
+   "file": "pexels-34232641.mp4",
+   "url": "https://www.pexels.com/video/vibrant-globe-display-at-rio-de-janeiro-museum-34232641/",
+   "author": "Luciana Scherbosky",
+   "w": 720,
+   "h": 1280,
+   "dur": 7,
+   "query": "Museum of Tomorrow Rio"
+  },
+  {
+   "file": "pexels-11652280.mp4",
+   "url": "https://www.pexels.com/video/clear-sky-over-rio-de-janeiro-11652280/",
+   "author": "João  Pavese",
+   "w": 1280,
+   "h": 720,
+   "dur": 28,
+   "query": "Copacabana beach"
+  },
+  {
+   "file": "pexels-13326453.mp4",
+   "url": "https://www.pexels.com/video/people-on-copacabana-13326453/",
+   "author": "Matheus De Moraes Gugelmim",
+   "w": 1280,
+   "h": 720,
+   "dur": 44,
+   "query": "Copacabana beach"
+  },
+  {
+   "file": "pexels-37595373.mp4",
+   "url": "https://www.pexels.com/video/scenic-view-of-ipanema-beach-rio-de-janeiro-37595373/",
+   "author": "Marcelo Aut",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "Copacabana beach"
+  },
+  {
+   "file": "pexels-37595351.mp4",
+   "url": "https://www.pexels.com/video/vibrant-ipanema-beach-scene-in-rio-37595351/",
+   "author": "Marcelo Aut",
+   "w": 720,
+   "h": 1280,
+   "dur": 6,
+   "query": "Arpoador Rio"
+  },
+  {
+   "file": "pexels-40868293.mp4",
+   "url": "https://www.pexels.com/video/stunning-aerial-view-of-rio-de-janeiro-40868293/",
+   "author": "Filipe Braggio",
+   "w": 1280,
+   "h": 720,
+   "dur": 49,
+   "query": "Rio de Janeiro aerial"
+  },
+  {
+   "file": "pexels-35933207.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-christ-the-redeemer-at-sunset-35933207/",
+   "author": "Carlos Leandro Ramos",
+   "w": 1280,
+   "h": 720,
+   "dur": 38,
+   "query": "Rio de Janeiro aerial"
+  },
+  {
+   "file": "pexels-37545353.mp4",
+   "url": "https://www.pexels.com/video/vibrant-street-market-in-rio-de-janeiro-37545353/",
+   "author": "João Pedro",
+   "w": 720,
+   "h": 1366,
+   "dur": 6,
+   "query": "Escadaria Selaron"
+  },
+  {
+   "file": "pexels-15222903.mp4",
+   "url": "https://www.pexels.com/video/buildings-on-mountain-15222903/",
+   "author": "Americo Vermelho",
+   "w": 1280,
+   "h": 720,
+   "dur": 43,
+   "query": "Santa Teresa Rio de Janeiro"
+  },
+  {
+   "file": "pexels-16960555.mp4",
+   "url": "https://www.pexels.com/video/centro-do-rio-de-janeiro-16960555/",
+   "author": "Rodrigo Tavares",
+   "w": 1280,
+   "h": 720,
+   "dur": 18,
+   "query": "Rio de Janeiro downtown centro"
+  }
+ ]
+}
