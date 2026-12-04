@@ -1,0 +1,139 @@
+{
+ "slug": "days-cusco",
+ "landmark": "Cusco · 3 days",
+ "city": "Cusco",
+ "series": "days",
+ "hook_style": "constraint",
+ "hook_type": "consensus",
+ "story": "The historic center to the Qorikancha (afternoon only on Sundays), the hills to Sacsayhuamán on the ten-day general tourist ticket, then Puka Pukara and Tambomachay side by side on the road to Pisac.",
+ "sources": [
+  "https://www.cuscoperu.com/en/travel/cusco/archaeological-centers/qoricancha/",
+  "https://www.viajeroscallejeros.com/lugares-que-visitar-en-cusco/",
+  "https://www.packing-up-the-pieces.com/cusco-tourist-ticket",
+  "https://www.fuiserviajante.com/peru/boleto-turistico-de-cusco/index.html",
+  "https://www.cuscoperu.com/en/useful-information/touristic-tickets/cusco-touristic-ticket",
+  "https://www.salkantaytrekking.com/blog/boleto-turistico-cusco-the-complete-guide/",
+  "https://atlasobscura.com/places/tambomachay",
+  "https://soleq.travel/qenqo-puka-pukara-tambomachay-cusco/",
+  "https://en.wikivoyage.org/wiki/Pisac"
+ ],
+ "week": "2026-12-02",
+ "created": "2026-12-03T05:28",
+ "media_sha": "2303a205e415aaeb99bb8c02485456330ae66587",
+ "ig_lang": "es",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=ce44b883-6cba-47a6-aa8b-259fb6ebff12&lang=es",
+  "bundle": "ce44b883-6cba-47a6-aa8b-259fb6ebff12",
+  "lang": "es"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/2303a205e415aaeb99bb8c02485456330ae66587/reels/days-cusco-en.mp4",
+  "caption": "Only 3 days in Cusco? Everyone rushes out of town. The city deserves all 3. Agree? 👇\n\nThree days that beat the crowds: Qorikancha only opens in the afternoon on Sundays, the general tourist ticket lasts ten days, and Puka Pukara and Tambomachay sit side by side on the road to Pisac.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#cusco #cuscoperu #perutravel #traveltips #urbantales"
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/2303a205e415aaeb99bb8c02485456330ae66587/reels/days-cusco-es.mp4",
+  "caption": "¿Solo 3 días en Cusco? Todos salen corriendo. La ciudad merece los 3. ¿De acuerdo? 👇\n\nTres días para ganarle a las multitudes: el Qorikancha los domingos solo abre por la tarde, el Boleto Turístico general dura diez días, y Puka Pukara y Tambomachay están uno junto al otro, camino a Pisac.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#cusco #cuscoperu #viajeaperu #tipsdeviaje #urbantales",
+  "dm": "Cusco · 3 días\nDía 1: Mercado de San Pedro → Arco de Santa Clara → Plaza de Armas → Catedral → Piedra de los Doce Ángulos → Qorikancha\nDía 2: Templo de la Luna → Q'enqo → Cristo Blanco → Sacsayhuamán\nDía 3: Puka Pukara → Tambomachay → Morada de los Dioses\nTip: compra el Boleto Turístico general, que dura diez días."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-20771551.mp4",
+   "url": "https://www.pexels.com/video/main-plaza-of-cusco-20771551/",
+   "author": "Miguel Angel Mamani Mamani",
+   "w": 1280,
+   "h": 720,
+   "dur": 20,
+   "query": "Cusco Plaza de Armas"
+  },
+  {
+   "file": "pexels-20771430.mp4",
+   "url": "https://www.pexels.com/video/plaza-de-armas-cusco-20771430/",
+   "author": "Miguel Angel Mamani Mamani",
+   "w": 1280,
+   "h": 720,
+   "dur": 25,
+   "query": "Cusco Plaza de Armas"
+  },
+  {
+   "file": "pexels-10152091.mp4",
+   "url": "https://www.pexels.com/video/crowded-town-square-in-old-town-10152091/",
+   "author": "Renny  Gamarra",
+   "w": 1280,
+   "h": 720,
+   "dur": 19,
+   "query": "Cusco Plaza de Armas"
+  },
+  {
+   "file": "pexels-6536313.mp4",
+   "url": "https://www.pexels.com/video/a-busy-day-in-front-of-lima-cathedral-in-peru-6536313/",
+   "author": "João  Pavese",
+   "w": 1280,
+   "h": 720,
+   "dur": 23,
+   "query": "Cusco cathedral"
+  },
+  {
+   "file": "pexels-19193064.mp4",
+   "url": "https://www.pexels.com/video/sacsayhuaman-peru-cusco-2-19193064/",
+   "author": "Nativo América",
+   "w": 1280,
+   "h": 720,
+   "dur": 13,
+   "query": "Sacsayhuaman"
+  },
+  {
+   "file": "pexels-35277147.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-cristo-rey-at-sunset-35277147/",
+   "author": "David Torres",
+   "w": 720,
+   "h": 1280,
+   "dur": 22,
+   "query": "Cristo Blanco Cusco"
+  },
+  {
+   "file": "pexels-12905000.mp4",
+   "url": "https://www.pexels.com/video/time-lapse-of-moving-clouds-over-cusco-peru-12905000/",
+   "author": "Frank Romero Contreras",
+   "w": 1280,
+   "h": 720,
+   "dur": 6,
+   "query": "Cristo Blanco Cusco"
+  },
+  {
+   "file": "pexels-35896740.mp4",
+   "url": "https://www.pexels.com/video/stunning-aerial-view-of-scenic-green-valley-35896740/",
+   "author": "Ernesto Rosas",
+   "w": 1280,
+   "h": 720,
+   "dur": 61,
+   "query": "Tambomachay"
+  },
+  {
+   "file": "pexels-28914112.mp4",
+   "url": "https://www.pexels.com/video/exploring-historic-streets-of-cusco-peru-28914112/",
+   "author": "JA",
+   "w": 720,
+   "h": 1280,
+   "dur": 11,
+   "query": "Cusco streets"
+  },
+  {
+   "file": "pexels-6536307.mp4",
+   "url": "https://www.pexels.com/video/a-busy-aisle-in-peru-6536307/",
+   "author": "João  Pavese",
+   "w": 1280,
+   "h": 720,
+   "dur": 7,
+   "query": "Cusco streets"
+  },
+  {
+   "file": "pexels-40430059.mp4",
+   "url": "https://www.pexels.com/video/stunning-aerial-view-of-cusco-region-valley-40430059/",
+   "author": "Nando Freitas",
+   "w": 1280,
+   "h": 720,
+   "dur": 8,
+   "query": "Tambomachay Cusco"
+  }
+ ]
+}

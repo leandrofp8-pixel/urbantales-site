@@ -1,0 +1,144 @@
+{
+ "slug": "days-marrakech",
+ "landmark": "Marrakech · 2 days",
+ "city": "Marrakech",
+ "series": "days",
+ "hook_style": "mistake",
+ "hook_type": "dilemma",
+ "story": "Majorelle first thing with a ticket booked online (sold only online), the medina to Jemaa el-Fnaa, then the Saadian Tombs at 9 a.m. and the palaces to the Koutoubia.",
+ "sources": [
+  "https://www.routard.com/actualite-du-voyage/cid140678-jardin-majorelle-et-musee-ysl-les-tickets-vendus-en-ligne.html",
+  "https://en.yabiladi.com/articles/details/147985/jardin-majorelle-urges-visitors-official.html",
+  "https://thirdeyetraveller.com/how-to-visit-jardin-majorelle-marrakech/",
+  "https://www.headout.com/saadian-tombs/saadian-tombs-entry-ticket-with-digital-audio-guide-e-44677/",
+  "https://departly.pages.dev/to/morocco/saadian-tombs/"
+ ],
+ "week": "2026-12-02",
+ "created": "2026-12-03T05:28",
+ "media_sha": "2303a205e415aaeb99bb8c02485456330ae66587",
+ "ig_lang": "en",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=085ed132-a74a-4ffd-9d36-0e3a79026b60&lang=en",
+  "bundle": "085ed132-a74a-4ffd-9d36-0e3a79026b60",
+  "lang": "en"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/2303a205e415aaeb99bb8c02485456330ae66587/reels/days-marrakech-en.mp4",
+  "caption": "The mistake that costs your morning in Marrakech. Skip Majorelle: smart or a mistake? 👇\n\nTwo days that beat the crowds: Majorelle tickets are sold only online, so book your slot before you go, and be at the Saadian Tombs at 9 a.m., before the line forms.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#marrakech #marrakechitinerary #moroccotravel #traveltips #urbantales",
+  "dm": "Marrakech · 2 days\nDay 1: Jardin Majorelle first thing → YSL Museum → Le Jardin Secret → Souk Semmarine → Ben Youssef Madrasa → Jemaa el-Fnaa at sunset\nDay 2: Saadian Tombs at 9 a.m. → El Badi Palace → Bahia Palace → Bab Agnaou → Koutoubia\nTip: Majorelle tickets are sold only online, so book your slot before you go."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/2303a205e415aaeb99bb8c02485456330ae66587/reels/days-marrakech-es.mp4",
+  "caption": "El error que te cuesta la mañana en Marrakech. ¿Saltarse Majorelle: acierto o error? 👇\n\nDos días para ganarle a las multitudes: los boletos de Majorelle se venden solo en línea, así que reserva tu horario antes de ir, y llega a las Tumbas Saadíes a las 9, antes de la fila.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#marrakech #viajeamarruecos #tipsdeviaje #itinerario #urbantales"
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-30055405.mp4",
+   "url": "https://www.pexels.com/video/elegant-green-pavilion-surrounded-by-lush-gardens-30055405/",
+   "author": "Arvydas Laukutis",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "Jardin Majorelle"
+  },
+  {
+   "file": "pexels-41068929.mp4",
+   "url": "https://www.pexels.com/video/historic-courtyard-with-intricate-architecture-41068929/",
+   "author": "Selim A",
+   "w": 720,
+   "h": 1280,
+   "dur": 13,
+   "query": "Ben Youssef Madrasa"
+  },
+  {
+   "file": "pexels-35220521.mp4",
+   "url": "https://www.pexels.com/video/vibrant-moroccan-market-scene-in-marrakech-35220521/",
+   "author": "Benghalem Fatimezzahra",
+   "w": 720,
+   "h": 1280,
+   "dur": 8,
+   "query": "Marrakech souk"
+  },
+  {
+   "file": "pexels-7912634.mp4",
+   "url": "https://www.pexels.com/video/a-street-in-morocco-7912634/",
+   "author": "by  hajjiya",
+   "w": 720,
+   "h": 1280,
+   "dur": 12,
+   "query": "Marrakech souk"
+  },
+  {
+   "file": "pexels-39890092.mp4",
+   "url": "https://www.pexels.com/video/exploring-a-vibrant-moroccan-souk-alleyway-39890092/",
+   "author": "Othmane Ettalbi",
+   "w": 720,
+   "h": 1280,
+   "dur": 9,
+   "query": "Marrakech souk"
+  },
+  {
+   "file": "pexels-15159394.mp4",
+   "url": "https://www.pexels.com/video/people-walking-on-the-street-near-the-tent-stalls-15159394/",
+   "author": "Gül Işık",
+   "w": 720,
+   "h": 1280,
+   "dur": 11,
+   "query": "Jemaa el-Fnaa"
+  },
+  {
+   "file": "pexels-30054512.mp4",
+   "url": "https://www.pexels.com/video/exploring-courtyard-of-bahia-palace-in-marrakech-30054512/",
+   "author": "Arvydas Laukutis",
+   "w": 1280,
+   "h": 720,
+   "dur": 8,
+   "query": "Bahia Palace Marrakech"
+  },
+  {
+   "file": "pexels-37601122.mp4",
+   "url": "https://www.pexels.com/video/koutoubia-mosque-tower-in-marrakech-morocco-37601122/",
+   "author": "Tony Zohari",
+   "w": 720,
+   "h": 1280,
+   "dur": 7,
+   "query": "Koutoubia"
+  },
+  {
+   "file": "pexels-4959395.mp4",
+   "url": "https://www.pexels.com/video/koutoubia-mosque-in-morocco-4959395/",
+   "author": "Amir Rhazzal",
+   "w": 1280,
+   "h": 720,
+   "dur": 22,
+   "query": "Koutoubia"
+  },
+  {
+   "file": "pexels-39890031.mp4",
+   "url": "https://www.pexels.com/video/ancient-courtyard-walkthrough-in-morocco-39890031/",
+   "author": "Othmane Ettalbi",
+   "w": 720,
+   "h": 1280,
+   "dur": 6,
+   "query": "Saadian tombs Marrakech"
+  },
+  {
+   "file": "pexels-3015519.mp4",
+   "url": "https://www.pexels.com/video/time-lapse-footage-of-a-busy-street-in-front-of-a-building-with-a-tower-3015519/",
+   "author": "Taryn Elliott",
+   "w": 1280,
+   "h": 720,
+   "dur": 7,
+   "query": "Marrakech rooftops"
+  },
+  {
+   "file": "pexels-39561185.mp4",
+   "url": "https://www.pexels.com/video/cobblestone-alleyway-in-vibrant-market-39561185/",
+   "author": "Othmane Ettalbi",
+   "w": 720,
+   "h": 1280,
+   "dur": 7,
+   "query": "Marrakech rooftops"
+  }
+ ]
+}
