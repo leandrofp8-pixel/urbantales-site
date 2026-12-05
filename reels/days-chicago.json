@@ -1,0 +1,201 @@
+{
+ "slug": "days-chicago",
+ "landmark": "Chicago · 3 days",
+ "city": "Chicago",
+ "series": "days",
+ "hook_style": "dont",
+ "hook_type": "consensus",
+ "story": "Start in Millennium Park (open from 6 a.m.), not the Art Institute (opens at 11, closed Tuesdays); then the Museum Campus with Shedd booked ahead, and the river and the lake ending at 360 Chicago (open until 11 p.m.).",
+ "sources": [
+  "https://urbantales.net/tour.html?bundle=00d853c4-d112-469a-b851-9fa988f2763b&lang=en",
+  "https://www.artic.edu/visit",
+  "https://www.chicagogallerynews.com/articles/six-days-a-week-art-institute-of-chicago-announces-wednesday-hours",
+  "https://www.chicago.gov/city/en/depts/dca/supp_info/millennium_park_-planyourvisit.html",
+  "https://www.sheddaquarium.org/plan-a-visit/get-tickets",
+  "https://www.sheddaquarium.org/plan-a-visit/faqs",
+  "https://360chicago.com/hours-and-pricing",
+  "https://theskydeck.com/plan-a-visit/visitor-inside-tips/"
+ ],
+ "week": "2026-12-05",
+ "created": "2026-12-05T14:07",
+ "media_sha": "533e5b716c19621179d09424c690e0220aa92713",
+ "ig_lang": "en",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=00d853c4-d112-469a-b851-9fa988f2763b&lang=en",
+  "bundle": "00d853c4-d112-469a-b851-9fa988f2763b",
+  "lang": "en"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/533e5b716c19621179d09424c690e0220aa92713/reels/days-chicago-en.mp4",
+  "caption": "Don't start Chicago at the Art Institute. Everyone says 2 days. You need 3. Agree? 👇\n\nThree days that beat the crowds: Millennium Park from 6 a.m. while the Art Institute opens at 11 (closed Tuesdays), Shedd booked ahead, and 360 Chicago open until 11 p.m.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#chicago #chicagotravel #chicagoitinerary #traveltips #urbantales",
+  "dm": "Chicago · 3 days\nDay 1: Millennium Park early → Art Institute at 11 → The Rookery → Skydeck at sunset\nDay 2: Adler Planetarium → Shedd Aquarium → Field Museum → Grant Park → Buckingham Fountain\nDay 3: Cloud Gate → Riverwalk → Tribune Tower → Water Tower → Navy Pier → 360 CHICAGO\nTip: the Art Institute is closed Tuesdays; book Shedd's timed ticket ahead."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/533e5b716c19621179d09424c690e0220aa92713/reels/days-chicago-es.mp4",
+  "caption": "No empieces Chicago por el Art Institute. Todos dicen 2 días. Son 3. ¿De acuerdo? 👇\n\nTres días para ganarle a las multitudes: Millennium Park desde las 6, el Art Institute a las 11 (cierra los martes), el Shedd con reserva y 360 Chicago abierto hasta las 11 de la noche.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#chicago #estadosunidos #itinerario #tipsdeviaje #urbantales"
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-27050263.mp4",
+   "url": "https://www.pexels.com/video/the-skyline-of-chicago-is-shown-in-this-photo-27050263/",
+   "author": "K",
+   "w": 1280,
+   "h": 720,
+   "dur": 13,
+   "query": "Chicago skyline"
+  },
+  {
+   "file": "pexels-33845244.mp4",
+   "url": "https://www.pexels.com/video/people-stroll-by-chicago-s-iconic-cloud-gate-33845244/",
+   "author": "Airam Dato-on",
+   "w": 1280,
+   "h": 720,
+   "dur": 15,
+   "query": "Millennium Park Chicago"
+  },
+  {
+   "file": "pexels-37410226.mp4",
+   "url": "https://www.pexels.com/video/visitors-at-chicago-s-iconic-cloud-gate-37410226/",
+   "author": "Airam Dato-on",
+   "w": 1280,
+   "h": 720,
+   "dur": 21,
+   "query": "Millennium Park Chicago"
+  },
+  {
+   "file": "pexels-30718430.mp4",
+   "url": "https://www.pexels.com/video/explore-chicago-s-iconic-cloud-gate-sculpture-30718430/",
+   "author": "Airam Dato-on",
+   "w": 1080,
+   "h": 720,
+   "dur": 16,
+   "query": "Millennium Park Chicago"
+  },
+  {
+   "file": "pexels-33845242.mp4",
+   "url": "https://www.pexels.com/video/stunning-view-of-cloud-gate-in-chicago-33845242/",
+   "author": "Airam Dato-on",
+   "w": 720,
+   "h": 1280,
+   "dur": 18,
+   "query": "Millennium Park Chicago"
+  },
+  {
+   "file": "pexels-34330905.mp4",
+   "url": "https://www.pexels.com/video/traffic-in-front-of-art-institute-of-chicago-34330905/",
+   "author": "Allen Boguslavsky",
+   "w": 1280,
+   "h": 720,
+   "dur": 6,
+   "query": "Art Institute of Chicago"
+  },
+  {
+   "file": "pexels-29015832.mp4",
+   "url": "https://www.pexels.com/video/majestic-skyscrapers-of-chicago-downtown-29015832/",
+   "author": "Airam Dato-on",
+   "w": 720,
+   "h": 1280,
+   "dur": 11,
+   "query": "Willis Tower"
+  },
+  {
+   "file": "pexels-29102464.mp4",
+   "url": "https://www.pexels.com/video/chicago-skyline-with-willis-tower-view-29102464/",
+   "author": "Airam Dato-on",
+   "w": 720,
+   "h": 1280,
+   "dur": 4,
+   "query": "Willis Tower"
+  },
+  {
+   "file": "pexels-30175521.mp4",
+   "url": "https://www.pexels.com/video/dramatic-night-city-skyline-with-skyscrapers-30175521/",
+   "author": "Samar  Kaushal",
+   "w": 720,
+   "h": 1280,
+   "dur": 23,
+   "query": "Willis Tower"
+  },
+  {
+   "file": "pexels-35455823.mp4",
+   "url": "https://www.pexels.com/video/grand-hallway-in-natural-history-museum-35455823/",
+   "author": "Allen Boguslavsky",
+   "w": 720,
+   "h": 1280,
+   "dur": 7,
+   "query": "Field Museum Chicago"
+  },
+  {
+   "file": "pexels-17671628.mp4",
+   "url": "https://www.pexels.com/video/the-city-of-chicago-is-seen-from-a-boat-17671628/",
+   "author": "K",
+   "w": 720,
+   "h": 1280,
+   "dur": 10,
+   "query": "Buckingham Fountain"
+  },
+  {
+   "file": "pexels-37424658.mp4",
+   "url": "https://www.pexels.com/video/scenic-chicago-riverwalk-with-skyscrapers-37424658/",
+   "author": "Allen Boguslavsky",
+   "w": 720,
+   "h": 1280,
+   "dur": 7,
+   "query": "Chicago Riverwalk"
+  },
+  {
+   "file": "pexels-39524987.mp4",
+   "url": "https://www.pexels.com/video/scenic-riverwalk-with-joggers-in-urban-cityscape-39524987/",
+   "author": "Anthony Dalesandro",
+   "w": 1280,
+   "h": 720,
+   "dur": 16,
+   "query": "Chicago Riverwalk"
+  },
+  {
+   "file": "pexels-32564558.mp4",
+   "url": "https://www.pexels.com/video/scenic-chicago-river-and-architectural-landmarks-32564558/",
+   "author": "Blue Arauz",
+   "w": 720,
+   "h": 1280,
+   "dur": 18,
+   "query": "Chicago Riverwalk"
+  },
+  {
+   "file": "pexels-26561930.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-the-chicago-river-and-the-city-skyline-26561930/",
+   "author": "K",
+   "w": 1280,
+   "h": 720,
+   "dur": 17,
+   "query": "Navy Pier"
+  },
+  {
+   "file": "pexels-26562751.mp4",
+   "url": "https://www.pexels.com/video/an-aerial-view-of-chicago-s-skyline-and-water-26562751/",
+   "author": "K",
+   "w": 1280,
+   "h": 720,
+   "dur": 21,
+   "query": "Navy Pier"
+  },
+  {
+   "file": "pexels-17671625.mp4",
+   "url": "https://www.pexels.com/video/drone-footage-of-buckingham-fountain-in-the-city-of-chicago-illinois-17671625/",
+   "author": "K",
+   "w": 720,
+   "h": 1280,
+   "dur": 21,
+   "query": "Grant Park Chicago"
+  },
+  {
+   "file": "pexels-19896623.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-the-city-skyline-19896623/",
+   "author": "K",
+   "w": 1280,
+   "h": 720,
+   "dur": 20,
+   "query": "Grant Park Chicago"
+  }
+ ]
+}

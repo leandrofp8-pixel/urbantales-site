@@ -1,0 +1,145 @@
+{
+ "slug": "days-sanmiguel",
+ "landmark": "San Miguel · 2 days",
+ "city": "San Miguel de Allende",
+ "series": "days",
+ "hook_style": "wrong_order",
+ "hook_type": "pick_one",
+ "story": "Two days around the Parroquia: the colonial centre and La Aurora (open 10 to 6, Sundays until 5), then El Chorro, Parque Juárez and El Mirador just before sunset.",
+ "sources": [
+  "https://urbantales.net/tour.html?bundle=2340f885-084a-48f0-aa2c-facff6c2d56a&lang=es",
+  "https://www.milenio.com/politica/comunidad/fabrica-la-aurora-un-lugar-lleno-de-arte-en-san-miguel-de-allende",
+  "https://programadestinosmexico.com/que-ver/destinos-mexico/fabrica-la-aurora-san-miguel-de-allende.html",
+  "https://escapadas.mexicodesconocido.com.mx/actividades/mirador-san-miguel/",
+  "https://www.gpsmycity.com/attractions/el-mirador-(the-viewpoint)-62046.html",
+  "https://zonaturistica.com/en/things-to-do/guanajuato/san-miguel-de-allende/the-nigromante-cultural-center"
+ ],
+ "week": "2026-12-05",
+ "created": "2026-12-05T14:07",
+ "media_sha": "533e5b716c19621179d09424c690e0220aa92713",
+ "ig_lang": "es",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=2340f885-084a-48f0-aa2c-facff6c2d56a&lang=es",
+  "bundle": "2340f885-084a-48f0-aa2c-facff6c2d56a",
+  "lang": "es"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/533e5b716c19621179d09424c690e0220aa92713/reels/days-sanmiguel-en.mp4",
+  "caption": "Most people see San Miguel in the wrong order. La Aurora or El Mirador? 👇\n\nTwo days that beat the crowds: the Parroquia in the morning, La Aurora before six (five on Sundays) and El Mirador just before sunset.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#sanmigueldeallende #mexicotravel #traveltips #itinerary #urbantales"
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/533e5b716c19621179d09424c690e0220aa92713/reels/days-sanmiguel-es.mp4",
+  "caption": "La mayoría recorre San Miguel en el orden equivocado. ¿La Aurora o El Mirador? 👇\n\nDos días para ganarle a las multitudes: la Parroquia por la mañana, La Aurora antes de las seis (los domingos hasta las cinco) y El Mirador justo antes del atardecer.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#sanmigueldeallende #guanajuato #mexico #tipsdeviaje #urbantales",
+  "dm": "San Miguel de Allende · 2 días\nDía 1: Parroquia de San Miguel Arcángel → Casa de Allende → Jardín Allende → Bellas Artes (El Nigromante) → Mercado de Artesanías → Fábrica La Aurora\nDía 2: Lavaderos del Chorro → Parque Juárez → Casa del Mayorazgo de la Canal → Museo del Juguete Popular → El Mirador al atardecer\nTip: La Aurora abre de 10 a 6 (los domingos hasta las 5)."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-15481150.mp4",
+   "url": "https://www.pexels.com/video/an-aerial-view-of-a-city-with-a-church-and-a-mountain-15481150/",
+   "author": "Jean Paul  Montanaro",
+   "w": 1280,
+   "h": 720,
+   "dur": 18,
+   "query": "San Miguel de Allende"
+  },
+  {
+   "file": "pexels-27860847.mp4",
+   "url": "https://www.pexels.com/video/san-mike-27860847/",
+   "author": "Samuel Alfaro",
+   "w": 720,
+   "h": 1280,
+   "dur": 11,
+   "query": "San Miguel de Allende"
+  },
+  {
+   "file": "pexels-27972538.mp4",
+   "url": "https://www.pexels.com/video/a-view-of-a-church-and-a-city-from-a-balcony-27972538/",
+   "author": "Amar  Preciado",
+   "w": 1280,
+   "h": 720,
+   "dur": 6,
+   "query": "San Miguel de Allende"
+  },
+  {
+   "file": "pexels-15481158.mp4",
+   "url": "https://www.pexels.com/video/a-view-of-the-city-of-mexico-from-the-top-of-a-building-15481158/",
+   "author": "Jean Paul  Montanaro",
+   "w": 1280,
+   "h": 720,
+   "dur": 36,
+   "query": "San Miguel de Allende"
+  },
+  {
+   "file": "pexels-37296230.mp4",
+   "url": "https://www.pexels.com/video/san-miguel-de-allende-s-iconic-cathedral-37296230/",
+   "author": "Fernando Sánchez Aranguren",
+   "w": 1280,
+   "h": 720,
+   "dur": 9,
+   "query": "San Miguel de Allende"
+  },
+  {
+   "file": "pexels-34374261.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-parroquia-de-san-miguel-arcangel-34374261/",
+   "author": "Sergio Benitez",
+   "w": 1280,
+   "h": 720,
+   "dur": 14,
+   "query": "Parroquia San Miguel Arcangel"
+  },
+  {
+   "file": "pexels-15481149.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-the-city-15481149/",
+   "author": "Jean Paul  Montanaro",
+   "w": 1280,
+   "h": 720,
+   "dur": 27,
+   "query": "Parroquia San Miguel Arcangel"
+  },
+  {
+   "file": "pexels-37296175.mp4",
+   "url": "https://www.pexels.com/video/majestic-view-of-parroquia-de-san-miguel-arcangel-37296175/",
+   "author": "Fernando Sánchez Aranguren",
+   "w": 1280,
+   "h": 720,
+   "dur": 9,
+   "query": "Parroquia San Miguel Arcangel"
+  },
+  {
+   "file": "pexels-26087332.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-the-city-26087332/",
+   "author": "Amar  Preciado",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "San Miguel de Allende street"
+  },
+  {
+   "file": "pexels-27960338.mp4",
+   "url": "https://www.pexels.com/video/the-city-of-mexico-is-surrounded-by-green-hills-and-buildings-27960338/",
+   "author": "Amar  Preciado",
+   "w": 1280,
+   "h": 720,
+   "dur": 21,
+   "query": "San Miguel de Allende street"
+  },
+  {
+   "file": "pexels-15481151.mp4",
+   "url": "https://www.pexels.com/video/an-aerial-view-of-a-city-with-a-church-and-a-cathedral-15481151/",
+   "author": "Jean Paul  Montanaro",
+   "w": 1280,
+   "h": 720,
+   "dur": 55,
+   "query": "San Miguel de Allende street"
+  },
+  {
+   "file": "pexels-40374033.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-parroquia-de-san-miguel-arcangel-40374033/",
+   "author": "Jorge Pantaleon",
+   "w": 1280,
+   "h": 720,
+   "dur": 7,
+   "query": "San Miguel de Allende sunset"
+  }
+ ]
+}

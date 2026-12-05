@@ -1,0 +1,98 @@
+{
+ "slug": "days-segovia",
+ "landmark": "Segovia · 1 day",
+ "city": "Segovia",
+ "series": "days",
+ "hook_style": "save",
+ "hook_type": "own_story",
+ "story": "One day from end to end: the aqueduct early, Casa de los Picos, the cathedral (Sunday visits only start at 1:30 p.m.), Machado's house, the Alcázar and the San Marcos meadow.",
+ "sources": [
+  "https://urbantales.net/tour.html?bundle=283aee8b-73f6-43e9-852a-5a2e4b2259de&lang=es",
+  "https://lamaletainquieta.com/catedral-segovia/",
+  "https://guias-viajar.com/gl/?p=13308",
+  "https://www.turismocastillayleon.com/es/patrimonio-cultura/catedral-segovia"
+ ],
+ "week": "2026-12-05",
+ "created": "2026-12-05T14:07",
+ "media_sha": "533e5b716c19621179d09424c690e0220aa92713",
+ "ig_lang": "es",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=283aee8b-73f6-43e9-852a-5a2e4b2259de&lang=es",
+  "bundle": "283aee8b-73f6-43e9-852a-5a2e4b2259de",
+  "lang": "es"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/533e5b716c19621179d09424c690e0220aa92713/reels/days-segovia-en.mp4",
+  "caption": "Save this before you go to Segovia. Which spot there would you go back to? 👇\n\nOne full day: the aqueduct early, the cathedral (on Sundays visits start at 1:30 p.m.), the Alcázar in the afternoon and the San Marcos meadow to finish.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#segovia #spaintravel #daytrip #traveltips #urbantales"
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/533e5b716c19621179d09424c690e0220aa92713/reels/days-segovia-es.mp4",
+  "caption": "Guarda esto antes de ir a Segovia. ¿Qué rincón de Segovia repetirías? 👇\n\nUn día completo: el Acueducto temprano, la Catedral (los domingos la visita empieza a la 1:30), el Alcázar por la tarde y la pradera de San Marcos al final.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#segovia #españa #escapadas #tipsdeviaje #urbantales",
+  "dm": "Segovia · 1 día\nDía 1: Acueducto temprano → Casa de los Picos → Catedral → Palacio Episcopal → Casa-Museo de Antonio Machado → Puerta de San Andrés → Alcázar → Mirador de la Pradera de San Marcos\nTip: los domingos la visita a la Catedral empieza a las 13:30."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-27650712.mp4",
+   "url": "https://www.pexels.com/video/aqueducts-of-segovia-with-statue-27650712/",
+   "author": "Steven HAuse",
+   "w": 1280,
+   "h": 720,
+   "dur": 26,
+   "query": "Segovia aqueduct"
+  },
+  {
+   "file": "pexels-27651026.mp4",
+   "url": "https://www.pexels.com/video/aqueducts-and-cityscape-27651026/",
+   "author": "Steven HAuse",
+   "w": 1280,
+   "h": 720,
+   "dur": 28,
+   "query": "Segovia aqueduct"
+  },
+  {
+   "file": "pexels-27650974.mp4",
+   "url": "https://www.pexels.com/video/aqueducts-and-city-27650974/",
+   "author": "Steven HAuse",
+   "w": 1280,
+   "h": 720,
+   "dur": 15,
+   "query": "Segovia aqueduct"
+  },
+  {
+   "file": "pexels-27650786.mp4",
+   "url": "https://www.pexels.com/video/segovia-castle-27650786/",
+   "author": "Steven HAuse",
+   "w": 1280,
+   "h": 720,
+   "dur": 35,
+   "query": "Alcazar of Segovia"
+  },
+  {
+   "file": "pexels-36420425.mp4",
+   "url": "https://www.pexels.com/video/stunning-aerial-view-of-alcazar-of-segovia-36420425/",
+   "author": "Mike Art 🎥 Visual Creator | Photography and Video 📸",
+   "w": 1280,
+   "h": 720,
+   "dur": 11,
+   "query": "Alcazar of Segovia"
+  },
+  {
+   "file": "pexels-36420424.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-alcazar-of-segovia-in-winter-36420424/",
+   "author": "Mike Art 🎥 Visual Creator | Photography and Video 📸",
+   "w": 1280,
+   "h": 720,
+   "dur": 13,
+   "query": "Alcazar of Segovia"
+  },
+  {
+   "file": "pexels-36420206.mp4",
+   "url": "https://www.pexels.com/video/stunning-aerial-view-of-alcazar-of-segovia-36420206/",
+   "author": "Mike Art 🎥 Visual Creator | Photography and Video 📸",
+   "w": 1280,
+   "h": 720,
+   "dur": 11,
+   "query": "Alcazar of Segovia"
+  }
+ ]
+}
