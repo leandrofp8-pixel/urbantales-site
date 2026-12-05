@@ -1,0 +1,195 @@
+{
+ "slug": "days-istanbul",
+ "landmark": "Istanbul · 4 days",
+ "city": "Istanbul",
+ "series": "days",
+ "hook_style": "constraint",
+ "hook_type": "dilemma",
+ "story": "Four days in the order that avoids the closed days: Sultanahmet and Topkapi (not Tuesday), the bazaars and Galata (Grand Bazaar not Sunday), the European shore and Dolmabahçe (not Monday), then the walls and the cable car up Pierre Loti.",
+ "sources": [
+  "https://urbantales.net/tour.html?bundle=2f57e2a3-a8e5-4916-b866-d535f28b33d7&lang=en",
+  "https://www.ee.bilkent.edu.tr/~history/info.html",
+  "https://istanbul.com/topkapi-palace",
+  "https://www.headout.com/blog/topkapi-palace-hours/",
+  "https://www.timeout.com/istanbul/shopping/kapalicarsi",
+  "https://whichmuseum.com/museum/grand-bazar-istanbul-24165/opening-hours",
+  "https://www.aaa.com/tripcanvas/attraction/grand-bazaar-kapali-carsi-VA917",
+  "https://istanbul.com/dolmabahce-palace",
+  "https://www.makemytrip.com/tripideas/attractions/dolmabahce-palace",
+  "https://metro.istanbul/en/Hatlarimiz/HatDetay?hat=TF2",
+  "https://en.wikipedia.org/wiki/Ey%C3%BCp_Gondola"
+ ],
+ "week": "2026-12-05",
+ "created": "2026-12-05T14:07",
+ "media_sha": "533e5b716c19621179d09424c690e0220aa92713",
+ "ig_lang": "en",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=2f57e2a3-a8e5-4916-b866-d535f28b33d7&lang=en",
+  "bundle": "2f57e2a3-a8e5-4916-b866-d535f28b33d7",
+  "lang": "en"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/533e5b716c19621179d09424c690e0220aa92713/reels/days-istanbul-en.mp4",
+  "caption": "Only 4 days in Istanbul? Skipping the Grand Bazaar: smart or a mistake? 👇\n\nFour days that beat the crowds: Topkapi never on a Tuesday, the Grand Bazaar never on a Sunday, Dolmabahçe never on a Monday, and the cable car up Pierre Loti Hill.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#istanbul #turkeytravel #istanbulitinerary #traveltips #urbantales",
+  "dm": "Istanbul · 4 days\nDay 1: Hagia Sophia early → Blue Mosque → Sultanahmet Square → Basilica Cistern → Topkapi Palace → Gülhane Park\nDay 2: Grand Bazaar → Süleymaniye Mosque → Spice Bazaar → Galata Bridge → Kamondo Stairs → Galata Tower at sunset\nDay 3: Istanbul Modern → Museum of Innocence → Taksim → Dolmabahçe Palace\nDay 4: City walls → Kariye Mosque → Palace of the Porphyrogenitus → Pierre Loti Hill (cable car)\nTip: Topkapi is closed Tuesdays, the Grand Bazaar Sundays, Dolmabahçe Mondays."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/533e5b716c19621179d09424c690e0220aa92713/reels/days-istanbul-es.mp4",
+  "caption": "¿Solo 4 días en Estambul? Saltarse el Gran Bazar: ¿inteligente o error? 👇\n\nCuatro días para ganarle a las multitudes: Topkapi nunca en martes, el Gran Bazar nunca en domingo, Dolmabahçe nunca en lunes y el teleférico a la colina de Pierre Loti.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#estambul #turquia #itinerario #tipsdeviaje #urbantales"
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-34102700.mp4",
+   "url": "https://www.pexels.com/video/exploring-the-magnificent-hagia-sophia-interior-34102700/",
+   "author": "Burak Bahadır  Büyükkılınç",
+   "w": 720,
+   "h": 1280,
+   "dur": 17,
+   "query": "Hagia Sophia"
+  },
+  {
+   "file": "pexels-13698100.mp4",
+   "url": "https://www.pexels.com/video/a-water-fountain-and-the-hagia-sophia-grand-mosque-13698100/",
+   "author": "Han Kaya",
+   "w": 720,
+   "h": 1280,
+   "dur": 18,
+   "query": "Hagia Sophia"
+  },
+  {
+   "file": "pexels-7311797.mp4",
+   "url": "https://www.pexels.com/video/the-exterior-of-blue-mosque-in-istanbul-turkey-7311797/",
+   "author": "ROMAN ODINTSOV",
+   "w": 720,
+   "h": 1248,
+   "dur": 13,
+   "query": "Hagia Sophia"
+  },
+  {
+   "file": "pexels-13701716.mp4",
+   "url": "https://www.pexels.com/video/mosque-in-city-13701716/",
+   "author": "Dogukan Bilgin",
+   "w": 1280,
+   "h": 720,
+   "dur": 8,
+   "query": "Blue Mosque Istanbul"
+  },
+  {
+   "file": "pexels-31717852.mp4",
+   "url": "https://www.pexels.com/video/majestic-basilica-cistern-in-istanbul-31717852/",
+   "author": "Mihaela Claudia  Puscas",
+   "w": 720,
+   "h": 1280,
+   "dur": 11,
+   "query": "Basilica Cistern"
+  },
+  {
+   "file": "pexels-36403074.mp4",
+   "url": "https://www.pexels.com/video/exploring-the-vibrant-spice-bazaar-in-istanbul-36403074/",
+   "author": "Sururi Ballıdağ Director",
+   "w": 1280,
+   "h": 720,
+   "dur": 14,
+   "query": "Grand Bazaar Istanbul"
+  },
+  {
+   "file": "pexels-36147273.mp4",
+   "url": "https://www.pexels.com/video/bustling-spice-market-in-istanbul-36147273/",
+   "author": "Sururi Ballıdağ Director",
+   "w": 1280,
+   "h": 720,
+   "dur": 15,
+   "query": "Grand Bazaar Istanbul"
+  },
+  {
+   "file": "pexels-30834900.mp4",
+   "url": "https://www.pexels.com/video/stunning-view-of-galata-tower-istanbul-30834900/",
+   "author": "PAŞA",
+   "w": 720,
+   "h": 1280,
+   "dur": 7,
+   "query": "Galata Tower"
+  },
+  {
+   "file": "pexels-39339999.mp4",
+   "url": "https://www.pexels.com/video/sunset-over-istanbul-with-galata-tower-39339999/",
+   "author": "Nihat Kaşıkçı",
+   "w": 720,
+   "h": 1280,
+   "dur": 17,
+   "query": "Galata Tower"
+  },
+  {
+   "file": "pexels-18431789.mp4",
+   "url": "https://www.pexels.com/video/people-are-walking-on-a-pier-near-the-water-18431789/",
+   "author": "Sururi Ballıdağ Director",
+   "w": 1280,
+   "h": 720,
+   "dur": 11,
+   "query": "Galata Bridge"
+  },
+  {
+   "file": "pexels-37235320.mp4",
+   "url": "https://www.pexels.com/video/dolmabahce-clock-tower-on-cloudy-day-37235320/",
+   "author": "Onur Can Elma",
+   "w": 1280,
+   "h": 720,
+   "dur": 29,
+   "query": "Dolmabahce Palace"
+  },
+  {
+   "file": "pexels-39918914.mp4",
+   "url": "https://www.pexels.com/video/seaside-view-of-dolmabahce-mosque-in-istanbul-39918914/",
+   "author": "Yaşar Başkurt",
+   "w": 1280,
+   "h": 720,
+   "dur": 22,
+   "query": "Dolmabahce Palace"
+  },
+  {
+   "file": "pexels-11898436.mp4",
+   "url": "https://www.pexels.com/video/retro-tram-in-istanbul-11898436/",
+   "author": "Mike Tyurin",
+   "w": 720,
+   "h": 1280,
+   "dur": 10,
+   "query": "Taksim Istiklal tram"
+  },
+  {
+   "file": "pexels-19057675.mp4",
+   "url": "https://www.pexels.com/video/a-view-of-the-city-from-the-water-19057675/",
+   "author": "Ahmed ؜",
+   "w": 1280,
+   "h": 720,
+   "dur": 11,
+   "query": "Golden Horn Istanbul"
+  },
+  {
+   "file": "pexels-39822629.mp4",
+   "url": "https://www.pexels.com/video/istanbul-bosphorus-view-with-galata-tower-panorama-39822629/",
+   "author": "Sururi Ballıdağ Director",
+   "w": 1280,
+   "h": 720,
+   "dur": 14,
+   "query": "Golden Horn Istanbul"
+  },
+  {
+   "file": "pexels-26833616.mp4",
+   "url": "https://www.pexels.com/video/some-remaining-walls-of-constantinople-26833616/",
+   "author": "Julien Goettelmann",
+   "w": 1280,
+   "h": 720,
+   "dur": 20,
+   "query": "Istanbul city walls"
+  },
+  {
+   "file": "pexels-26833619.mp4",
+   "url": "https://www.pexels.com/video/some-remaining-walls-of-constantinople-26833619/",
+   "author": "Julien Goettelmann",
+   "w": 1280,
+   "h": 720,
+   "dur": 24,
+   "query": "Istanbul city walls"
+  }
+ ]
+}
