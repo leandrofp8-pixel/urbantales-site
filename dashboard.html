@@ -733,7 +733,7 @@
           <span style="font-size:0.75rem;color:var(--muted);font-weight:400;margin-left:8px">Phones per step, to see whether a release changes the funnel</span>
         </div>
         <div class="table-wrap"><table id="suVersions"></table></div>
-        <div style="font-size:0.75rem;color:var(--muted);line-height:1.6;margin-top:12px">Steps are counted per phone (a random id the app keeps, nothing personal), once per step, from app 3.5.2. Older versions send no steps and appear only in the account numbers. Accounts = new accounts in the period by sign-up platform; verified = email confirmed (Google and Apple accounts are verified from the start). Test accounts and their phones are left out (a phone counts as a test phone once a test account opens the app on it).</div>
+        <div style="font-size:0.75rem;color:var(--muted);line-height:1.6;margin-top:12px">Steps are counted per phone (a random id the app keeps, nothing personal), once per step, from app 3.5.2. Older versions send no steps and appear only in the account numbers. Accounts = new accounts in the period by sign-up platform; verified = email confirmed (Google and Apple accounts are verified from the start). Test accounts and their phones are left out (a phone counts as a test phone once a test account opens the app on it). Returning = phones that only signed in to an existing account (the app opens on Create account after a reinstall); from app 3.7.2 they are left out of every step above and counted on their own.</div>
       </div>
       </div>
 
@@ -3916,7 +3916,8 @@ async function loadSignupFunnel() {
     const lossTxt = c.view
       ? `<div style="font-size:0.78rem;margin:2px 0 10px"><span style="color:#f87171">${fmt(Math.max(0, notIn))} of ${fmt(c.view)} phones saw sign-up and didn't get in (${pct(Math.max(0, notIn), c.view) ?? 0}%).</span>${c.submit ? ` <span style="color:var(--muted)">Email: ${fmt(Math.max(0, emailLost))} of ${fmt(c.submit)} who tapped Create didn't verify.</span>` : ''}</div>` : '';
     const sm = c.social_done_by_method;
-    const side = [['Closed code screen', c.code_closed], ['Reopened', c.code_reopen], ['Resend', c.resend], ['Google', sm.google], ['Apple', sm.apple]]
+    // 6 Dec 2026: phones that only signed in to an existing account (app 3.7.2+) are left out of the funnel above.
+    const side = [['Returning, signed in', c.returning ?? 0], ['Closed code screen', c.code_closed], ['Reopened', c.code_reopen], ['Resend', c.resend], ['Google', sm.google], ['Apple', sm.apple]]
       .map(([k, v]) => `<span>${k} <b style="color:var(--text)">${fmt(v)}</b></span>`).join('');
     return `<div class="card"><div class="card-title" style="display:flex;align-items:center;gap:8px"><span style="width:9px;height:9px;border-radius:50%;background:${colors[p]}"></span>${p === 'ios' ? 'iPhone' : 'Android'}
         <span style="font-size:0.75rem;color:var(--muted);font-weight:400">phones per step · % of those who saw sign-up</span></div>
@@ -3925,10 +3926,10 @@ async function loadSignupFunnel() {
   }).join('');
   const vs = r.by_version || [];
   const th = t => `<th style="text-align:right">${t}</th>`, td = (v, b) => `<td style="text-align:right${b ? ';font-weight:700' : ''}">${v}</td>`;
-  document.getElementById('suVersions').innerHTML = `<thead><tr><th>Version</th>${th('Saw sign-up')}${th('Google / Apple')}${th('Email: Create')}${th('Email: code sent')}${th('Email: verified')}${th('Account created')}${th('Got in / saw')}</tr></thead><tbody>` +
+  document.getElementById('suVersions').innerHTML = `<thead><tr><th>Version</th>${th('Saw sign-up')}${th('Google / Apple')}${th('Email: Create')}${th('Email: code sent')}${th('Email: verified')}${th('Account created')}${th('Got in / saw')}${th('Returning')}</tr></thead><tbody>` +
     (vs.length ? vs.map(v => { const acc = v.account ?? ((v.verified || 0) + (v.social_done || 0));
-      return `<tr><td>${escapeHtml(v.app_version)}</td>${td(fmt(v.view))}${td(fmt(v.social_done))}${td(fmt(v.submit))}${td(fmt(v.code_sent))}${td(fmt(v.verified))}${td(fmt(acc), 1)}${td(rate(pct(acc, v.view)))}</tr>`; }).join('')
-      : '<tr><td colspan="8" style="color:var(--muted)">No steps yet: they start with app 3.5.2.</td></tr>') + '</tbody>';
+      return `<tr><td>${escapeHtml(v.app_version)}</td>${td(fmt(v.view))}${td(fmt(v.social_done))}${td(fmt(v.submit))}${td(fmt(v.code_sent))}${td(fmt(v.verified))}${td(fmt(acc), 1)}${td(rate(pct(acc, v.view)))}${td(fmt(v.returning ?? 0))}</tr>`; }).join('')
+      : '<tr><td colspan="9" style="color:var(--muted)">No steps yet: they start with app 3.5.2.</td></tr>') + '</tbody>';
   drawSignupChart();
 }
 
