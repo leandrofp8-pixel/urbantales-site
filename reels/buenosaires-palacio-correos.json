@@ -1,0 +1,57 @@
+{
+ "slug": "buenosaires-palacio-correos",
+ "format": "A",
+ "landmark": "Palacio Libertad (former Central Post Office), from the Obelisco",
+ "city": "Buenos Aires",
+ "hook_type": "pick_one",
+ "story": "A 1.3 km walk from the Obelisco, the old central post office on reclaimed river land had an office for Eva Perón and now has a concert hall where packages were sorted.",
+ "sources": [
+  "https://www.lanacion.com.ar/lifestyle/palacio-libertad-ex-cck-su-construccion-se-demoro-40-anos-tuvo-tres-nombres-y-hoy-vuelve-a-ser-nid12102024/",
+  "https://www.canal26.com/historia/2023/07/26/el-despacho-de-evita-aqui-trabajaba-la-abanderada-de-los-humildes/",
+  "https://en.wikipedia.org/wiki/Libertad_Palace",
+  "https://en.wikipedia.org/wiki/Buenos_Aires_Central_Post_Office",
+  "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-58.38162,-34.60376;-58.36944,-34.60333?overview=false"
+ ],
+ "week": "2026-W50",
+ "created": "2026-12-06T21:48",
+ "media_sha": "7105c38c8e5c4bbf4efa3b1bd1a84632f3c58c78",
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/7105c38c8e5c4bbf4efa3b1bd1a84632f3c58c78/reels/buenosaires-palacio-correos-es.mp4",
+  "caption": "Una hora en Buenos Aires: ¿el Obelisco o el palacio con mejor historia? 👇\n\nA 1,3 km a pie del Obelisco está el Palacio Libertad, el antiguo correo central, inaugurado en 1928 sobre tierra ganada al río. Eva Perón tuvo una oficina en el cuarto piso. Donde se clasificaban paquetes, hoy hay una sala de conciertos.\n\nCada monumento tiene una historia así. Urban Tales te la cuenta mientras caminas.\n.\n.\n.\n#BuenosAires #Argentina #PalacioLibertad #Obelisco #UrbanTales",
+  "dm": "Para que el palacio se sostuviera junto al río, clavaron 2.882 pilotes a unos diez metros de profundidad. Y adentro no solo había cartas: los empleados del correo tenían peluquería, farmacia, laboratorio clínico y hasta una escuela para sus hijos."
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/7105c38c8e5c4bbf4efa3b1bd1a84632f3c58c78/reels/buenosaires-palacio-correos-en.mp4",
+  "caption": "One hour in Buenos Aires: the Obelisco, or the palace with a better story? 👇\n\nA 1.3 km walk from the Obelisco is Palacio Libertad, the old central post office, opened in 1928 on land reclaimed from the river. Eva Perón had an office on the fourth floor. Where packages were sorted, there is now a concert hall.\n\nEvery landmark has a story like this. Urban Tales plays them as you walk past.\n.\n.\n.\n#BuenosAires #Argentina #HiddenGems #TravelTips #UrbanTales",
+  "dm": "To hold the palace up beside the river, builders sank 2,882 piles about ten metres deep. And there was more than mail inside: postal workers had a hairdresser, a pharmacy, a clinical laboratory and even a school for their children."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-19909634.mp4",
+   "url": "https://www.pexels.com/video/buenos-aires-aerial-19909634/",
+   "author": "Aaron Hairston",
+   "w": 1280,
+   "h": 720,
+   "dur": 23,
+   "query": "Buenos Aires aerial Puerto Madero downtown sunset drone"
+  },
+  {
+   "file": "pexels-35036252.mp4",
+   "url": "https://www.pexels.com/video/tourist-strolls-near-iconic-buenos-aires-obelisk-35036252/",
+   "author": "PresetsPix™ |  15% off with code PEXELS15",
+   "w": 720,
+   "h": 1280,
+   "dur": 7,
+   "query": "Obelisco Buenos Aires"
+  },
+  {
+   "file": "pexels-14907580.mp4",
+   "url": "https://www.pexels.com/video/traffic-on-9-de-julio-avenue-in-buenos-aires-city-argentina-14907580/",
+   "author": "Myhaylo K",
+   "w": 720,
+   "h": 1280,
+   "dur": 20,
+   "query": "Obelisco Buenos Aires"
+  }
+ ]
+}
