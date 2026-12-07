@@ -1,0 +1,96 @@
+{
+ "slug": "prague-charles-bridge",
+ "format": "C",
+ "landmark": "Charles Bridge",
+ "city": "Prague",
+ "hook_type": "unpopular",
+ "story": "Packed from ten to five, quiet at sunrise; legend says the first stone was laid in 1357 on 9/7 at 5:31, a number that climbs to nine and back down.",
+ "sources": [
+  "https://www.mustseespots.com/czech-republic/articles/charles-bridge-prague-best-time-to-visit-without-crowds/",
+  "https://www.prague-trip.com/things-to-do/charles-bridge/",
+  "https://loudavymkrokem.cz/en/charles-bridge-prague-locals-guide/",
+  "https://expats.cz/czech-news/article/charles-bridge-anniversary-to-be-commemorated-with-sunrise-parade",
+  "https://www.visitczechia.com/en-us/news/2026/07/n-charles-bridge-660-years",
+  "https://english.radio.cz/node/8436025",
+  "https://medievalnews.blogspot.com/2010/01/eggs-not-used-to-build-medieval-bridge.html",
+  "https://www.expats.cz/czech-news/article/charles-bridge-prague"
+ ],
+ "week": "2026-W50",
+ "created": "2026-12-06T21:48",
+ "media_sha": "7105c38c8e5c4bbf4efa3b1bd1a84632f3c58c78",
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/7105c38c8e5c4bbf4efa3b1bd1a84632f3c58c78/reels/prague-charles-bridge-es.mp4",
+  "caption": "Opinión impopular: el Puente de Carlos a mediodía no vale la pena. ¿Amanecer o nada? 👇\n\nEl Puente de Carlos, en Praga, es gratis y nunca cierra, pero de diez a cinco se llena. Cuenta la leyenda que su primera piedra se puso en 1357, el 9 del 7, a las 5:31. Léelo seguido: 1-3-5-7-9-7-5-3-1.\n\nCada monumento tiene una historia así. Urban Tales te la cuenta mientras caminas.\n.\n.\n.\n#Praga #PuenteDeCarlos #ViajarPorEuropa #Historia #UrbanTales",
+  "dm": "Otra leyenda dice que Carlos IV pidió huevos a todo el reino para endurecer la mezcla del puente, y que el pueblo de Velvary los mandó cocidos para que no se rompieran en el camino. En 2008, un laboratorio anunció que había encontrado rastros de huevo. En 2010, otro estudio no encontró ninguno."
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/7105c38c8e5c4bbf4efa3b1bd1a84632f3c58c78/reels/prague-charles-bridge-en.mp4",
+  "caption": "Unpopular opinion: Charles Bridge at midday isn't worth it. Sunrise or nothing? 👇\n\nCharles Bridge in Prague is free and never closes, but from ten to five it fills up. Legend says its first stone was laid in 1357, on the 9th of the 7th, at 5:31. Read it in a row: 1-3-5-7-9-7-5-3-1.\n\nEvery landmark has a story like this. Urban Tales plays them as you walk past.\n.\n.\n.\n#Prague #CharlesBridge #EuropeTravel #TravelTips #UrbanTales",
+  "dm": "Another legend says Charles IV asked the whole kingdom for eggs to harden the bridge's mortar, and that the town of Velvary sent theirs hard-boiled so they wouldn't break on the way. In 2008, a lab announced it had found traces of egg. In 2010, another study found none."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-5680065.mp4",
+   "url": "https://www.pexels.com/video/concrete-bridge-under-the-cloudy-sky-5680065/",
+   "author": "@svetjekolem",
+   "w": 1280,
+   "h": 720,
+   "dur": 55,
+   "query": "Charles Bridge Prague"
+  },
+  {
+   "file": "pexels-34914788.mp4",
+   "url": "https://www.pexels.com/video/crowds-walk-across-iconic-charles-bridge-34914788/",
+   "author": "Airam Dato-on",
+   "w": 720,
+   "h": 1280,
+   "dur": 8,
+   "query": "Charles Bridge Prague"
+  },
+  {
+   "file": "pexels-30511068.mp4",
+   "url": "https://www.pexels.com/video/historic-sculptures-on-charles-bridge-in-prague-30511068/",
+   "author": "Liana Tagvareliya",
+   "w": 720,
+   "h": 1280,
+   "dur": 4,
+   "query": "Karluv most statues fog"
+  },
+  {
+   "file": "pexels-4192592.mp4",
+   "url": "https://www.pexels.com/video/people-walking-on-the-charles-bridge-4192592/",
+   "author": "Jafferson  Clinton",
+   "w": 1280,
+   "h": 720,
+   "dur": 48,
+   "query": "Karluv most statues fog"
+  },
+  {
+   "file": "pexels-40966998.mp4",
+   "url": "https://www.pexels.com/video/prague-s-charles-bridge-bustling-day-scene-40966998/",
+   "author": "Florian Delée",
+   "w": 1280,
+   "h": 720,
+   "dur": 13,
+   "query": "Karluv most statues fog"
+  },
+  {
+   "file": "pixabay-92414.mp4",
+   "url": "https://pixabay.com/videos/id-92414/",
+   "author": "TomasHa73",
+   "w": 1920,
+   "h": 1080,
+   "dur": 22,
+   "query": "Prague bridge dawn"
+  },
+  {
+   "file": "pexels-34914596.mp4",
+   "url": "https://www.pexels.com/video/historic-tower-and-statue-under-clear-sky-34914596/",
+   "author": "Airam Dato-on",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "Charles Bridge sunrise"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "slug": "london-tower-bridge",
+ "format": "B",
+ "landmark": "Tower Bridge",
+ "city": "London",
+ "hook_type": "dilemma",
+ "story": "On 30 December 1952 a number 78 bus jumped the gap as the bridge began to open; driver Albert Gunter got ten pounds and a day off.",
+ "sources": [
+  "https://www.towerbridge.org.uk/stories/bus-jump",
+  "https://en.wikipedia.org/wiki/Albert_Gunter",
+  "https://www.fis.cityoflondon.gov.uk/whats-on/a-reward-for-albert",
+  "https://en.wikipedia.org/wiki/Tower_Bridge",
+  "https://www.travel-news-photos-stories.com/2012/02/towering-effort-bridge-that-stopped.html"
+ ],
+ "week": "2026-W50",
+ "created": "2026-12-06T21:48",
+ "media_sha": "7105c38c8e5c4bbf4efa3b1bd1a84632f3c58c78",
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/7105c38c8e5c4bbf4efa3b1bd1a84632f3c58c78/reels/london-tower-bridge-es.mp4",
+  "caption": "El camino se hunde frente a tu autobús: ¿aceleras o frenas? 👇\n\nEl 30 de diciembre de 1952, Albert Gunter manejaba el autobús 78 cuando el camino empezó a abrirse. Aceleró y saltó al otro lado con unos veinte pasajeros. El lugar se revela al final del video.\n\nCada monumento tiene una historia así. Urban Tales te la cuenta mientras caminas.\n.\n.\n.\n#Londres #Historia #ViajarPorEuropa #CuriosidadesDelMundo #UrbanTales",
+  "dm": "Gunter no fue el único sorprendido en el Tower Bridge. En mayo de 1997, el puente se abrió a su hora para una barcaza de vela llamada Gladys y partió en dos la caravana del presidente Bill Clinton. Los encargados contaron que habían llamado a la embajada de Estados Unidos y nadie contestó."
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/7105c38c8e5c4bbf4efa3b1bd1a84632f3c58c78/reels/london-tower-bridge-en.mp4",
+  "caption": "The road drops away in front of your bus: hit the gas or the brakes? 👇\n\nOn 30 December 1952, Albert Gunter was driving the number 78 bus when the road began to open. He accelerated and jumped to the other side with about twenty passengers. The place is revealed at the end of the video.\n\nEvery landmark has a story like this. Urban Tales plays them as you walk past.\n.\n.\n.\n#London #LondonHistory #HiddenHistory #TravelStories #UrbanTales",
+  "dm": "Gunter wasn't the only one caught out at Tower Bridge. In May 1997, the bridge opened on schedule for a sailing barge called Gladys and cut President Bill Clinton's motorcade in two. The operators said they had called the US Embassy and nobody answered."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-27599258.mp4",
+   "url": "https://www.pexels.com/video/a-city-street-with-buildings-and-cars-on-it-27599258/",
+   "author": "Martyn Day",
+   "w": 1280,
+   "h": 720,
+   "dur": 13,
+   "query": "London red double decker bus"
+  },
+  {
+   "file": "pexels-18222430.mp4",
+   "url": "https://www.pexels.com/video/fleet-street-and-st-paul-s-cathedral-18222430/",
+   "author": "Eren Cebeci",
+   "w": 1280,
+   "h": 720,
+   "dur": 12,
+   "query": "London red double decker bus"
+  },
+  {
+   "file": "pexels-6057892.mp4",
+   "url": "https://www.pexels.com/video/a-busy-london-street-time-lapse-6057892/",
+   "author": "George Morina",
+   "w": 1280,
+   "h": 720,
+   "dur": 17,
+   "query": "London red double decker bus"
+  },
+  {
+   "file": "pexels-35817590.mp4",
+   "url": "https://www.pexels.com/video/busy-london-street-with-iconic-red-buses-35817590/",
+   "author": "Yousaf Abbasi",
+   "w": 720,
+   "h": 1280,
+   "dur": 15,
+   "query": "London red double decker bus"
+  },
+  {
+   "file": "pexels-35565516.mp4",
+   "url": "https://www.pexels.com/video/iconic-london-double-decker-bus-in-traffic-35565516/",
+   "author": "Tatianaa Co",
+   "w": 720,
+   "h": 1280,
+   "dur": 9,
+   "query": "London red double decker bus"
+  },
+  {
+   "file": "pexels-4352811.mp4",
+   "url": "https://www.pexels.com/video/footage-of-london-bridge-from-a-moving-boat-4352811/",
+   "author": "Bhargava Marripati",
+   "w": 1280,
+   "h": 720,
+   "dur": 12,
+   "query": "Tower Bridge opening raised"
+  }
+ ]
+}
