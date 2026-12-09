@@ -6,3 +6,30 @@ include:
 exclude:
   - i18n
   - tools
+# 9 Dec 2026: Pages refuses a site over 1 GB (it was 1.96 GB, deploys timed out). These files stay in the repo but
+# are not published. Instagram/TikTok fetch only the finished slides (slide-*.png, slide-*.es.jpg) by URL, so:
+# - the source photos and app screenshots of every carousel are never needed online;
+  - carousel/drafts/*/cover.jpg
+  - carousel/drafts/*/fact*.jpg
+  - carousel/drafts/*/screen-*
+# - carousels already posted on both Instagram and TikTok (carousel-publisher/state.json) are done.
+  - carousel/drafts/amsterdam/
+  - carousel/drafts/bangkok/
+  - carousel/drafts/barcelona/
+  - carousel/drafts/berlin/
+  - carousel/drafts/buenos-aires/
+  - carousel/drafts/chicago/
+  - carousel/drafts/florence/
+  - carousel/drafts/istanbul/
+  - carousel/drafts/kyoto/
+  - carousel/drafts/lisbon/
+  - carousel/drafts/london/
+  - carousel/drafts/marrakech/
+  - carousel/drafts/mexico-city/
+  - carousel/drafts/newyork/
+  - carousel/drafts/paris/
+  - carousel/drafts/rio-de-janeiro/
+  - carousel/drafts/rome/
+  - carousel/drafts/tokyo/
+  - carousel/drafts/venice/
+  - carousel/drafts/vienna/
