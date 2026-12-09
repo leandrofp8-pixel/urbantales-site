@@ -1,0 +1,190 @@
+{
+ "slug": "days-budapest",
+ "landmark": "Budapest · 3 days",
+ "city": "Budapest",
+ "series": "days",
+ "hook_style": "time",
+ "hook_type": "own_story",
+ "story": "Fisherman's Bastion before 9 while the towers are free, Pest and the Parliament (book ahead) on day 2, City Park on day 3.",
+ "sources": [
+  "https://hungaryunlocked.com/fishermans-bastion-budapest-guide/",
+  "https://www.trvlogue.com/en/budapest-fishermans-bastion-guide",
+  "https://thebettervacation.com/budapest/fishermans-bastion/",
+  "https://konyvtar.parlament.hu/web/visitors/purchasing-tickets",
+  "https://www.findingtheuniverse.com/budapest-parliament-tour/",
+  "https://museum.hu/museum/77/Budapest_Museum_of_Fine_Arts/info",
+  "https://thebettervacation.com/budapest/museum-of-fine-arts/",
+  "https://urbantales.net/tour.html?bundle=8b39af24-25bd-4bbe-9266-01d00e5f8245&lang=en",
+  "https://www.pexels.com/video/the-courtyard-in-front-of-the-fisherman-s-bastion-9200470/",
+  "https://www.pexels.com/video/aerial-view-of-budapest-and-danube-river-34430651/",
+  "https://www.pexels.com/video/exploring-fisherman-s-bastion-in-budapest-33731881/",
+  "https://www.pexels.com/video/aerial-view-of-matthias-church-in-budapest-34430652/",
+  "https://www.pexels.com/video/tourists-exploring-historic-buda-castle-in-budapest-34574436/",
+  "https://www.pexels.com/video/st-stephen-s-basilica-aerial-view-at-dusk-34430681/",
+  "https://www.pexels.com/video/night-view-of-st-stephen-s-basilica-budapest-34783188/",
+  "https://www.pexels.com/video/shoes-on-the-danube-bank-memorial-site-41246026/",
+  "https://www.pexels.com/video/majestic-view-of-hungarian-parliament-building-38374245/",
+  "https://www.pexels.com/video/ships-in-front-of-parliament-12200789/",
+  "https://www.pexels.com/video/time-lapse-video-of-the-street-7138127/",
+  "https://www.pexels.com/video/majestic-budapest-castle-at-twilight-34874604/",
+  "https://www.pexels.com/video/enchanting-evening-at-vajdahunyad-castle-34874599/",
+  "https://www.pexels.com/video/drone-video-of-the-hero-s-square-in-budapest-hungary-15700423/",
+  "https://www.pexels.com/video/the-millennium-monument-in-budapest-9200498/"
+ ],
+ "week": "2026-12-09",
+ "created": "2026-12-09T14:27",
+ "media_sha": "22c2cb8573a61687be06db6e6ca6801577c5a8c7",
+ "ig_lang": "en",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=8b39af24-25bd-4bbe-9266-01d00e5f8245&lang=en",
+  "bundle": "8b39af24-25bd-4bbe-9266-01d00e5f8245",
+  "lang": "en"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/22c2cb8573a61687be06db6e6ca6801577c5a8c7/reels/days-budapest-en.mp4",
+  "caption": "Fisherman's Bastion before 9: the towers are free. Your best Budapest view? 👇\n\nThree days that beat the crowds: the Bastion's upper towers free before 9 a.m., Parliament tickets booked weeks ahead, and the Museum of Fine Arts never on a Monday.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#budapest #hungary #fishermansbastion #traveltips #urbantales",
+  "dm": "Day 1: Fisherman's Bastion before 9 a.m. → Matthias Church → Hospital in the Rock → Buda Castle\nDay 2: National Gallery → Castle Museum → Vörösmarty Square → Ferris Wheel → St. Stephen's Basilica → Shoes on the Danube → Parliament → Kossuth Square → Chain Bridge at sunset\nDay 3: Museum of Ethnography → Vajdahunyad Castle → City Park → Heroes' Square → Museum of Fine Arts → Széchenyi Baths\nTip: book the Parliament tour before your trip."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/22c2cb8573a61687be06db6e6ca6801577c5a8c7/reels/days-budapest-es.mp4",
+  "caption": "Bastión de los Pescadores antes de las 9: gratis. ¿Tu mejor vista de Budapest? 👇\n\nTres días para ganarle a las multitudes: las torres del Bastión gratis antes de las 9, el Parlamento reservado con semanas de anticipación y Bellas Artes nunca en lunes.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#budapest #hungria #bastiondelospescadores #tipsdeviaje #urbantales",
+  "dm": "Día 1: Bastión de los Pescadores antes de las 9 → Iglesia de Matías → Hospital en la Roca → Castillo de Buda\nDía 2: Galería Nacional → Museo del Castillo → Plaza Vörösmarty → Noria → Basílica de San Esteban → Zapatos del Danubio → Parlamento → Plaza Kossuth → Puente de las Cadenas al atardecer\nDía 3: Museo de Etnografía → Castillo de Vajdahunyad → Parque de la Ciudad → Plaza de los Héroes → Bellas Artes → Baños Széchenyi\nTip: reserva la visita al Parlamento antes del viaje."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-34430651.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-budapest-and-danube-river-34430651/",
+   "author": "K",
+   "w": 1280,
+   "h": 720,
+   "dur": 15,
+   "query": "Budapest"
+  },
+  {
+   "file": "pexels-9200470.mp4",
+   "url": "https://www.pexels.com/video/the-courtyard-in-front-of-the-fisherman-s-bastion-9200470/",
+   "author": "Matias Mango",
+   "w": 720,
+   "h": 1280,
+   "dur": 8,
+   "query": "Fisherman's Bastion"
+  },
+  {
+   "file": "pexels-33731881.mp4",
+   "url": "https://www.pexels.com/video/exploring-fisherman-s-bastion-in-budapest-33731881/",
+   "author": "Attila Pergel",
+   "w": 1280,
+   "h": 720,
+   "dur": 31,
+   "query": "Fisherman's Bastion"
+  },
+  {
+   "file": "pexels-34430652.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-matthias-church-in-budapest-34430652/",
+   "author": "K",
+   "w": 1280,
+   "h": 720,
+   "dur": 13,
+   "query": "Matthias Church Budapest"
+  },
+  {
+   "file": "pexels-34574436.mp4",
+   "url": "https://www.pexels.com/video/tourists-exploring-historic-buda-castle-in-budapest-34574436/",
+   "author": "Cagatay Kozan",
+   "w": 720,
+   "h": 1280,
+   "dur": 19,
+   "query": "Buda Castle"
+  },
+  {
+   "file": "pexels-34783188.mp4",
+   "url": "https://www.pexels.com/video/night-view-of-st-stephen-s-basilica-budapest-34783188/",
+   "author": "Airam Dato-on",
+   "w": 720,
+   "h": 1280,
+   "dur": 10,
+   "query": "St Stephen's Basilica Budapest"
+  },
+  {
+   "file": "pexels-34430681.mp4",
+   "url": "https://www.pexels.com/video/st-stephen-s-basilica-aerial-view-at-dusk-34430681/",
+   "author": "K",
+   "w": 720,
+   "h": 1280,
+   "dur": 19,
+   "query": "St Stephen's Basilica Budapest"
+  },
+  {
+   "file": "pexels-41246026.mp4",
+   "url": "https://www.pexels.com/video/shoes-on-the-danube-bank-memorial-site-41246026/",
+   "author": "Lucía",
+   "w": 1280,
+   "h": 720,
+   "dur": 8,
+   "query": "Shoes on the Danube"
+  },
+  {
+   "file": "pexels-12200789.mp4",
+   "url": "https://www.pexels.com/video/ships-in-front-of-parliament-12200789/",
+   "author": "Attila Pergel",
+   "w": 1280,
+   "h": 720,
+   "dur": 33,
+   "query": "Shoes on the Danube"
+  },
+  {
+   "file": "pexels-38374245.mp4",
+   "url": "https://www.pexels.com/video/majestic-view-of-hungarian-parliament-building-38374245/",
+   "author": "Ch  Jawad",
+   "w": 720,
+   "h": 1282,
+   "dur": 6,
+   "query": "Hungarian Parliament"
+  },
+  {
+   "file": "pexels-7138127.mp4",
+   "url": "https://www.pexels.com/video/time-lapse-video-of-the-street-7138127/",
+   "author": "Attila Szabados",
+   "w": 1280,
+   "h": 720,
+   "dur": 15,
+   "query": "Chain Bridge Budapest"
+  },
+  {
+   "file": "pexels-34874604.mp4",
+   "url": "https://www.pexels.com/video/majestic-budapest-castle-at-twilight-34874604/",
+   "author": "Airam Dato-on",
+   "w": 720,
+   "h": 1280,
+   "dur": 9,
+   "query": "Vajdahunyad Castle"
+  },
+  {
+   "file": "pexels-34874599.mp4",
+   "url": "https://www.pexels.com/video/enchanting-evening-at-vajdahunyad-castle-34874599/",
+   "author": "Airam Dato-on",
+   "w": 720,
+   "h": 1280,
+   "dur": 10,
+   "query": "Vajdahunyad Castle"
+  },
+  {
+   "file": "pexels-9200498.mp4",
+   "url": "https://www.pexels.com/video/the-millennium-monument-in-budapest-9200498/",
+   "author": "Matias Mango",
+   "w": 720,
+   "h": 1280,
+   "dur": 5,
+   "query": "Heroes Square Budapest"
+  },
+  {
+   "file": "pexels-15700423.mp4",
+   "url": "https://www.pexels.com/video/drone-video-of-the-hero-s-square-in-budapest-hungary-15700423/",
+   "author": "Massimo Donynets",
+   "w": 1280,
+   "h": 720,
+   "dur": 16,
+   "query": "Heroes Square Budapest"
+  }
+ ]
+}
