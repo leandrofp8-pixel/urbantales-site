@@ -131,5 +131,47 @@
     "photographer": "Helena Jankovičová Kováčová",
     "photographer_url": "https://www.pexels.com/@helen1",
     "pexels_url": "https://www.pexels.com/photo/charming-venetian-canal-with-colorful-buildings-30990663/"
+  },
+  "seoul": {
+    "file": "blog-img-seoul.jpg",
+    "query": "Cheonggyecheon Seoul",
+    "photographer": "Theodore Nguyen",
+    "photographer_url": "https://www.pexels.com/@thejourneyofframes",
+    "pexels_url": "https://www.pexels.com/photo/urban-landscape-of-cheonggyecheon-stream-in-seoul-31909231/"
+  },
+  "madrid": {
+    "file": "blog-img-madrid.jpg",
+    "query": "Temple of Debod Madrid",
+    "photographer": "Luis Quintero",
+    "photographer_url": "https://www.pexels.com/@jibarofoto",
+    "pexels_url": "https://www.pexels.com/photo/tourists-visiting-a-monument-by-a-pond-14363709/"
+  },
+  "madrid-sol": {
+    "file": "blog-img-madrid-sol.jpg",
+    "query": "Puerta del Sol Madrid",
+    "photographer": "Walter Cunha",
+    "photographer_url": "https://www.pexels.com/@walter-cunha-2158705182",
+    "pexels_url": "https://www.pexels.com/photo/crowds-gather-in-puerta-del-sol-madrid-35551072/"
+  },
+  "lyon": {
+    "file": "blog-img-lyon.jpg",
+    "query": "Fourviere Lyon",
+    "photographer": "Théo Segantini",
+    "photographer_url": "https://www.pexels.com/@theo-segantini-804002",
+    "pexels_url": "https://www.pexels.com/photo/the-lyon-city-skyline-5773238/"
+  },
+  "edinburgh": {
+    "file": "blog-img-edinburgh.jpg",
+    "query": "Edinburgh Castle",
+    "photographer": "Agnieszka Palmowska",
+    "photographer_url": "https://www.pexels.com/@agnieszka-palmowska-23342",
+    "pexels_url": "https://www.pexels.com/photo/brown-chateau-631911/"
+  },
+  "athens": {
+    "file": "blog-img-athens.jpg",
+    "query": "Acropolis Athens",
+    "photographer": "José Barbosa",
+    "photographer_url": "https://www.pexels.com/@jose-barbosa-3642975",
+    "pexels_url": "https://www.pexels.com/photo/ancient-parthenon-on-athens-acropolis-38439017/"
   }
 }
