@@ -12,6 +12,10 @@ exclude:
   - carousel/drafts/*/cover.jpg
   - carousel/drafts/*/fact*.jpg
   - carousel/drafts/*/screen-*
+# - every PNG: they are the Instagram (English) slides and the .es.png copies. Instagram carousels are off since
+#   22 Nov 2026 (publish_next.py IG_MODE = 'off'); TikTok uses slide-*.es.jpg. If Instagram carousels come back,
+#   remove this line (and the posted-city lines below still keep the site small).
+  - carousel/drafts/*.png
 # - carousels already posted on both Instagram and TikTok (carousel-publisher/state.json) are done.
   - carousel/drafts/amsterdam/
   - carousel/drafts/bangkok/
