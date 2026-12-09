@@ -1043,7 +1043,7 @@
           <div style="display:flex;align-items:center;gap:10px">
             <span id="cmUpdated" style="font-size:0.74rem;color:var(--muted)"></span>
             <button id="cmBackfill" onclick="backfillCountries()" title="Scan all past narrations and fill in their country. Run once to include history; safe to re-run." style="font:inherit;font-size:0.82rem;font-weight:600;border-radius:9px;padding:8px 13px;cursor:pointer;border:1px solid var(--border);background:#141414;color:var(--muted)">⟳ Sync history</button>
-            <button id="cmRefresh" onclick="renderCountriesMap()" style="font:inherit;font-size:0.82rem;font-weight:600;border-radius:9px;padding:8px 13px;cursor:pointer;border:1px solid var(--border);background:#141414;color:var(--text)">↻ Refresh</button>
+            <button id="cmRefresh" onclick="renderCountriesMap(); renderCitiesReached()" style="font:inherit;font-size:0.82rem;font-weight:600;border-radius:9px;padding:8px 13px;cursor:pointer;border:1px solid var(--border);background:#141414;color:var(--text)">↻ Refresh</button>
             <button id="cmDownload" onclick="downloadCountriesMap()" style="font:inherit;font-size:0.82rem;font-weight:600;border-radius:9px;padding:8px 13px;cursor:pointer;border:1px solid var(--primary);background:var(--primary);color:#160b06">⬇ PNG</button>
           </div>
         </div>
@@ -1059,6 +1059,25 @@
           <span style="display:inline-flex;align-items:center;gap:6px"><i style="width:11px;height:11px;border-radius:3px;display:inline-block;background:#23232a;border:1px solid #333"></i> Not yet reached</span>
         </div>
         <div id="cmTop" style="margin-top:16px"></div>
+      </div>
+
+      <!-- 2026-12-09: Cities Reached (GET /admin/analytics/cities-reached) -->
+      <div class="card" style="margin-bottom:24px">
+        <div class="section-header" style="margin-bottom:6px"><h2>🏙️ Cities Reached</h2><span id="crUpdated" style="font-size:0.74rem;color:var(--muted)"></span></div>
+        <div style="font-size:0.8rem;color:var(--muted);margin-bottom:16px">Cities where a real user heard a new story, all-time, walking or exploring from home. Test accounts and offline downloads left out.</div>
+        <div class="grid-4" id="crStats" style="margin-bottom:16px"><div class="card" style="grid-column:1/-1;color:var(--muted);font-size:0.85rem">Loading…</div></div>
+        <div style="background:#141414;border:1px solid var(--border);border-radius:12px;padding:12px">
+          <svg id="crChart" viewBox="0 0 760 240" style="width:100%;height:auto;display:block" role="img" aria-label="New cities per month and running total"></svg>
+          <div style="display:flex;gap:16px;flex-wrap:wrap;font-size:0.74rem;color:var(--muted);margin-top:6px">
+            <span><i style="display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;background:var(--primary)"></i>New cities that month</span>
+            <span><i style="display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;background:var(--blue)"></i>Total cities (running)</span>
+          </div>
+        </div>
+        <div class="grid-2" style="margin:16px 0 0">
+          <div><div style="font-size:0.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;margin-bottom:8px">Newest cities</div><div id="crNewest"></div></div>
+          <div><div style="font-size:0.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;margin-bottom:8px">Cities per country</div><div id="crCountries"></div></div>
+        </div>
+        <div id="crFoot" style="font-size:0.74rem;color:var(--muted);margin-top:14px"></div>
       </div>
 
       <div class="card" style="margin-bottom:24px">
@@ -3795,12 +3814,91 @@ function renderTripRetention(t) {
 // one per tab; charts drawn while hidden are resized when their subtab opens.
 // The countries map is drawn the first time the Content → Places subtab is
 // visible (drawn while hidden it would come out blank).
+// 2026-12-09: Cities Reached card (Places subtab). Real users only, all-time; month bars + running total.
+async function renderCitiesReached() {
+  const stats = document.getElementById('crStats');
+  if (!stats) return;
+  const d = await api('/admin/analytics/cities-reached').catch(() => null);
+  if (!d || d.total_cities === undefined) {
+    stats.innerHTML = '<div class="card" style="grid-column:1/-1;color:var(--muted);font-size:0.85rem">Could not load the cities (the backend may not have it yet).</div>';
+    return;
+  }
+  const MN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const tm = d.this_month || {}, months = d.months || [], byCountry = d.by_country || [], cityTop = (d.cities || [])[0];
+  const monthName = tm.month ? MN[+tm.month.slice(5) - 1] : '';
+  const prevName = months.length > 1 ? MN[+months[months.length - 2].month.slice(5) - 1] : 'last month';
+  // A month is judged on its pace only from day 10 on (fewer days are noise).
+  let badge = null, badgeCls = 'yellow';
+  if (tm.days_in >= 10 && tm.avg_prev_3_months) {
+    const pace = tm.new_cities / tm.days_in * 30.4, ch = (pace - tm.avg_prev_3_months) / tm.avg_prev_3_months * 100;
+    badge = Math.abs(ch) < 5 ? '→ in line with the 3-month avg' : (ch > 0 ? '↑ ' : '↓ ') + `pace ~${Math.round(pace)} vs avg ${tm.avg_prev_3_months}`;
+    badgeCls = Math.abs(ch) < 5 ? 'yellow' : ch > 0 ? 'green' : 'red';
+  }
+  stats.innerHTML =
+    kpiCard('Cities', fmt(d.total_cities), `in ${fmt(d.total_countries)} countries · all-time`) +
+    kpiCard(`New in ${monthName}`, fmt(tm.new_cities),
+      `1–${tm.days_in} ${monthName} · ${prevName} ${fmt(tm.prev_month_new)} · avg ${tm.avg_prev_3_months ?? '—'}/month (3 months before)` +
+      (tm.days_in < 10 ? '<br>Pace shown from day 10' : ''), badge, badgeCls) +
+    kpiCard('Top city', cityTop ? escapeHtml(cityTop.city) : '—', cityTop ? `${fmt(cityTop.users)} listeners · ${fmt(cityTop.stories)} new stories` : '') +
+    kpiCard('Most cities', byCountry[0] ? escapeHtml(byCountry[0].country) : '—',
+      byCountry[0] ? `${byCountry[0].cities} cities` + (byCountry[1] ? ` · then ${escapeHtml(byCountry[1].country)} ${byCountry[1].cities}` : '') : '');
+
+  // Chart: bars = new cities per month (left axis), line = running total (right axis).
+  const svg = document.getElementById('crChart');
+  if (months.length) {
+    const W = 760, H = 240, L = 36, R = 40, T = 16, B = 28, pw = W - L - R, ph = H - T - B;
+    const maxN = Math.max(1, ...months.map(m => m.new_cities)), maxC = Math.max(1, months[months.length - 1].cumulative);
+    const nTop = Math.ceil(maxN / 10) * 10, cTop = Math.ceil(maxC / 50) * 50, bw = pw / months.length;
+    let s = '', pts = [];
+    for (let i = 0; i <= 4; i++) {
+      const y = T + ph - ph * i / 4;
+      s += `<line x1="${L}" x2="${W - R}" y1="${y}" y2="${y}" stroke="#262626"/>` +
+        `<text x="${L - 6}" y="${y + 4}" fill="#888" font-size="10" text-anchor="end">${Math.round(nTop * i / 4)}</text>` +
+        `<text x="${W - R + 6}" y="${y + 4}" fill="#60a5fa" font-size="10">${Math.round(cTop * i / 4)}</text>`;
+    }
+    const every = Math.ceil(months.length / 14);  // keep month labels readable as history grows
+    months.forEach((m, i) => {
+      const last = i === months.length - 1, h = ph * m.new_cities / nTop, x = L + bw * i + bw * .2, y = T + ph - h;
+      const lbl = MN[+m.month.slice(5) - 1] + (m.month.slice(5) === '01' ? ' ' + m.month.slice(2, 4) : '') + (last ? ' *' : '');
+      s += `<rect x="${x}" y="${y}" width="${bw * .6}" height="${h}" rx="3" fill="#FF6B35"${last ? ' fill-opacity=".55"' : ''}><title>${m.month}: ${m.new_cities} new · ${m.cumulative} total</title></rect>` +
+        (bw > 26 ? `<text x="${x + bw * .3}" y="${y - 4}" fill="#f1f1f1" font-size="10" text-anchor="middle">${m.new_cities}</text>` : '') +
+        (i % every === 0 || last ? `<text x="${L + bw * i + bw / 2}" y="${H - 8}" fill="#888" font-size="10" text-anchor="middle">${lbl}</text>` : '');
+      pts.push([L + bw * i + bw / 2, T + ph - ph * m.cumulative / cTop]);
+    });
+    s += `<polyline points="${pts.map(p => p.join(',')).join(' ')}" fill="none" stroke="#60a5fa" stroke-width="2"/>` +
+      pts.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="3" fill="#60a5fa"/>`).join('');
+    const lp = pts[pts.length - 1];
+    s += `<text x="${lp[0] - 6}" y="${Math.max(12, lp[1] - 8)}" fill="#60a5fa" font-size="11" font-weight="700" text-anchor="end">${maxC}</text>`;
+    svg.innerHTML = s;
+  } else {
+    svg.innerHTML = '<text x="380" y="120" fill="#888" font-size="13" text-anchor="middle">No cities yet</text>';
+  }
+
+  const row = 'display:flex;align-items:center;gap:10px;font-size:0.84rem;padding:6px 0;border-bottom:1px solid #222';
+  const day = iso => { const t = new Date(iso.endsWith('Z') ? iso : iso + 'Z'); return t.getUTCDate() + ' ' + MN[t.getUTCMonth()]; };
+  document.getElementById('crNewest').innerHTML = (d.newest || []).slice(0, 8).map(c =>
+    `<div style="${row}"><span style="color:var(--muted);width:52px;flex:none;font-variant-numeric:tabular-nums">${c.first_at ? day(c.first_at) : '—'}</span>` +
+    `<span style="flex:1;min-width:0">${escapeHtml(c.city)} <span style="color:var(--muted);font-size:0.76rem">· ${escapeHtml(c.country || '—')}</span></span></div>`).join('')
+    || '<div style="color:var(--muted);font-size:0.84rem">No cities yet.</div>';
+  const mx = byCountry[0] ? byCountry[0].cities : 1;
+  document.getElementById('crCountries').innerHTML = byCountry.slice(0, 8).map(c =>
+    `<div style="${row}"><span style="width:120px;flex:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${escapeHtml(c.country)}</span>` +
+    `<span style="flex:1;height:6px;background:#222;border-radius:4px;overflow:hidden"><span style="display:block;height:100%;width:${Math.round(c.cities / mx * 100)}%;background:var(--primary);border-radius:4px"></span></span>` +
+    `<span style="width:28px;text-align:right;color:var(--muted);font-variant-numeric:tabular-nums">${c.cities}</span></div>`).join('');
+  const regions = d.region_level || [];
+  document.getElementById('crFoot').textContent = `* ${monthName} so far (${tm.days_in} days). A city counts from the first new story there; playing a saved story adds no record.` +
+    (regions.length ? ` Not counted as cities: ${regions.length} region-level names (e.g. ${regions.slice(0, 3).map(r => r.name).join(', ')}), where Google gave no town.` : '') +
+    (d.unknown_city_stories ? ` ${fmt(d.unknown_city_stories)} stories had no city.` : '');
+  document.getElementById('crUpdated').textContent = 'Updated ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+}
+
 function ensureCountriesMap() {
   const tab = document.getElementById('panel-content');
   const sub = document.querySelector('#panel-content .panel-sub[data-sub="places"]');
   if (_countriesMapLoaded || !tab || !tab.classList.contains('active') || !sub || sub.hidden) return;
   _countriesMapLoaded = true;
   renderCountriesMap();
+  renderCitiesReached();
 }
 
 // B2B Partners (Trip Pass agencies) loads when its subtab is first opened.
