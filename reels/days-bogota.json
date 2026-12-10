@@ -1,0 +1,135 @@
+{
+ "slug": "days-bogota",
+ "landmark": "Bogotá · 2 days",
+ "city": "Bogotá",
+ "series": "days",
+ "hook_style": "mistake",
+ "hook_type": "unpopular",
+ "story": "The Gold Museum is closed every Monday, even on holidays: La Candelaria on day 1, parks and museums on day 2.",
+ "sources": [
+  "https://bogota.gov.co/que-hacer/cultura/planes-en-bogota-visita-el-museo-del-oro-durante-el-2025",
+  "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/horarios-y-precios-de-entrada-los-museos-de-bogota-foto",
+  "https://urbantales.net/tour.html?bundle=fdd8f7d8-ad2b-40bd-b44e-c87ee2046dc3&lang=es",
+  "https://www.pexels.com/video/centro-internacional-de-bogota-27072824/",
+  "https://www.pexels.com/video/bogota-vista-aerea-19593286/",
+  "https://www.pexels.com/video/capitol-building-in-downtown-bogota-at-sunrise-34736954/",
+  "https://www.pexels.com/video/explore-plaza-bolivar-in-bogota-colombia-39269080/",
+  "https://www.pexels.com/video/historic-plaza-bolivar-in-bogota-colombia-37151628/",
+  "https://www.pexels.com/video/carrea-septima-de-comerciantes-20260712/",
+  "https://www.pexels.com/video/cerro-de-monserrate-01-18092718/",
+  "https://www.pexels.com/video/scenic-view-of-bogota-s-historic-center-37151627/",
+  "https://www.pexels.com/video/plaza-in-bogota-13834578/",
+  "https://www.pexels.com/video/aerial-view-of-scenic-lake-in-city-park-37195970/"
+ ],
+ "week": "2026-12-09",
+ "created": "2026-12-09T14:27",
+ "media_sha": "22c2cb8573a61687be06db6e6ca6801577c5a8c7",
+ "ig_lang": "es",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=fdd8f7d8-ad2b-40bd-b44e-c87ee2046dc3&lang=es",
+  "bundle": "fdd8f7d8-ad2b-40bd-b44e-c87ee2046dc3",
+  "lang": "es"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/22c2cb8573a61687be06db6e6ca6801577c5a8c7/reels/days-bogota-en.mp4",
+  "caption": "Bogotá mistake: the Gold Museum on a Monday. Unpopular opinion: go on a Sunday. 👇\n\nTwo days that beat the crowds: the Gold Museum is closed every Monday, even on holidays, and free on Sundays; the National Museum is closed on Mondays too.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#bogota #colombia #museodeloro #traveltips #urbantales",
+  "dm": "Day 1: Bolívar Square → Primada Cathedral → Botero Museum → Gold Museum → Quinta de Bolívar\nDay 2: Independence Park → Planetarium → National Museum → Virgilio Barco Library → Simón Bolívar Park → Botanical Garden\nTip: the Gold Museum is closed on Mondays, even on holidays, and free on Sundays."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/22c2cb8573a61687be06db6e6ca6801577c5a8c7/reels/days-bogota-es.mp4",
+  "caption": "El error en Bogotá: el Museo del Oro en lunes. Opinión impopular: ve en domingo. 👇\n\nDos días para ganarle a las multitudes: el Museo del Oro cierra todos los lunes, incluso festivos, y es gratis los domingos; el Museo Nacional también cierra los lunes.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#bogota #colombia #museodeloro #tipsdeviaje #urbantales",
+  "dm": "Día 1: Plaza de Bolívar → Catedral Primada → Museo Botero → Museo del Oro → Quinta de Bolívar\nDía 2: Parque de la Independencia → Planetario → Museo Nacional → Biblioteca Virgilio Barco → Parque Simón Bolívar → Jardín Botánico\nTip: el Museo del Oro cierra los lunes, incluso festivos, y es gratis los domingos."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-19593286.mp4",
+   "url": "https://www.pexels.com/video/bogota-vista-aerea-19593286/",
+   "author": "Juan David Palacio Mesa",
+   "w": 1280,
+   "h": 720,
+   "dur": 18,
+   "query": "Bogota"
+  },
+  {
+   "file": "pexels-27072824.mp4",
+   "url": "https://www.pexels.com/video/centro-internacional-de-bogota-27072824/",
+   "author": "Julián Armando Santos",
+   "w": 1280,
+   "h": 720,
+   "dur": 43,
+   "query": "Bogota Colombia city"
+  },
+  {
+   "file": "pexels-39269080.mp4",
+   "url": "https://www.pexels.com/video/explore-plaza-bolivar-in-bogota-colombia-39269080/",
+   "author": "Julián Armando Santos",
+   "w": 1280,
+   "h": 720,
+   "dur": 29,
+   "query": "Plaza de Bolivar Bogota"
+  },
+  {
+   "file": "pexels-20260712.mp4",
+   "url": "https://www.pexels.com/video/carrea-septima-de-comerciantes-20260712/",
+   "author": "Laura Zuluaga",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "La Candelaria Bogota"
+  },
+  {
+   "file": "pexels-34736954.mp4",
+   "url": "https://www.pexels.com/video/capitol-building-in-downtown-bogota-at-sunrise-34736954/",
+   "author": "Julián Armando Santos",
+   "w": 1280,
+   "h": 720,
+   "dur": 41,
+   "query": "Museo del Oro Bogota"
+  },
+  {
+   "file": "pexels-18092718.mp4",
+   "url": "https://www.pexels.com/video/cerro-de-monserrate-01-18092718/",
+   "author": "Ricardo Perez",
+   "w": 1280,
+   "h": 720,
+   "dur": 41,
+   "query": "Monserrate Bogota"
+  },
+  {
+   "file": "pexels-37151628.mp4",
+   "url": "https://www.pexels.com/video/historic-plaza-bolivar-in-bogota-colombia-37151628/",
+   "author": "Julián Armando Santos",
+   "w": 1280,
+   "h": 720,
+   "dur": 21,
+   "query": "Museo Nacional Bogota"
+  },
+  {
+   "file": "pexels-37195970.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-scenic-lake-in-city-park-37195970/",
+   "author": "Juan Camilo Trujillo  Botero 🇨🇴📸",
+   "w": 1280,
+   "h": 720,
+   "dur": 14,
+   "query": "Simon Bolivar park lake Bogota"
+  },
+  {
+   "file": "pexels-13834578.mp4",
+   "url": "https://www.pexels.com/video/plaza-in-bogota-13834578/",
+   "author": "Sergio Cicuamia",
+   "w": 1366,
+   "h": 720,
+   "dur": 8,
+   "query": "Simon Bolivar park lake Bogota"
+  },
+  {
+   "file": "pexels-37151627.mp4",
+   "url": "https://www.pexels.com/video/scenic-view-of-bogota-s-historic-center-37151627/",
+   "author": "Julián Armando Santos",
+   "w": 1280,
+   "h": 720,
+   "dur": 23,
+   "query": "Bogota park"
+  }
+ ]
+}

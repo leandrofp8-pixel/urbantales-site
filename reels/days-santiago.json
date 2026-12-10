@@ -1,0 +1,159 @@
+{
+ "slug": "days-santiago",
+ "landmark": "Santiago · 2 days",
+ "city": "Santiago",
+ "series": "days",
+ "hook_style": "wrong_order",
+ "hook_type": "pick_one",
+ "story": "Historic centre from La Moneda to Santa Lucía Hill, then San Cristóbal Hill and Sky Costanera before the last 9 p.m. elevator.",
+ "sources": [
+  "https://www.cultura.gob.cl/museos/museo-nacional-de-bellas-artes/",
+  "https://www.meteored.cl/noticias/actualidad/16-museos-de-santiago-que-te-esperan-con-entrada-gratuita.html",
+  "https://skycostanera.cl/en/frequently-asked-questions",
+  "https://www.skycostanera.cl/en",
+  "https://skycostanera.cl/en/rates-and-schedules",
+  "https://chile.travel/en/attractions/sky-costanera/",
+  "https://urbantales.net/tour.html?bundle=40a8f99c-0fd5-4c6e-bf0f-d84de583a123&lang=es",
+  "https://www.pexels.com/video/aerial-view-of-santiago-cityscape-41288391/",
+  "https://www.pexels.com/video/aerial-view-of-santiago-with-andes-mountains-33585295/",
+  "https://www.pexels.com/video/chile-santiago-plaza-de-armas-20452932/",
+  "https://www.pexels.com/video/iconic-government-building-on-sunny-day-38238171/",
+  "https://www.pexels.com/video/aerial-view-of-metropolitan-cathedral-of-santiago-40934420/",
+  "https://www.pexels.com/video/stunning-view-of-historic-castillo-hidalgo-40934424/",
+  "https://www.pexels.com/video/aerial-view-of-santiago-cityscape-from-above-37008574/",
+  "https://www.pexels.com/video/mountains-cable-car-moutains-20453027/",
+  "https://www.pexels.com/video/chile-cable-car-santiago-20453024/",
+  "https://www.pexels.com/video/aerial-view-of-santiago-city-skyline-at-daytime-41288390/",
+  "https://www.pexels.com/video/stunning-cityscape-view-of-santiago-with-cable-cars-37057437/",
+  "https://www.pexels.com/video/mountain-andes-mountains-20453025/"
+ ],
+ "week": "2026-12-09",
+ "created": "2026-12-09T14:27",
+ "media_sha": "22c2cb8573a61687be06db6e6ca6801577c5a8c7",
+ "ig_lang": "es",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=40a8f99c-0fd5-4c6e-bf0f-d84de583a123&lang=es",
+  "bundle": "40a8f99c-0fd5-4c6e-bf0f-d84de583a123",
+  "lang": "es"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/22c2cb8573a61687be06db6e6ca6801577c5a8c7/reels/days-santiago-en.mp4",
+  "caption": "Most people see Santiago in the wrong order. Santa Lucía or San Cristóbal? 👇\n\nTwo days that beat the crowds: the Fine Arts Museum never on a Monday, and Sky Costanera before the last elevator at 9 p.m., with the Andes at sunset.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#santiago #chile #santiagodechile #traveltips #urbantales",
+  "dm": "Day 1: La Moneda → Plaza de Armas → Central Market → Fine Arts Museum → Santa Lucía Hill\nDay 2: National Zoo → Metropolitan Park (San Cristóbal Hill) → Sculpture Park → Costanera Center → Sky Costanera\nTip: the Fine Arts Museum is closed on Mondays; the last elevator up Sky Costanera is at 9 p.m."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/22c2cb8573a61687be06db6e6ca6801577c5a8c7/reels/days-santiago-es.mp4",
+  "caption": "La mayoría recorre Santiago en el orden equivocado. ¿Santa Lucía o San Cristóbal? 👇\n\nDos días para ganarle a las multitudes: Bellas Artes nunca en lunes, y el Sky Costanera antes del último ascensor de las 21:00, con los Andes al atardecer.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#santiago #chile #santiagodechile #tipsdeviaje #urbantales",
+  "dm": "Día 1: La Moneda → Plaza de Armas → Mercado Central → Museo Nacional de Bellas Artes → Cerro Santa Lucía\nDía 2: Zoológico Nacional → Parque Metropolitano (Cerro San Cristóbal) → Parque de las Esculturas → Costanera Center → Sky Costanera\nTip: Bellas Artes cierra los lunes; el último ascensor del Sky Costanera sube a las 21:00."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-20453024.mp4",
+   "url": "https://www.pexels.com/video/chile-cable-car-santiago-20453024/",
+   "author": "The Forge Creators",
+   "w": 1280,
+   "h": 720,
+   "dur": 11,
+   "query": "Santiago Chile"
+  },
+  {
+   "file": "pexels-20453027.mp4",
+   "url": "https://www.pexels.com/video/mountains-cable-car-moutains-20453027/",
+   "author": "The Forge Creators",
+   "w": 720,
+   "h": 1280,
+   "dur": 6,
+   "query": "Santiago Chile"
+  },
+  {
+   "file": "pexels-41288391.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-santiago-cityscape-41288391/",
+   "author": "Evgenij Mikhailov",
+   "w": 1280,
+   "h": 720,
+   "dur": 14,
+   "query": "Santiago Chile"
+  },
+  {
+   "file": "pexels-20452932.mp4",
+   "url": "https://www.pexels.com/video/chile-santiago-plaza-de-armas-20452932/",
+   "author": "The Forge Creators",
+   "w": 720,
+   "h": 1280,
+   "dur": 9,
+   "query": "Palacio de La Moneda"
+  },
+  {
+   "file": "pexels-38238171.mp4",
+   "url": "https://www.pexels.com/video/iconic-government-building-on-sunny-day-38238171/",
+   "author": "Leandro Inácio",
+   "w": 720,
+   "h": 1280,
+   "dur": 14,
+   "query": "Palacio de La Moneda"
+  },
+  {
+   "file": "pexels-40934420.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-metropolitan-cathedral-of-santiago-40934420/",
+   "author": "Suarez Media",
+   "w": 1280,
+   "h": 720,
+   "dur": 36,
+   "query": "Plaza de Armas Santiago"
+  },
+  {
+   "file": "pexels-37057437.mp4",
+   "url": "https://www.pexels.com/video/stunning-cityscape-view-of-santiago-with-cable-cars-37057437/",
+   "author": "Aldo Aravena",
+   "w": 720,
+   "h": 1280,
+   "dur": 10,
+   "query": "Cerro San Cristobal Santiago"
+  },
+  {
+   "file": "pexels-37008574.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-santiago-cityscape-from-above-37008574/",
+   "author": "Aldo Aravena",
+   "w": 1280,
+   "h": 720,
+   "dur": 11,
+   "query": "Cerro San Cristobal Santiago"
+  },
+  {
+   "file": "pexels-40934424.mp4",
+   "url": "https://www.pexels.com/video/stunning-view-of-historic-castillo-hidalgo-40934424/",
+   "author": "Suarez Media",
+   "w": 1280,
+   "h": 720,
+   "dur": 22,
+   "query": "Cerro San Cristobal Santiago"
+  },
+  {
+   "file": "pexels-41288390.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-santiago-city-skyline-at-daytime-41288390/",
+   "author": "Evgenij Mikhailov",
+   "w": 1280,
+   "h": 720,
+   "dur": 13,
+   "query": "Santiago Chile Andes skyline"
+  },
+  {
+   "file": "pexels-20453025.mp4",
+   "url": "https://www.pexels.com/video/mountain-andes-mountains-20453025/",
+   "author": "The Forge Creators",
+   "w": 1280,
+   "h": 720,
+   "dur": 8,
+   "query": "Santiago Chile Andes skyline"
+  },
+  {
+   "file": "pexels-33585295.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-santiago-with-andes-mountains-33585295/",
+   "author": "Wladimir Guevara",
+   "w": 1280,
+   "h": 720,
+   "dur": 87,
+   "query": "Santiago Chile Andes skyline"
+  }
+ ]
+}
