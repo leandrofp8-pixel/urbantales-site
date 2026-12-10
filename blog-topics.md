@@ -54,6 +54,9 @@ already in this repo, so the post's CTAs and internal links can point to it.
 
 | Type | City | Angle |
 |---|---|---|
+| City Guide | Seville | Seville on Three Kings' Eve: the 1918 parade, the Tobacco Factory of Carmen, and a walk to the Plaza de España (Scout 10 Dec: The Ateneo's parade is the afternoon of Jan 5, 2027 and leaves from beside the University (https://okdiario.com/andalucia/cabalgata-reyes-2026-sevilla-que-hora-recorrido-calles-cortadas-como-ir-transporte-publico-16008843).) |
+| City Guide | Copenhagen | Copenhagen at Christmas: a self-guided walk from Tivoli to Nyhavn, and why a king let Tivoli open (Scout 10 Dec: Christmas at Tivoli runs until Jan 3, 2027 (https://deeparrival.com/news/tivoli-gardens-christmas-november-13-2026-january-3-2027/).) |
+| Hidden Story | London | Westminster Abbey's first coronation: how William the Conqueror's crowning set London on fire, Christmas Day 1066 (Scout 10 Dec: The 960th anniversary is Dec 25, 2026 (https://en.wikipedia.org/wiki/Coronation_of_William_the_Conqueror). Check it doesn't overlap the existing 'Hidden Story: London' post.) |
 
 The formal Queue is now empty (see the 2026-11-30 run note below for why, and what the next run should do). Budapest (City Guide — Christmas market walk) was dropped from the list after sitting unconfirmed for two runs; as of 2026-10-28, independent sources mostly converged on a mid-November open (several cite Nov 13, one Nov 15) through Dec 31/Jan 1 for both Vörösmarty Square and the St. Stephen's Basilica market, but the two official sites (vorosmartyclassicxmas.hu, adventbazilika.hu) weren't cited as confirming an exact date — if it comes up again, either wait for official confirmation or use vaguer "mid-November" phrasing.
 
