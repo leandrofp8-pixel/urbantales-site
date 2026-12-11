@@ -1,0 +1,105 @@
+{
+ "slug": "kyoto-fushimi-inari",
+ "format": "C",
+ "landmark": "Fushimi Inari Taisha (Senbon Torii)",
+ "city": "Kyoto",
+ "hook_type": "own_story",
+ "story": "Open 24 hours and free, packed in the lower torii tunnels from late morning to early afternoon, near empty early: arrive before 8. Every gate was donated by a person or company, with the name written on the back.",
+ "sources": [
+  "https://www.lonelyplanet.com/articles/guide-to-fushimi-inari",
+  "https://agoda.com/travel-guides/japan/kyoto/fushimi-inari-opening-hours-best-times-for-sunrise-magic",
+  "https://www.gtn.co.jp/magazine/en_us/article173/",
+  "https://www.japan-guide.com/e/e3915.html",
+  "https://www.kanpai-japan.com/kyoto/fushimi-inari-taisha",
+  "https://www.his-usa.com/destination-japan/blog/fushimi_inari-taisha.html",
+  "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202010/202010_07_en.html",
+  "https://pixabay.com/videos/id-53789/"
+ ],
+ "week": "2026-W51",
+ "created": "2026-12-11T07:53",
+ "media_sha": "4bdc37f4f8b08f07845200dcf93cc5856443d6d0",
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/4bdc37f4f8b08f07845200dcf93cc5856443d6d0/reels/kyoto-fushimi-inari-es.mp4",
+  "caption": "Fushimi Inari al mediodía vs a las 7. ¿Lo más temprano que madrugaste por un lugar? 👇\n\nFushimi Inari Taisha, en Kioto, nunca cierra y la entrada es gratis, pero de media mañana a primera hora de la tarde los túneles de torii de abajo se llenan. Llega antes de las 8. Cada puerta fue donada por una persona o una empresa, con su nombre escrito atrás.\n\nCada monumento tiene una historia así. Urban Tales te la cuenta mientras caminas.\n.\n.\n.\n#Kioto #FushimiInari #Japon #TipsDeViaje #UrbanTales",
+  "dm": "Son unas 10.000 puertas que suben el monte Inari, de 233 metros. Junto a cada nombre está la fecha de la donación, casi siempre en años de la era japonesa: \"Heisei 17\" es 2005. Las guías hablan de cientos de miles de yenes incluso por una puerta pequeña, y más de un millón por una grande."
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/4bdc37f4f8b08f07845200dcf93cc5856443d6d0/reels/kyoto-fushimi-inari-en.mp4",
+  "caption": "Fushimi Inari at noon vs 7 a.m. What's the earliest you've ever woken up for a place? 👇\n\nFushimi Inari Taisha in Kyoto never closes and is free to enter, but from late morning to early afternoon the lower torii tunnels are packed. Get there before 8. Each gate was donated by a person or a company, with the donor's name written on the back.\n\nEvery landmark has a story like this. Urban Tales plays them as you walk past.\n.\n.\n.\n#Kyoto #FushimiInari #Japan #TravelTips #UrbanTales",
+  "dm": "There are around 10,000 gates, climbing Mount Inari, which is 233 metres high. Next to each name is the date of the gift, usually in Japanese era years: \"Heisei 17\" means 2005. Guides quote hundreds of thousands of yen even for a small gate, and over a million for a large one."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-20666879.mp4",
+   "url": "https://www.pexels.com/video/a-man-in-a-hat-is-walking-through-an-orange-tunnel-20666879/",
+   "author": "Tien Nguyen",
+   "w": 720,
+   "h": 1280,
+   "dur": 20,
+   "query": "Fushimi Inari"
+  },
+  {
+   "file": "pexels-20666881.mp4",
+   "url": "https://www.pexels.com/video/the-walkway-is-lined-with-orange-tori-gates-20666881/",
+   "author": "Tien Nguyen",
+   "w": 720,
+   "h": 1280,
+   "dur": 9,
+   "query": "Fushimi Inari"
+  },
+  {
+   "file": "pexels-17431744.mp4",
+   "url": "https://www.pexels.com/video/people-walking-through-a-tunnel-of-orange-tori-gates-17431744/",
+   "author": "Huu Huynh",
+   "w": 1280,
+   "h": 720,
+   "dur": 95,
+   "query": "Fushimi Inari"
+  },
+  {
+   "file": "pexels-17431759.mp4",
+   "url": "https://www.pexels.com/video/people-are-standing-in-line-at-a-shrine-17431759/",
+   "author": "Huu Huynh",
+   "w": 1280,
+   "h": 720,
+   "dur": 119,
+   "query": "Fushimi Inari"
+  },
+  {
+   "file": "pexels-17431770.mp4",
+   "url": "https://www.pexels.com/video/people-walking-through-a-tunnel-of-orange-tori-gates-17431770/",
+   "author": "Huu Huynh",
+   "w": 1280,
+   "h": 720,
+   "dur": 86,
+   "query": "Fushimi Inari"
+  },
+  {
+   "file": "pixabay-53789.mp4",
+   "url": "https://pixabay.com/videos/id-53789/",
+   "author": "Close-UpStock",
+   "w": 3840,
+   "h": 2160,
+   "dur": 22,
+   "query": "Fushimi Inari crowd"
+  },
+  {
+   "file": "pexels-9494252.mp4",
+   "url": "https://www.pexels.com/video/the-fushimi-inari-shrine-in-japan-9494252/",
+   "author": "L R.J.",
+   "w": 1280,
+   "h": 720,
+   "dur": 51,
+   "query": "Fushimi Inari empty"
+  },
+  {
+   "file": "pexels-5856172.mp4",
+   "url": "https://www.pexels.com/video/red-pillars-with-japanese-writings-5856172/",
+   "author": "The Instagrapher",
+   "w": 1366,
+   "h": 720,
+   "dur": 3,
+   "query": "Fushimi Inari morning"
+  }
+ ]
+}
