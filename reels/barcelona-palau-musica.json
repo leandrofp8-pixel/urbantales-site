@@ -1,0 +1,30 @@
+{
+ "slug": "barcelona-palau-musica",
+ "format": "A",
+ "landmark": "Palau de la Música Catalana, from the Casa Batlló queue",
+ "city": "Barcelona",
+ "hook_type": "consensus",
+ "story": "A 17-minute walk (1.28 km) from the Casa Batlló queue, the Palau de la Música sits on a cramped corner with little daylight, so the light comes in through a stained-glass skylight, and 18 muses on stage are half sculpture, half mosaic.",
+ "sources": [
+  "https://www.palaumusica.cat/en/how-was-the-palau-de-la-musica-catalana-built_1676131",
+  "https://en.wikipedia.org/wiki/Palau_de_la_M%C3%BAsica_Catalana",
+  "https://patrimoni.gencat.cat/en/node/1368",
+  "https://routing.openstreetmap.de/routed-foot/route/v1/foot/2.1646961,41.3915446;2.1752316,41.3875837?overview=false",
+  "https://www.thetraveler.org/what-to-know-before-visiting-casa-batllo-for-the-first-time/",
+  "https://attractiontix.co.uk/tickets/casa-batllo-tickets"
+ ],
+ "week": "2026-W51",
+ "created": "2026-12-11T07:53",
+ "media_sha": "4bdc37f4f8b08f07845200dcf93cc5856443d6d0",
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/4bdc37f4f8b08f07845200dcf93cc5856443d6d0/reels/barcelona-palau-musica-es.mp4",
+  "caption": "Todos hacen fila en la Casa Batlló. El Palau de la Música vale más. ¿De acuerdo? 👇\n\nA 17 minutos a pie de la Casa Batlló, el Palau de la Música Catalana está en una esquina de dos calles estrechas donde casi no llegaba la luz. Por eso Domènech i Montaner hizo entrar la luz desde arriba, por un techo de vitrales, y llenó el escenario con dieciocho musas que son mitad escultura y mitad mosaico.\n\nCada monumento tiene una historia así. Urban Tales te la cuenta mientras caminas.\n.\n.\n.\n#Barcelona #PalauDeLaMusica #CasaBatllo #Modernismo #ViajarPorEuropa",
+  "dm": "Mira el arco sobre el escenario. A la derecha, las valquirias de Wagner, esculpidas por Pablo Gargallo, salen cabalgando de la pared sobre un busto de Beethoven; a la izquierda, el busto del director de coros Anselm Clavé está bajo un árbol de piedra. Música popular de un lado, clásica del otro, unidas en lo alto del arco, en una sala inaugurada el 9 de febrero de 1908 para una sociedad coral."
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/4bdc37f4f8b08f07845200dcf93cc5856443d6d0/reels/barcelona-palau-musica-en.mp4",
+  "caption": "Everyone queues at Casa Batlló. The Palau de la Música is the better visit. Agree? 👇\n\nA 17-minute walk from Casa Batlló, the Palau de la Música Catalana sits on a corner of two narrow streets where daylight barely reached. So Domènech i Montaner brought the light in from above, through a stained-glass skylight, and put eighteen muses on the stage that are half sculpture, half mosaic.\n\nEvery landmark has a story like this. Urban Tales plays them as you walk past.\n.\n.\n.\n#Barcelona #PalauDeLaMusica #CasaBatllo #Modernisme #TravelTips",
+  "dm": "Look up at the arch over the stage. On the right, Wagner's Valkyries, sculpted by Pablo Gargallo, ride out of the wall above a bust of Beethoven; on the left, a bust of the choir director Anselm Clavé sits under a stone tree. Folk music on one side, classical on the other, meeting at the top of the arch, in a hall opened on 9 February 1908 for a choral society."
+ },
+ "footage_credits": []
+}
