@@ -205,7 +205,10 @@
     </div>
   </div>
 
-  <!-- WALK-POINTER -->
+  <div class="walk-pointer">
+    <span class="pin">2</span>
+    <span>Westminster Abbey is stop 2 of a free 5-stop walk through royal Westminster. <a href="#walk">See the route ↓</a></span>
+  </div>
 
   <p class="lede">William the Conqueror was crowned King of England inside Westminster Abbey on Christmas Day, 1066 — and before the ceremony even ended, Norman soldiers outside had set fire to the street, convinced a riot had broken out inside.</p>
 
@@ -239,25 +242,37 @@
 
   <p>The Abbey standing there today looks nothing like a crime scene, and most people walking past it toward Parliament Square have no reason to think of it as one. But the building's entire run as England's coronation church started with a king who genuinely wasn't sure whether the city he'd just conquered was rising against him — and for about an hour, in the smoke outside Westminster Abbey, neither was anyone else.</p>
 
-  <!-- WALK-CARD -->
+  <section class="walk" id="walk" aria-labelledby="walk-title">
+    <div class="walk-head">
+      <span class="walk-label">Walk this route</span>
+      <h3 id="walk-title">Royal Westminster, from Parliament to the Palace</h3>
+      <div class="walk-facts"><span><b>5 stops</b></span><span><b>3.6 km</b></span><span>about <b>50 min</b> of walking, plus time at each stop</span><span>a story at every stop</span></div>
+    </div>
+    <ol class="stops">
+      <li class="stop"><span class="n">1</span><div><div class="name">Houses of Parliament &amp; Big Ben</div><div class="hook">Built on the footprint of a royal palace that burned down in 1834</div></div></li>
+      <li class="stop here"><span class="n">2</span><div><div class="name">Westminster Abbey<span class="tag">This story</span></div><div class="hook">Where an 11th-century coronation nearly burned down the street outside</div></div></li>
+      <li class="stop"><span class="n">3</span><div><div class="name">Downing Street</div><div class="hook">Number 10 has had the same black door since the 1770s</div></div></li>
+      <li class="stop"><span class="n">4</span><div><div class="name">Horse Guards Parade</div><div class="hook">Soldiers have mounted guard on this spot since Henry VIII kept a tiltyard here</div></div></li>
+      <li class="stop"><span class="n">5</span><div><div class="name">Buckingham Palace</div><div class="hook">The balcony wave is barely a century old</div></div></li>
+    </ol>
+    <div class="walk-actions">
+      <a class="open-walk" href="https://urbantales.net/tour.html?id=6b1c137ecda2f502bdcbaaed&amp;utm_source=blog&amp;utm_campaign=westminster-abbey-coronation-history"><img src="icon.png" alt="">Open this walk in Urban Tales</a>
+      <p class="walk-sub">Save this tour in the app and download it for offline listening with a paid plan covering the tour.</p>
+      <p class="walk-sub">Free to start. No app yet? The link opens the walk's page with a story preview and download links.</p>
+      <div class="app-cta-badges">
+        <a href="https://apps.apple.com/app/id6760130598" class="store-badge">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          <span><small>Download on the</small><strong>App Store</strong></span>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.urbantales.app" class="store-badge">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M3.18 23.76c.3.16.64.2.98.1l11.53-11.53L12 8.64 3.18 23.76z" fill="#EA4335"/><path d="M20.58 10.42l-2.8-1.6-3.27 3.27 3.27 3.27 2.82-1.61a1.6 1.6 0 000-2.8l-.02-.03z" fill="#FBBC04"/><path d="M3.18 23.76L12 8.64l-8.82-5.12A1.6 1.6 0 001.6 5v14a1.6 1.6 0 001.58 1.76z" fill="#34A853"/><path d="M3.18.24A1.6 1.6 0 001.6 2v.24L12 8.64l2.78-2.78L3.18.24z" fill="#4285F4"/></svg>
+          <span><small>Get it on</small><strong>Google Play</strong></span>
+        </a>
+      </div>
+    </div>
+  </section>
 
-  <script type="application/json" id="walk-spec">
-  {
-    "name": "Royal Westminster, from Parliament to the Palace",
-    "city": "London, United Kingdom",
-    "mode": "walk",
-    "story": 2,
-    "pointer": "Westminster Abbey is stop 2 of a free 5-stop walk through royal Westminster.",
-    "stops": [
-      {"query": "Houses of Parliament", "name": "Houses of Parliament & Big Ben", "hook": "Built on the footprint of a royal palace that burned down in 1834"},
-      {"query": "Westminster Abbey", "name": "Westminster Abbey", "hook": "Where an 11th-century coronation nearly burned down the street outside"},
-      {"query": "10 Downing Street", "name": "Downing Street", "hook": "Number 10 has had the same black door since the 1770s"},
-      {"query": "Horse Guards Parade", "name": "Horse Guards Parade", "hook": "Soldiers have mounted guard on this spot since Henry VIII kept a tiltyard here"},
-      {"query": "Buckingham Palace", "name": "Buckingham Palace", "hook": "The balcony wave is barely a century old"}
-    ]
-  }
-  </script>
-
+  
   <section class="keep-exploring" style="margin:32px 0 8px;padding:20px 22px;border:1px solid var(--line,#e5e0d8);border-radius:14px">
     <h2 style="margin:0 0 10px;font-size:1.25em">Keep exploring London</h2>
     <p style="margin:0"><a href="https://urbantales.net/london.html"><strong>London audio guide</strong></a>: every landmark in London, with the story the app tells you there.</p>
