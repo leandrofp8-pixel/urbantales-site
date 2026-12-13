@@ -1,0 +1,218 @@
+{
+ "slug": "days-porto",
+ "landmark": "Porto · 2 days",
+ "city": "Porto",
+ "series": "days",
+ "hook_style": "save",
+ "hook_type": "pick_one",
+ "story": "Gaia cellars, Ribeira, Cathedral, Clérigos and Bolhão (closed Sundays) to the Luís I Bridge and Jardim do Morro at sunset; day two Livraria Lello at the 9 a.m. opening with a timed ticket, Clérigos Tower, Bolsa, São Francisco and the Crystal Palace gardens.",
+ "sources": [
+  "https://mercadobolhao.pt/en/contacts/",
+  "https://mercadobolhao.pt/en/faqs/",
+  "https://livrarialello.pt/en/faqs/",
+  "https://livrarialello.pt/en/how-to-visit-us",
+  "https://livrarialello.pt/en/schedules-and-rules",
+  "https://cdn.fodors.com/world/europe/portugal/porto-and-the-north/places/porto/things-to-do/sights",
+  "https://www.inyourpocket.com/portugal/top-attractions-in-porto_76972f"
+ ],
+ "week": "2026-12-12",
+ "created": "2026-12-12T15:07",
+ "media_sha": "6b2cdfc3abd34015bb0dca6016e28eb0edabdfb1",
+ "ig_lang": "en",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=ac140b8f-c4f1-4ca7-8975-33f759d0056b&lang=en",
+  "bundle": "ac140b8f-c4f1-4ca7-8975-33f759d0056b",
+  "lang": "en"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/6b2cdfc3abd34015bb0dca6016e28eb0edabdfb1/reels/days-porto-en.mp4",
+  "caption": "Save this before you go to Porto. Livraria Lello at 9 or Clérigos Tower first? 👇\n\nTwo days that beat the crowds: Bolhão Market any day but Sunday, Livraria Lello at the 9 a.m. opening with a timed ticket booked online, and sunset from Jardim do Morro.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#porto #portugal #portotravel #traveltips #urbantales",
+  "dm": "Porto · 2 days\nDay 1: Caves Cálem → Ribeira → Porto Cathedral → Virtudes garden → Clérigos Church → Bolhão Market → Chapel of Souls → Luís I Bridge → Jardim do Morro at sunset\nDay 2: Livraria Lello at 9 → Clérigos Tower → Palácio da Bolsa → Church of Saint Francis → Crystal Palace gardens\nTip: book Lello's timed ticket online; Bolhão is closed on Sundays."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/6b2cdfc3abd34015bb0dca6016e28eb0edabdfb1/reels/days-porto-es.mp4",
+  "caption": "Guarda esto antes de ir a Oporto. ¿Lello a las 9 o la Torre de los Clérigos? 👇\n\nDos días para ganarle a las multitudes: el Mercado do Bolhão cualquier día menos el domingo, la Livraria Lello a las 9 con entrada con horario comprada en línea y el atardecer desde el Jardim do Morro.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#oporto #portugal #viajeaportugal #tipsdeviaje #urbantales"
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-19909834.mp4",
+   "url": "https://www.pexels.com/video/porto-aerial-19909834/",
+   "author": "Aaron Hairston",
+   "w": 1280,
+   "h": 720,
+   "dur": 28,
+   "query": "Porto aerial"
+  },
+  {
+   "file": "pexels-34395949.mp4",
+   "url": "https://www.pexels.com/video/drone-view-of-porto-portugal-with-clerigos-tower-34395949/",
+   "author": "K",
+   "w": 1280,
+   "h": 720,
+   "dur": 18,
+   "query": "Porto aerial"
+  },
+  {
+   "file": "pexels-34395910.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-porto-cityscape-34395910/",
+   "author": "K",
+   "w": 1280,
+   "h": 720,
+   "dur": 27,
+   "query": "Porto aerial"
+  },
+  {
+   "file": "pexels-27404923.mp4",
+   "url": "https://www.pexels.com/video/a-city-with-a-river-and-buildings-on-the-shore-27404923/",
+   "author": "Musko io",
+   "w": 1280,
+   "h": 720,
+   "dur": 32,
+   "query": "Vila Nova de Gaia port cellars"
+  },
+  {
+   "file": "pexels-19909855.mp4",
+   "url": "https://www.pexels.com/video/porto-aerial-19909855/",
+   "author": "Aaron Hairston",
+   "w": 1280,
+   "h": 720,
+   "dur": 8,
+   "query": "Vila Nova de Gaia port cellars"
+  },
+  {
+   "file": "pexels-39512508.mp4",
+   "url": "https://www.pexels.com/video/scenic-boat-cruise-in-porto-s-douro-river-39512508/",
+   "author": "Valmir Zanellato",
+   "w": 1280,
+   "h": 720,
+   "dur": 23,
+   "query": "Ribeira Porto"
+  },
+  {
+   "file": "pexels-35603440.mp4",
+   "url": "https://www.pexels.com/video/scenic-view-of-porto-s-historic-ribeira-35603440/",
+   "author": "Efrem  Efre",
+   "w": 720,
+   "h": 1280,
+   "dur": 17,
+   "query": "Ribeira Porto"
+  },
+  {
+   "file": "pexels-20432476.mp4",
+   "url": "https://www.pexels.com/video/ribeira-20432476/",
+   "author": "Beachbumology  .",
+   "w": 720,
+   "h": 1280,
+   "dur": 4,
+   "query": "Ribeira Porto"
+  },
+  {
+   "file": "pexels-27404935.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-the-city-27404935/",
+   "author": "Musko io",
+   "w": 1280,
+   "h": 720,
+   "dur": 18,
+   "query": "Porto Cathedral"
+  },
+  {
+   "file": "pexels-35661845.mp4",
+   "url": "https://www.pexels.com/video/historic-porto-cathedral-with-clear-blue-sky-35661845/",
+   "author": "Victor Silva",
+   "w": 1280,
+   "h": 720,
+   "dur": 13,
+   "query": "Porto Cathedral"
+  },
+  {
+   "file": "pexels-27405214.mp4",
+   "url": "https://www.pexels.com/video/a-city-with-a-clock-tower-and-a-church-27405214/",
+   "author": "Musko io",
+   "w": 1280,
+   "h": 720,
+   "dur": 23,
+   "query": "Clerigos Tower Porto"
+  },
+  {
+   "file": "pexels-34395904.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-clerigos-tower-in-porto-portugal-34395904/",
+   "author": "K",
+   "w": 1280,
+   "h": 720,
+   "dur": 11,
+   "query": "Clerigos Tower Porto"
+  },
+  {
+   "file": "pexels-34395729.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-bolhao-market-porto-portugal-34395729/",
+   "author": "K",
+   "w": 1280,
+   "h": 720,
+   "dur": 21,
+   "query": "Bolhao Market Porto"
+  },
+  {
+   "file": "pexels-34286734.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-porto-s-historic-cityscape-34286734/",
+   "author": "K",
+   "w": 1280,
+   "h": 720,
+   "dur": 26,
+   "query": "Capela das Almas Porto azulejos"
+  },
+  {
+   "file": "pexels-27405023.mp4",
+   "url": "https://www.pexels.com/video/the-view-from-the-top-of-a-bridge-over-the-river-27405023/",
+   "author": "Musko io",
+   "w": 1280,
+   "h": 720,
+   "dur": 33,
+   "query": "Dom Luis I Bridge"
+  },
+  {
+   "file": "pexels-31634254.mp4",
+   "url": "https://www.pexels.com/video/scenic-view-of-dom-luis-i-bridge-in-porto-31634254/",
+   "author": "Rafael  Rodrigues",
+   "w": 720,
+   "h": 1280,
+   "dur": 22,
+   "query": "Dom Luis I Bridge"
+  },
+  {
+   "file": "pexels-11981048.mp4",
+   "url": "https://www.pexels.com/video/clear-sky-during-sunset-over-city-by-river-11981048/",
+   "author": "Ertabbt",
+   "w": 1080,
+   "h": 720,
+   "dur": 18,
+   "query": "Porto sunset Douro"
+  },
+  {
+   "file": "pexels-34490936.mp4",
+   "url": "https://www.pexels.com/video/sunset-over-douro-river-in-porto-portugal-34490936/",
+   "author": "K",
+   "w": 1280,
+   "h": 720,
+   "dur": 13,
+   "query": "Porto sunset Douro"
+  },
+  {
+   "file": "pexels-34396518.mp4",
+   "url": "https://www.pexels.com/video/stunning-aerial-view-of-porto-at-sunset-34396518/",
+   "author": "K",
+   "w": 1280,
+   "h": 720,
+   "dur": 23,
+   "query": "Porto sunset Douro"
+  },
+  {
+   "file": "pexels-34395853.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-porto-portugal-s-scenic-landscape-34395853/",
+   "author": "K",
+   "w": 1280,
+   "h": 720,
+   "dur": 12,
+   "query": "Palacio de Cristal Porto gardens"
+  }
+ ]
+}

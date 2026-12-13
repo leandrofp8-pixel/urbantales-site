@@ -1,0 +1,210 @@
+{
+ "slug": "days-palma",
+ "landmark": "Palma · 2 days",
+ "city": "Palma de Mallorca",
+ "series": "days",
+ "hook_style": "mistake",
+ "hook_type": "dilemma",
+ "story": "The Cathedral quarter from Tuesday to Saturday (La Seu is closed to tourist visits on Sundays), then the old harbour, La Lonja and Es Baluard, ending at Bellver Castle (closed Mondays).",
+ "sources": [
+  "https://catedraldemallorca.org/en/visits/opening-hours/",
+  "https://www.tiqets.com/es/entradas-catedral-de-mallorca-l144250/",
+  "https://thecalendarmallorca.com/es/discover-la-seu-palmas-iconic-cathedral/",
+  "https://castelldebellver.palma.es/-/horaris-i-preus-del-castell-de-bellver-/de/",
+  "https://www.click-mallorca.com/blog/sitios/castillo-de-bellver/?noamp=mobile",
+  "https://www.turismepetit.com/lugares-por-tipo/monumentos-de-mallorca/castillo-de-bellver/",
+  "https://tickets.patrimonionacional.es/en/tickets/palacio-almudaina?city=XAR",
+  "https://www.ferryhopper.com/en/blog/featured/top-monuments-palma-de-mallorca"
+ ],
+ "week": "2026-12-12",
+ "created": "2026-12-12T15:07",
+ "media_sha": "6b2cdfc3abd34015bb0dca6016e28eb0edabdfb1",
+ "ig_lang": "es",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=8b83cf6b-8ca2-42a4-a666-3e98cd4c81e7&lang=es",
+  "bundle": "8b83cf6b-8ca2-42a4-a666-3e98cd4c81e7",
+  "lang": "es"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/6b2cdfc3abd34015bb0dca6016e28eb0edabdfb1/reels/days-palma-en.mp4",
+  "caption": "The mistake in Palma: the Cathedral on a Sunday. Skip Bellver: smart or a mistake? 👇\n\nTwo days that get it right: La Seu from Tuesday to Saturday (closed to tourist visits on Sundays, mornings only on Saturday), and Bellver Castle any day but Monday.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#palma #mallorca #spaintravel #traveltips #urbantales"
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/6b2cdfc3abd34015bb0dca6016e28eb0edabdfb1/reels/days-palma-es.mp4",
+  "caption": "El error en Palma: la Catedral en domingo. ¿Saltarse Bellver: acierto o error? 👇\n\nDos días bien hechos: La Seu de martes a sábado (los domingos no abre a las visitas turísticas y el sábado solo por la mañana) y el Castillo de Bellver cualquier día menos el lunes.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#palma #mallorca #viajeaespaña #tipsdeviaje #urbantales",
+  "dm": "Palma · 2 días\nDía 1 (de martes a sábado): Palacio de la Almudaina → Catedral (La Seu) → Baños Árabes → Can Forteza Rey → Mercado del Olivar\nDía 2: Museo de la Catedral → La Lonja → Es Baluard → Castillo de Bellver\nTip: la Catedral no abre a las visitas turísticas los domingos (el sábado, solo por la mañana) y Bellver cierra los lunes."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-32952349.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-vibrant-marina-in-palma-de-mallorca-32952349/",
+   "author": "David Pickup |  Advertising & Marketing  🇬🇧",
+   "w": 720,
+   "h": 1280,
+   "dur": 58,
+   "query": "Palma de Mallorca aerial"
+  },
+  {
+   "file": "pexels-32952133.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-palma-cathedral-and-harbor-32952133/",
+   "author": "David Pickup |  Advertising & Marketing  🇬🇧",
+   "w": 1280,
+   "h": 720,
+   "dur": 30,
+   "query": "Palma de Mallorca aerial"
+  },
+  {
+   "file": "pexels-32952162.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-palma-cathedral-in-palma-de-mallorca-32952162/",
+   "author": "David Pickup |  Advertising & Marketing  🇬🇧",
+   "w": 1280,
+   "h": 720,
+   "dur": 47,
+   "query": "Palma de Mallorca aerial"
+  },
+  {
+   "file": "pexels-32951880.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-historic-palma-cathedral-32951880/",
+   "author": "David Pickup |  Advertising & Marketing  🇬🇧",
+   "w": 1280,
+   "h": 720,
+   "dur": 115,
+   "query": "Palma de Mallorca aerial"
+  },
+  {
+   "file": "pexels-32951838.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-palma-cathedral-mallorca-32951838/",
+   "author": "David Pickup |  Advertising & Marketing  🇬🇧",
+   "w": 1280,
+   "h": 720,
+   "dur": 34,
+   "query": "Palma cathedral La Seu"
+  },
+  {
+   "file": "pexels-30115226.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-palma-cathedral-in-mallorca-30115226/",
+   "author": "Nirjhar Basak",
+   "w": 720,
+   "h": 1280,
+   "dur": 30,
+   "query": "Palma cathedral La Seu"
+  },
+  {
+   "file": "pexels-30114912.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-palma-cathedral-in-mallorca-30114912/",
+   "author": "Nirjhar Basak",
+   "w": 1280,
+   "h": 720,
+   "dur": 25,
+   "query": "Palma cathedral La Seu"
+  },
+  {
+   "file": "pexels-32952024.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-la-seu-cathedral-in-palma-mallorca-32952024/",
+   "author": "David Pickup |  Advertising & Marketing  🇬🇧",
+   "w": 1280,
+   "h": 720,
+   "dur": 49,
+   "query": "Palma cathedral La Seu"
+  },
+  {
+   "file": "pexels-30114864.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-palma-cathedral-mallorca-30114864/",
+   "author": "Nirjhar Basak",
+   "w": 720,
+   "h": 1280,
+   "dur": 15,
+   "query": "Palma cathedral La Seu"
+  },
+  {
+   "file": "pexels-32952219.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-historic-palma-de-mallorca-cathedral-32952219/",
+   "author": "David Pickup |  Advertising & Marketing  🇬🇧",
+   "w": 1280,
+   "h": 720,
+   "dur": 14,
+   "query": "Almudaina palace Palma"
+  },
+  {
+   "file": "pexels-32951982.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-palma-cathedral-and-coastline-32951982/",
+   "author": "David Pickup |  Advertising & Marketing  🇬🇧",
+   "w": 1280,
+   "h": 720,
+   "dur": 11,
+   "query": "Almudaina palace Palma"
+  },
+  {
+   "file": "pexels-32964005.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-palma-street-with-traffic-and-trees-32964005/",
+   "author": "David Pickup |  Advertising & Marketing  🇬🇧",
+   "w": 1280,
+   "h": 720,
+   "dur": 18,
+   "query": "Palma old town streets"
+  },
+  {
+   "file": "pexels-32951884.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-historic-palma-cathedral-32951884/",
+   "author": "David Pickup |  Advertising & Marketing  🇬🇧",
+   "w": 1280,
+   "h": 720,
+   "dur": 19,
+   "query": "Palma old town streets"
+  },
+  {
+   "file": "pexels-32951892.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-palma-cathedral-by-the-sea-32951892/",
+   "author": "David Pickup |  Advertising & Marketing  🇬🇧",
+   "w": 1280,
+   "h": 720,
+   "dur": 17,
+   "query": "Palma old town streets"
+  },
+  {
+   "file": "pexels-32952221.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-marina-with-yacht-docking-32952221/",
+   "author": "David Pickup |  Advertising & Marketing  🇬🇧",
+   "w": 1280,
+   "h": 720,
+   "dur": 25,
+   "query": "Mercat Olivar Palma"
+  },
+  {
+   "file": "pexels-32963898.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-marina-with-docked-yachts-32963898/",
+   "author": "David Pickup |  Advertising & Marketing  🇬🇧",
+   "w": 1280,
+   "h": 720,
+   "dur": 15,
+   "query": "Mercat Olivar Palma"
+  },
+  {
+   "file": "pexels-7976560.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-the-city-near-the-ocean-7976560/",
+   "author": "Ojyrai Films",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "Bellver Castle"
+  },
+  {
+   "file": "pexels-32951747.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-a-bustling-city-marina-32951747/",
+   "author": "David Pickup |  Advertising & Marketing  🇬🇧",
+   "w": 1280,
+   "h": 720,
+   "dur": 57,
+   "query": "Palma harbour marina"
+  },
+  {
+   "file": "pexels-32951787.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-scenic-mediterranean-marina-32951787/",
+   "author": "David Pickup |  Advertising & Marketing  🇬🇧",
+   "w": 1280,
+   "h": 720,
+   "dur": 111,
+   "query": "Palma harbour marina"
+  }
+ ]
+}

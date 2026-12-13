@@ -1,0 +1,218 @@
+{
+ "slug": "days-malaga",
+ "landmark": "Málaga · 2 days",
+ "city": "Málaga",
+ "series": "days",
+ "hook_style": "time",
+ "hook_type": "own_story",
+ "story": "Gibralfaro viewpoint, the Alcazaba at its 9 a.m. opening, Roman Theatre, Cathedral and Atarazanas, back up to Gibralfaro Castle; day two Picasso Museum booked online, the port walk to La Farola for sunset.",
+ "sources": [
+  "https://alcazabaygibralfaro.malaga.eu/en/visits/price-list-and-visiting-hours",
+  "https://www.hellotickets.com/en-en/spain/malaga/opening-times-malaga-alcazaba/sc-214-3832",
+  "https://www.bigworldsmallpockets.com/alcazaba-malaga",
+  "https://museopicassomalaga.org/en/prensa/during-easter-2023-the-museo-picasso-mlaga-is-open-every-day",
+  "https://www.picuco.com/en-es/attractions/picasso-museum-malaga",
+  "https://www.inyourpocket.com/spain/malaga/articles/top-attractions-in-malaga",
+  "https://www.lonelyplanet.com/spain/andalucia/malaga/attractions"
+ ],
+ "week": "2026-12-12",
+ "created": "2026-12-12T15:07",
+ "media_sha": "6b2cdfc3abd34015bb0dca6016e28eb0edabdfb1",
+ "ig_lang": "es",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=ceb026f7-8daf-484e-a1f7-4be69c37c97f&lang=es",
+  "bundle": "ceb026f7-8daf-484e-a1f7-4be69c37c97f",
+  "lang": "es"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/6b2cdfc3abd34015bb0dca6016e28eb0edabdfb1/reels/days-malaga-en.mp4",
+  "caption": "Be at the Alcazaba at 9, when it opens. What's your favorite view of Málaga? 👇\n\nTwo days with the timing on your side: the Alcazaba at opening, Gibralfaro for the whole bay, the Picasso Museum booked online, and La Farola for sunset over the port.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#malaga #spaintravel #andalusia #traveltips #urbantales"
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/6b2cdfc3abd34015bb0dca6016e28eb0edabdfb1/reels/days-malaga-es.mp4",
+  "caption": "Llega a la Alcazaba a las 9, cuando abre. ¿Cuál es tu mirador favorito de Málaga? 👇\n\nDos días con los horarios a tu favor: la Alcazaba a la apertura, Gibralfaro para ver toda la bahía, el Museo Picasso con entrada en línea y La Farola al atardecer.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#malaga #viajeaespaña #andalucia #tipsdeviaje #urbantales",
+  "dm": "Málaga · 2 días\nDía 1: Mirador de Gibralfaro → Alcazaba a las 9 → Teatro Romano → Museo de Málaga → Catedral → Mercado de Atarazanas → Castillo de Gibralfaro\nDía 2: Museo Picasso → Parque de Málaga → Palmeral de las Sorpresas → La Farola al atardecer\nTip: la Alcazaba abre a las 9; llega a la apertura, antes que la multitud. Compra el Museo Picasso en línea."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-19910556.mp4",
+   "url": "https://www.pexels.com/video/malaga-aerial-19910556/",
+   "author": "Aaron Hairston",
+   "w": 1280,
+   "h": 720,
+   "dur": 21,
+   "query": "Malaga aerial"
+  },
+  {
+   "file": "pexels-19910555.mp4",
+   "url": "https://www.pexels.com/video/malaga-aerial-19910555/",
+   "author": "Aaron Hairston",
+   "w": 1280,
+   "h": 720,
+   "dur": 47,
+   "query": "Malaga aerial"
+  },
+  {
+   "file": "pexels-9469947.mp4",
+   "url": "https://www.pexels.com/video/time-lapse-video-of-the-ocean-9469947/",
+   "author": "José Gómez Romero",
+   "w": 1080,
+   "h": 720,
+   "dur": 15,
+   "query": "Malaga aerial"
+  },
+  {
+   "file": "pexels-34270310.mp4",
+   "url": "https://www.pexels.com/video/ancient-stone-walls-in-sunny-cityscape-34270310/",
+   "author": "Stephan Leuzinger",
+   "w": 720,
+   "h": 1280,
+   "dur": 8,
+   "query": "Alcazaba Malaga"
+  },
+  {
+   "file": "pexels-34283474.mp4",
+   "url": "https://www.pexels.com/video/historic-fortress-walls-under-clear-blue-sky-34283474/",
+   "author": "Stephan Leuzinger",
+   "w": 720,
+   "h": 1280,
+   "dur": 10,
+   "query": "Alcazaba Malaga"
+  },
+  {
+   "file": "pexels-34283483.mp4",
+   "url": "https://www.pexels.com/video/scenic-view-of-malaga-harbor-and-cityscape-34283483/",
+   "author": "Stephan Leuzinger",
+   "w": 720,
+   "h": 1280,
+   "dur": 11,
+   "query": "Alcazaba Malaga"
+  },
+  {
+   "file": "pexels-34283500.mp4",
+   "url": "https://www.pexels.com/video/scenic-view-of-malaga-s-coastline-and-arena-34283500/",
+   "author": "Stephan Leuzinger",
+   "w": 720,
+   "h": 1280,
+   "dur": 13,
+   "query": "Gibralfaro Malaga"
+  },
+  {
+   "file": "pexels-7293142.mp4",
+   "url": "https://www.pexels.com/video/aerial-footage-of-a-city-7293142/",
+   "author": "Rubén Sey",
+   "w": 1280,
+   "h": 720,
+   "dur": 18,
+   "query": "Gibralfaro Malaga"
+  },
+  {
+   "file": "pexels-31912616.mp4",
+   "url": "https://www.pexels.com/video/stunning-aerial-view-of-malaga-cityscape-31912616/",
+   "author": "The KRM",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "Gibralfaro Malaga"
+  },
+  {
+   "file": "pexels-34270312.mp4",
+   "url": "https://www.pexels.com/video/ancient-roman-amphitheater-ruins-scenic-view-34270312/",
+   "author": "Stephan Leuzinger",
+   "w": 720,
+   "h": 1280,
+   "dur": 16,
+   "query": "Roman theatre Malaga"
+  },
+  {
+   "file": "pexels-39022372.mp4",
+   "url": "https://www.pexels.com/video/sunlit-streets-of-malaga-with-cathedral-view-39022372/",
+   "author": "La Doncella Audiovisual",
+   "w": 1280,
+   "h": 720,
+   "dur": 12,
+   "query": "Malaga Cathedral"
+  },
+  {
+   "file": "pexels-34550378.mp4",
+   "url": "https://www.pexels.com/video/stunning-view-of-malaga-cathedral-at-sunset-34550378/",
+   "author": "Logan Voss",
+   "w": 1280,
+   "h": 720,
+   "dur": 30,
+   "query": "Malaga Cathedral"
+  },
+  {
+   "file": "pexels-39022582.mp4",
+   "url": "https://www.pexels.com/video/timelapse-of-malaga-cathedral-in-a-busy-square-39022582/",
+   "author": "La Doncella Audiovisual",
+   "w": 1280,
+   "h": 720,
+   "dur": 5,
+   "query": "Malaga Cathedral"
+  },
+  {
+   "file": "pexels-28377317.mp4",
+   "url": "https://www.pexels.com/video/malaga-y-su-paseo-28377317/",
+   "author": "SHEMÁ    .",
+   "w": 1280,
+   "h": 720,
+   "dur": 49,
+   "query": "Parque de Malaga"
+  },
+  {
+   "file": "pexels-34157665.mp4",
+   "url": "https://www.pexels.com/video/scenic-view-of-malaga-s-waterfront-promenade-34157665/",
+   "author": "Carlos Sedano",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "Muelle Uno Malaga port"
+  },
+  {
+   "file": "pexels-34626159.mp4",
+   "url": "https://www.pexels.com/video/scenic-malaga-cruise-terminal-at-sunset-34626159/",
+   "author": "Logan Voss",
+   "w": 1280,
+   "h": 720,
+   "dur": 36,
+   "query": "Muelle Uno Malaga port"
+  },
+  {
+   "file": "pexels-34157672.mp4",
+   "url": "https://www.pexels.com/video/scenic-walkway-to-malaga-lighthouse-34157672/",
+   "author": "Carlos Sedano",
+   "w": 1280,
+   "h": 720,
+   "dur": 12,
+   "query": "Malaga lighthouse La Farola"
+  },
+  {
+   "file": "pexels-19921897.mp4",
+   "url": "https://www.pexels.com/video/timelapse-hd-puerto-malaga-farola-19921897/",
+   "author": "Mery Stockera",
+   "w": 720,
+   "h": 1280,
+   "dur": 4,
+   "query": "Malaga lighthouse La Farola"
+  },
+  {
+   "file": "pexels-37291460.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-sunset-over-marina-in-malaga-37291460/",
+   "author": "Brendon Spring",
+   "w": 1280,
+   "h": 720,
+   "dur": 8,
+   "query": "Malaga sunset port"
+  },
+  {
+   "file": "pexels-34257936.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-coastal-city-at-sunset-34257936/",
+   "author": "Stephan Leuzinger",
+   "w": 720,
+   "h": 1280,
+   "dur": 20,
+   "query": "Malaga sunset port"
+  }
+ ]
+}
