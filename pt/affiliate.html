@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seja parceiro — Urban Tales</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/icon.png">
+  <meta name="description" content="Seja parceiro do Urban Tales: seus hóspedes ou seu público ganham moedas de presente com o seu código e você recebe 15% do que eles comprarem." />
+  <link rel="canonical" href="https://urbantales.net/pt/affiliate.html" />
+  <link rel="alternate" hreflang="en" href="https://urbantales.net/affiliate.html" />
+  <link rel="alternate" hreflang="es" href="https://urbantales.net/es/affiliate.html" />
+  <link rel="alternate" hreflang="pt" href="https://urbantales.net/pt/affiliate.html" />
+  <link rel="alternate" hreflang="x-default" href="https://urbantales.net/affiliate.html" />
+  <style>
+    .aff-hero { padding: 4rem 0 2.5rem; text-align: center; }
+    .aff-hero h1 { font-size: clamp(2rem, 5vw, 3.4rem); margin-bottom: .6rem; }
+    .aff-hero p { font-size: 1.1rem; max-width: 58ch; margin: 0 auto 2rem; }
+
+    .perks-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem; margin-bottom: 3rem; }
+    @media (max-width: 700px) { .perks-grid { grid-template-columns: 1fr; } }
+    .perk-card {
+      background: linear-gradient(180deg, var(--card-strong), var(--card));
+      border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 1.4rem; text-align: center;
+    }
+    .perk-icon { margin-bottom: .9rem; display: flex; justify-content: center; }
+    .perk-icon svg { width: 36px; height: 36px; stroke: var(--accent); fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .perk-card h3 { font-size: 1rem; margin-bottom: .4rem; color: var(--text); }
+    .perk-card p  { font-size: .88rem; margin: 0; color: var(--muted); }
+
+    .form-card {
+      background: linear-gradient(180deg, var(--card-strong), var(--card));
+      border: 1px solid var(--border); border-radius: var(--radius);
+      box-shadow: var(--shadow); padding: 2rem; max-width: 640px; margin: 0 auto 3rem;
+    }
+    .form-card h2 { font-size: 1.4rem; margin-bottom: .4rem; }
+    .form-card .sub { color: var(--muted); font-size: .9rem; margin-bottom: 1.6rem; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    @media (max-width: 560px) { .form-row { grid-template-columns: 1fr; } }
+    .field { display: flex; flex-direction: column; gap: .4rem; margin-bottom: 1rem; }
+    .field label { font-size: .78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .07em; font-weight: 600; }
+    .field input, .field textarea {
+      background: rgba(0,0,0,.3); border: 1px solid var(--border);
+      border-radius: 10px; color: var(--text); font-size: .95rem;
+      padding: 11px 14px; outline: none; font-family: inherit; transition: border-color .15s;
+    }
+    .field input:focus, .field textarea:focus { border-color: var(--accent); }
+    .field textarea { resize: vertical; min-height: 80px; }
+    .field .hint { font-size: .78rem; color: var(--muted); margin: 0; }
+    .field input.error, .field textarea.error { border-color: #f87171; }
+
+    .socials-label {
+      font-size: .78rem; color: var(--muted); text-transform: uppercase;
+      letter-spacing: .07em; font-weight: 600; margin-bottom: .6rem;
+    }
+    .social-row { display: flex; align-items: center; gap: .7rem; margin-bottom: .7rem; }
+    .social-icon { font-size: 1.2rem; width: 28px; text-align: center; flex-shrink: 0; }
+    .social-row input {
+      flex: 1; background: rgba(0,0,0,.3); border: 1px solid var(--border);
+      border-radius: 10px; color: var(--text); font-size: .9rem;
+      padding: 9px 12px; outline: none; font-family: inherit; transition: border-color .15s;
+    }
+    .social-row input:focus { border-color: var(--accent); }
+
+    .submit-btn {
+      width: 100%; margin-top: .5rem; cursor: pointer; font-size: 1rem;
+      background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+      color: #2a1708; border: 0; font-weight: 800; border-radius: 999px;
+      padding: 14px; transition: opacity .2s, transform .18s;
+    }
+    .submit-btn:hover { opacity: .88; transform: translateY(-1px); }
+    .submit-btn:disabled { opacity: .5; cursor: not-allowed; transform: none; }
+
+    .msg {
+      display: none; border-radius: 12px; padding: 14px 16px;
+      font-size: .9rem; font-weight: 500; margin-top: 14px; text-align: center;
+    }
+    .msg.success { background: rgba(52,211,153,.1); color: #34d399; border: 1px solid rgba(52,211,153,.3); }
+    .msg.error   { background: rgba(248,113,113,.1); color: #f87171; border: 1px solid rgba(248,113,113,.3); }
+
+    .divider-row { display: flex; align-items: center; gap: 1rem; margin: 2rem 0 1.4rem; }
+    .divider-row hr { flex: 1; border: none; border-top: 1px solid var(--border); }
+    .divider-row span { color: var(--muted); font-size: .82rem; white-space: nowrap; }
+
+    .login-link { text-align: center; font-size: .9rem; color: var(--muted); margin-top: 1.2rem; }
+    .login-link a { color: var(--accent); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav">
+        <a href="/" class="brand">
+          <img src="/icon.png" alt="Urban Tales" class="brand-logo" />
+          <div class="brand-copy">
+            <span class="name">Urban Tales</span>
+            <span class="tag">City Explorer</span>
+          </div>
+        </a>
+        <div class="nav-links">
+          <a href="/">Início</a>
+          <a href="/cities.html">Cidades</a>
+          <a href="/influencer.html">Entrar</a>
+          <a href="/affiliate.html" hreflang="en" lang="en">EN</a>
+          <a href="/es/affiliate.html" hreflang="es" lang="es">ES</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="aff-hero">
+      <div class="container">
+        <div class="kicker">Programa de parceiros</div>
+        <h1>Seus hóspedes exploram a cidade.<br>Ajude-os a ouvi-la.</h1>
+        <p>Se você tem hospedagens (aluguel por temporada, apartamentos, hostels) ou cria conteúdo de viagem, quem chega até você já tem curiosidade pela cidade. O Urban Tales conta as histórias dos lugares ao redor enquanto a pessoa caminha. Compartilhe com o seu código e ganhe sempre que comprarem.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="perks-grid">
+          <div class="perk-card">
+            <div class="perk-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="9" cy="9" r="2"/><circle cx="15" cy="15" r="2"/><line x1="16" y1="8" x2="8" y2="16"/></svg>
+            </div>
+            <h3>15% de comissão</h3>
+            <p>Você recebe 15% de cada compra de moedas feita por quem chega com o seu código. Pode aumentar para os melhores parceiros.</p>
+          </div>
+          <div class="perk-card">
+            <div class="perk-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <h3>Painel em tempo real</h3>
+            <p>Acompanhe cadastros, conversões, receita e pagamento no seu portal pessoal, mês a mês.</p>
+          </div>
+          <div class="perk-card">
+            <div class="perk-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <h3>Pagamentos mensais</h3>
+            <p>Pagamos uma vez por mês, pelo meio que combinarmos. Sem surpresas.</p>
+          </div>
+          <div class="perk-card">
+            <div class="perk-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+            </div>
+            <h3>Presente para seus hóspedes</h3>
+            <p>Quem se cadastra com o seu código ganha moedas de presente, um ótimo incentivo para seus hóspedes e seguidores.</p>
+          </div>
+          <div class="perk-card">
+            <div class="perk-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3>Funciona em qualquer cidade</h3>
+            <p>O Urban Tales funciona em qualquer cidade do mundo e em 8 idiomas. Seus hóspedes usam onde viajarem, sem limites.</p>
+          </div>
+          <div class="perk-card">
+            <div class="perk-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3>Um produto que vale a pena compartilhar</h3>
+            <p>Descubra qualquer cidade no seu ritmo e do seu jeito, sem grupo nem roteiro fixo. É só caminhar, e a cidade fala com você.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="apply">
+      <div class="container">
+        <div class="form-card">
+          <h2>Quero ser parceiro</h2>
+          <p class="sub">Preencha seus dados. Analisamos cada pedido e respondemos em 1–2 dias úteis.</p>
+
+          <div class="form-row">
+            <div class="field">
+              <label>Nome completo *</label>
+              <input type="text" id="name" placeholder="Ana Souza" />
+            </div>
+            <div class="field">
+              <label>E-mail *</label>
+              <input type="email" id="email" placeholder="ana@exemplo.com" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label>Senha *</label>
+              <input type="password" id="password" placeholder="Mínimo 8 caracteres" />
+              <p class="hint">Você vai usá-la para entrar no seu portal de parceiro quando for aprovado.</p>
+            </div>
+            <div class="field">
+              <label>Confirme a senha *</label>
+              <input type="password" id="password2" placeholder="Repita a senha" />
+            </div>
+          </div>
+
+          <div class="divider-row">
+            <hr /><span>Suas redes sociais</span><hr />
+          </div>
+
+          <p class="socials-label">Adicione pelo menos uma, sua ou do seu negócio</p>
+          <div class="social-row">
+            <span class="social-icon">📷</span>
+            <input type="text" id="instagram" placeholder="Usuário do Instagram (sem @)" />
+          </div>
+          <div class="social-row">
+            <span class="social-icon">🎵</span>
+            <input type="text" id="tiktok" placeholder="Usuário do TikTok (sem @)" />
+          </div>
+          <div class="social-row">
+            <span class="social-icon">▶️</span>
+            <input type="text" id="youtube" placeholder="URL ou usuário do canal no YouTube" />
+          </div>
+
+          <div class="field" style="margin-top:1.2rem">
+            <label>Conte sobre o seu negócio ou o seu público <span style="color:var(--muted);font-weight:400;text-transform:none">(opcional)</span></label>
+            <textarea id="audience" placeholder="ex.: 20 apartamentos em Copacabana e Ipanema, com hóspedes dos EUA e da Europa… ou: conteúdo de viagem, 50 mil seguidores no Instagram…"></textarea>
+          </div>
+
+          <button class="submit-btn" id="submitBtn" onclick="submitApplication()">Quero ser parceiro →</button>
+          <div class="msg" id="resultMsg"></div>
+
+          <div class="login-link">Já foi aprovado? <a href="/influencer.html">Entre no seu painel →</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="section" style="border-top:1px solid var(--border);text-align:center">
+    <div class="container">
+      <div class="footer-links" style="justify-content:center;margin-bottom:.8rem">
+        <a href="/" style="color:var(--muted);font-size:.85rem">Início</a>
+        <span style="color:var(--border)">·</span>
+        <a href="/privacy.html" style="color:var(--muted);font-size:.85rem">Privacidade</a>
+        <span style="color:var(--border)">·</span>
+        <a href="/contact.html" style="color:var(--muted);font-size:.85rem">Contato</a>
+      </div>
+      <p style="color:#555;font-size:.78rem;margin:0">© 2026 Urban Tales. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+    const API = 'https://friendly-fulfillment-production.up.railway.app/api';
+
+    async function submitApplication() {
+      const btn = document.getElementById('submitBtn');
+      const msg = document.getElementById('resultMsg');
+
+      const name      = document.getElementById('name').value.trim();
+      const email     = document.getElementById('email').value.trim();
+      const password  = document.getElementById('password').value;
+      const password2 = document.getElementById('password2').value;
+      const instagram = document.getElementById('instagram').value.trim();
+      const tiktok    = document.getElementById('tiktok').value.trim();
+      const youtube   = document.getElementById('youtube').value.trim();
+      const audience  = document.getElementById('audience').value.trim();
+
+      msg.style.display = 'none';
+
+      if (!name || !email || !password) {
+        showMsg('Preencha seu nome, e-mail e senha.', 'error'); return;
+      }
+      if (password.length < 8) {
+        showMsg('A senha precisa ter pelo menos 8 caracteres.', 'error'); return;
+      }
+      if (password !== password2) {
+        showMsg('As senhas não coincidem.', 'error'); return;
+      }
+      if (!instagram && !tiktok && !youtube) {
+        showMsg('Adicione pelo menos uma rede social.', 'error'); return;
+      }
+
+      btn.disabled = true;
+      btn.textContent = 'Enviando…';
+
+      try {
+        const res = await fetch(`${API}/influencer/register`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name, email, password, instagram, tiktok, youtube, audience_description: audience })
+        });
+        const data = await res.json();
+        if (res.ok && data.success) {
+          showMsg('Recebemos seu pedido! Vamos analisar e te escrever em 1–2 dias úteis.', 'success');
+          btn.textContent = '✓ Enviado';
+        } else {
+          showMsg(data.detail || 'Algo deu errado. Tente de novo.', 'error');
+          btn.disabled = false;
+          btn.textContent = 'Quero ser parceiro →';
+        }
+      } catch (e) {
+        showMsg('Erro de conexão. Verifique sua internet e tente de novo.', 'error');
+        btn.disabled = false;
+        btn.textContent = 'Quero ser parceiro →';
+      }
+    }
+
+    function showMsg(text, type) {
+      const el = document.getElementById('resultMsg');
+      el.textContent = text;
+      el.className = `msg ${type}`;
+      el.style.display = 'block';
+    }
+
+    document.getElementById('password2').addEventListener('keydown', e => {
+      if (e.key === 'Enter') submitApplication();
+    });
+  </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "884cbcf6aa1245eb8c9201ec24135338"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
