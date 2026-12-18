@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trip Pass para agências de viagem — Urban Tales</title>
+  <meta name="description" content="O Trip Pass dá aos seus viajantes histórias ilimitadas do Urban Tales em todas as cidades da viagem. Para vocês custa US$1 por viajante por dia e o preço quem define são vocês. Os primeiros 10 passes são grátis." />
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="canonical" href="https://urbantales.net/pt/agencies.html" />
+  <link rel="alternate" hreflang="en" href="https://urbantales.net/agencies.html" />
+  <link rel="alternate" hreflang="es" href="https://urbantales.net/es/agencies.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://urbantales.net/pt/agencies.html" />
+  <link rel="alternate" hreflang="x-default" href="https://urbantales.net/agencies.html" />
+  <meta property="og:title" content="Trip Pass para agências de viagem — Urban Tales" />
+  <meta property="og:description" content="O Trip Pass dá aos seus viajantes histórias ilimitadas do Urban Tales em todas as cidades da viagem. Para vocês custa US$1 por viajante por dia e o preço quem define são vocês. Os primeiros 10 passes são grátis." />
+  <meta property="og:url" content="https://urbantales.net/pt/agencies.html" />
+  <meta property="og:image" content="https://urbantales.net/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+  /* Same tokens and components as urbantales.net/es/ (homepage) */
+  :root {
+    --ink: #111110; --ink-2: #1a1917; --line: #2c2a26;
+    --cream: #f2ede6; --paper-line: #d8cfc2;
+    --orange: #d4541a; --gold: #f2b300;
+    --text-on-ink: #ece6dc; --muted-on-ink: #b7ab9c;
+    --text-on-cream: #1c1b19; --muted-on-cream: #5e5246;
+    --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    --font-sans: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--ink); color: var(--text-on-ink); font: 17px/1.65 var(--font-sans); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { max-width: 1160px; margin: 0 auto; padding-inline: 24px; }
+  @media (max-width: 520px) { .wrap { padding-inline: 18px; } }
+  h1, h2, h3 { font-family: var(--font-serif); text-wrap: balance; margin: 0; letter-spacing: -0.015em; }
+  p { margin: 0; }
+  .eyebrow { font-size: 12px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--orange); margin: 0 0 14px; }
+
+  .topbar { position: sticky; top: 0; z-index: 40; background: rgba(17,17,16,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .topbar > nav { max-width: 1160px; margin: 0 auto; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .nav-logo img { width: 32px; height: 32px; border-radius: 8px; }
+  .nav-brand { font-weight: 700; font-size: 17px; }
+  .topbar ul { list-style: none; display: flex; align-items: center; gap: 24px; margin: 0; padding: 0; font-size: 15px; color: var(--muted-on-ink); }
+  .topbar ul a { text-decoration: none; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; padding: 10px 18px; font: 600 15px var(--font-sans); text-decoration: none; background: var(--orange); color: #fff !important; border: 0; cursor: pointer; }
+  .btn:hover { background: #bd4713; }
+  .btn.lg { padding: 14px 24px; font-size: 16px; }
+  .btn.ghost { background: transparent; border: 1px solid var(--line); color: var(--text-on-ink) !important; }
+  .btn.ghost:hover { border-color: var(--orange); background: transparent; }
+  .lang { border: 1px solid rgba(255,255,255,0.25); border-radius: 999px; padding: 5px 12px; font-size: 13px; text-decoration: none; }
+  @media (max-width: 900px) { .topbar ul { display: none; } }
+
+  .hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; padding-block: 72px 80px; }
+  @media (max-width: 900px) { .hero .wrap { grid-template-columns: 1fr; gap: 44px; padding-block: 44px 56px; } }
+  .hero h1 { font-size: clamp(40px, 5.6vw, 72px); line-height: 1.03; font-weight: 900; }
+  .hero h1 em { color: var(--orange); }
+  .hero .sub { font-size: 19px; color: var(--muted-on-ink); max-width: 34em; margin: 22px 0 28px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+  /* Voucher: the thing the agency hands over */
+  .voucher { background: var(--cream); color: var(--text-on-cream); border-radius: 22px; max-width: 400px; width: 100%; margin-inline: auto; box-shadow: 0 30px 80px rgba(0,0,0,.55); overflow: hidden; transform: rotate(-2deg); }
+  .voucher .top { padding: 22px 24px 18px; display: flex; align-items: center; gap: 10px; border-bottom: 2px dashed var(--paper-line); position: relative; }
+  .voucher .top img { width: 30px; height: 30px; border-radius: 7px; }
+  .voucher .top b { font-size: 15px; }
+  .voucher .top span { margin-left: auto; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--orange); font-weight: 700; }
+  .voucher .top::before, .voucher .top::after { content: ""; position: absolute; bottom: -11px; width: 20px; height: 20px; border-radius: 50%; background: var(--ink); }
+  .voucher .top::before { left: -10px; } .voucher .top::after { right: -10px; }
+  .voucher .body { padding: 22px 24px 24px; display: grid; grid-template-columns: 1fr 104px; gap: 18px; align-items: center; }
+  .voucher h3 { font-size: 30px; font-weight: 900; line-height: 1.05; }
+  .voucher .who { margin-top: 8px; font-size: 14px; color: var(--muted-on-cream); line-height: 1.45; }
+  .voucher .code { margin-top: 12px; font: 700 15px var(--font-sans); letter-spacing: .14em; }
+  .qr { width: 104px; height: 104px; background: #fff; border-radius: 10px; padding: 8px; display: grid; grid-template-columns: repeat(9, 1fr); gap: 2px; }
+  .qr i { background: var(--text-on-cream); border-radius: 1px; } .qr i.o { background: transparent; }
+  .voucher .foot { padding: 12px 24px; background: #e9e2d8; font-size: 13px; color: var(--muted-on-cream); }
+
+  .proof { border-block: 1px solid var(--line); background: var(--ink-2); }
+  .proof .wrap { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; padding-block: 28px; }
+  @media (max-width: 760px) { .proof .wrap { grid-template-columns: repeat(2, 1fr); } }
+  .proof div div { display: grid; gap: 2px; }
+  .proof strong { font: 900 30px/1.1 var(--font-serif); color: var(--text-on-ink); }
+  .proof span { font-size: 14px; color: var(--muted-on-ink); }
+
+  section { padding-block: 92px; }
+  @media (max-width: 600px) { section { padding-block: 64px; } }
+  .on-cream { background: var(--cream); color: var(--text-on-cream); }
+  .on-cream p { color: var(--muted-on-cream); }
+  .sec-h { font-size: clamp(32px, 4vw, 48px); line-height: 1.1; }
+  .sec-h em { color: var(--orange); }
+  .intro-p { max-width: 36em; margin-top: 14px; font-size: 18px; }
+
+  /* Price options: same card as the homepage city cards */
+  .opts { margin-top: 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  @media (max-width: 860px) { .opts { grid-template-columns: 1fr; } }
+  .opt { background: #fff; border: 1px solid var(--paper-line); border-radius: 14px; padding: 22px; display: grid; align-content: start; gap: 6px; }
+  .opt.hi { border-color: var(--orange); }
+  .opt small { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--orange); font-weight: 500; }
+  .opt .big { font: 900 34px/1.1 var(--font-serif); color: var(--text-on-cream); font-variant-numeric: tabular-nums; }
+  .opt .big span { font: 400 14px var(--font-sans); color: var(--muted-on-cream); }
+  .opt p { font-size: 15px; margin-top: 4px; }
+  .math { margin-top: 22px; font-size: 15px; }
+  .math b { color: var(--text-on-cream); }
+
+  .steps ol { list-style: none; padding: 0; margin: 40px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; counter-reset: s; }
+  @media (max-width: 860px) { .steps ol { grid-template-columns: 1fr; } }
+  .steps li { border-top: 2px solid var(--orange); padding-top: 18px; counter-increment: s; }
+  .steps li::before { content: counter(s); font: 900 15px var(--font-sans); color: var(--orange); }
+  .steps h3 { font-size: 22px; margin: 6px 0 8px; }
+  .steps li p { color: var(--muted-on-ink); }
+  .chips { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .chips span { border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; font-size: 15px; }
+  .chips .lbl { border: 0; padding: 0; color: var(--muted-on-ink); margin-right: 6px; }
+
+  /* What the traveller gets: the homepage plan card */
+  .gets .wrap { display: grid; grid-template-columns: 1fr 380px; gap: 56px; align-items: center; }
+  @media (max-width: 900px) { .gets .wrap { grid-template-columns: 1fr; gap: 36px; } }
+  .gets .wrap > div > p { color: var(--muted-on-ink); }
+  .plan { border: 1px solid var(--orange); border-radius: 16px; padding: 24px; background: var(--ink-2); display: grid; gap: 6px; }
+  .plan small { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--orange); }
+  .plan h3 { font-size: 24px; }
+  .plan .price { font: 900 34px/1.1 var(--font-serif); }
+  .plan .price span { font: 400 14px var(--font-sans); color: var(--muted-on-ink); }
+  .plan ul { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 7px; font-size: 15px; color: var(--muted-on-ink); }
+  .plan li::before { content: "✓  "; color: var(--orange); }
+
+  .faq .list { margin-top: 28px; max-width: 760px; }
+  .faq details { border-top: 1px solid var(--paper-line); padding-block: 16px; }
+  .faq details:last-child { border-bottom: 1px solid var(--paper-line); }
+  .faq summary { cursor: pointer; font: 700 19px var(--font-serif); color: var(--text-on-cream); list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; color: var(--orange); font-family: var(--font-sans); }
+  .faq details[open] summary::after { content: "–"; }
+  .faq details p { margin: 10px 0 0; }
+  .faq details a { color: var(--orange); }
+
+  /* Sign-up */
+  .apply .wrap { display: grid; grid-template-columns: 1fr 460px; gap: 56px; align-items: start; }
+  @media (max-width: 900px) { .apply .wrap { grid-template-columns: 1fr; gap: 36px; } }
+  .apply h2 { font-size: clamp(32px, 4.4vw, 54px); line-height: 1.05; font-weight: 900; }
+  .apply h2 em { color: var(--orange); }
+  .apply .wrap > div > p { color: var(--muted-on-ink); margin-top: 18px; max-width: 30em; }
+  .apply .alt { margin-top: 26px; font-size: 15px; }
+  .apply .alt a { color: var(--orange); }
+  form { background: var(--ink-2); border: 1px solid var(--line); border-radius: 16px; padding: 24px; display: grid; gap: 14px; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 520px) { .row { grid-template-columns: 1fr; } }
+  label { display: grid; gap: 6px; font-size: 13px; color: var(--muted-on-ink); }
+  input { width: 100%; background: var(--ink); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; color: var(--text-on-ink); font: 16px var(--font-sans); }
+  input:focus { outline: none; border-color: var(--orange); }
+  form .btn { width: 100%; padding: 14px; font-size: 16px; margin-top: 4px; }
+  form .fine { font-size: 13px; color: var(--muted-on-ink); text-align: center; }
+  #fmsg { font-size: 14px; text-align: center; color: var(--gold); }
+
+  footer { border-top: 1px solid var(--line); color: var(--muted-on-ink); font-size: 14px; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; padding-block: 28px; }
+  footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 18px; }
+  footer a { text-decoration: none; }
+  /* phone width: grid children may shrink, smaller nav and figures */
+  .hero .wrap > *, .gets .wrap > *, .apply .wrap > *, .proof .wrap > *, .opts > *, .row > *, .steps li { min-width: 0; }
+  @media (max-width: 600px) {
+    .topbar > nav { padding: 10px 18px; }
+    .topbar > nav > div { gap: 8px !important; }
+    .proof strong { font-size: 24px; }
+    .voucher { transform: none; }
+    .hero h1 { font-size: 40px; }
+  }
+  </style>
+</head>
+<body>
+<div class="topbar">
+  <nav>
+    <a class="nav-logo" href="/"><img src="/icon.png" alt="Urban Tales"><span class="nav-brand">Urban Tales</span></a>
+    <div style="display:flex;align-items:center;gap:20px">
+      <ul>
+        <li><a href="#price">Preço</a></li>
+        <li><a href="#how">Como funciona</a></li>
+        <li><a href="#faq">Perguntas</a></li>
+        <li><a href="/agency.html">Portal de agências</a></li>
+        <li><a class="btn" href="#register">10 passes grátis</a></li>
+      </ul>
+      <a class="lang" href="/agencies.html" hreflang="en" lang="en">EN</a><a class="lang" href="/es/agencies.html" hreflang="es" lang="es">ES</a>
+    </div>
+  </nav>
+</div>
+
+<main>
+  <header class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Para agências de viagem · Trip Pass</p>
+        <h1>Vocês montam a viagem. <em>Nós contamos a cidade.</em></h1>
+        <p class="sub">Com o Trip Pass, seus viajantes ouvem a história de cada lugar enquanto caminham, em qualquer cidade do roteiro e no idioma deles. Em todos os dias da viagem, inclusive nos dias livres do pacote.</p>
+        <div class="actions">
+          <a class="btn lg" href="#register">Testar com 10 passes grátis</a>
+          <a class="btn lg ghost" href="#how">Como funciona</a>
+        </div>
+      </div>
+      <div class="voucher" role="img" aria-label="Exemplo de voucher do Trip Pass">
+        <div class="top"><img src="/icon.png" alt=""><b>Urban Tales</b><span>Trip Pass</span></div>
+        <div class="body">
+          <div>
+            <h3>8 dias de histórias</h3>
+            <div class="who">Ana Souza<br>12 – 19 de março · Madri, Roma, Paris</div>
+            <div class="code">TP-7K4Q9M</div>
+          </div>
+          <div class="qr" aria-hidden="true"><i></i><i></i><i></i><i class="o"></i><i></i><i class="o"></i><i></i><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i class="o"></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i></i><i class="o"></i><i></i><i class="o"></i><i></i><i></i><i></i><i class="o"></i><i></i><i class="o"></i><i></i><i class="o"></i><i></i><i class="o"></i><i></i><i class="o"></i><i></i><i class="o"></i><i></i><i></i><i></i><i class="o"></i><i></i><i class="o"></i><i></i><i class="o"></i><i></i><i class="o"></i><i class="o"></i><i></i><i></i><i class="o"></i><i></i><i class="o"></i><i></i><i></i><i></i><i class="o"></i><i class="o"></i><i></i><i></i><i class="o"></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i class="o"></i><i class="o"></i><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i class="o"></i><i></i></div>
+        </div>
+        <div class="foot">Escaneie para ativar seu passe no app Urban Tales.</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="proof">
+    <div class="wrap">
+      <div><strong>US$1</strong><span>Seu custo por viajante, por dia</span></div>
+      <div><strong>Qualquer cidade</strong><span>Todas as do roteiro</span></div>
+      <div><strong>8 idiomas</strong><span>Português, inglês, espanhol, francês, alemão, italiano, japonês, coreano</span></div>
+      <div><strong>10 passes</strong><span>Grátis para testar com clientes reais</span></div>
+    </div>
+  </div>
+
+  <section class="on-cream" id="price">
+    <div class="wrap">
+      <p class="eyebrow">Preço</p>
+      <h2 class="sec-h">Para vocês custa US$1 por dia. <em>O preço quem define são vocês.</em></h2>
+      <p class="intro-p">Vocês pagam um dólar por viajante por dia de viagem. Podem vender, incluir no pacote ou dar de presente: a decisão é de vocês.</p>
+      <div class="opts">
+        <div class="opt hi"><small>Revenda</small><div class="big">US$14 <span>/ viagem de 7 dias</span></div><p>Ofereçam como extra a US$2 por dia e ganhem US$7 por viajante. No app, um dia ilimitado custa US$2,99.</p></div>
+        <div class="opt"><small>Inclua</small><div class="big">No pacote</div><p>Somem ao preço do pacote, e a sua viagem oferece algo que a mesma viagem em outra agência não tem.</p></div>
+        <div class="opt"><small>Dê de presente</small><div class="big">US$0 <span>/ para o viajante</span></div><p>Um mimo de boas-vindas que o cliente usa todos os dias da viagem e lembra na volta.</p></div>
+      </div>
+      <p class="math">Exemplo: uma viagem de 7 dias custa <b>US$7</b> por viajante. Vocês pagam só os passes que emitem, uma vez por mês.</p>
+    </div>
+  </section>
+
+  <section class="steps" id="how">
+    <div class="wrap">
+      <p class="eyebrow">Como funciona</p>
+      <h2 class="sec-h">Tudo pelo portal da agência.</h2>
+      <ol>
+        <li><h3>Vocês emitem o passe</h3><p>Data de início, número de dias e nome do viajante. Um ou cem de cada vez.</p></li>
+        <li><h3>O viajante recebe</h3><p>Como QR code no voucher, link, WhatsApp ou e-mail. Funciona mesmo se ele já tiver o app.</p></li>
+        <li><h3>Ativa sozinho</h3><p>No primeiro dia da viagem, onde o viajante estiver, e termina no último dia.</p></li>
+      </ol>
+      <div class="chips"><span class="lbl">No portal</span><span>Vouchers com QR para imprimir</span><span>Envio por e-mail</span><span>Troca de datas</span><span>Exportar em CSV</span><span>Fatura mensal</span></div>
+    </div>
+  </section>
+
+  <section class="gets" style="padding-top:0">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Para o seu viajante</p>
+        <h2 class="sec-h">Ele chega, e a cidade conversa com ele.</h2>
+        <p class="intro-p">Ao passar por um lugar, a história dele começa sozinha. O celular fica no bolso e os olhos na rua. O app guia passo a passo desde a primeira vez que é aberto.</p>
+      </div>
+      <div class="plan">
+        <small>Trip Pass</small>
+        <h3>Todo o Urban Tales, durante a viagem</h3>
+        <div class="price">US$1 <span>/ viajante / dia, para a agência</span></div>
+        <ul><li>Histórias ilimitadas</li><li>Todas as cidades do mundo</li><li>Modo Bolso, sem usar as mãos</li><li>Roteiro de viagem dia a dia</li><li>Tours para baixar e ouvir offline</li><li>8 idiomas</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="on-cream faq" id="faq">
+    <div class="wrap">
+      <p class="eyebrow">Perguntas frequentes</p>
+      <h2 class="sec-h">Antes de começar</h2>
+      <div class="list">
+        <details open><summary>E se a viagem for cancelada ou mudar de data?</summary><p>Vocês podem cancelar, ou mudar datas e dias, sem custo até um dia antes do início, desde que o viajante não tenha ativado o passe.</p></details>
+        <details><summary>Pagamos por passes que o viajante não usa?</summary><p>Cada passe emitido e não cancelado é cobrado. Se o viajante não for usar, cancelem antes da viagem.</p></details>
+        <details><summary>Como pagamos?</summary><p>Uma vez por mês. Enviamos o total das viagens que começaram naquele mês, para pagar até o dia 5 do mês seguinte.</p></details>
+        <details><summary>E se o viajante já tiver o app?</summary><p>Ele escaneia o QR ou digita o código na Loja do app, e o passe entra na conta dele.</p></details>
+        <details><summary>Precisa de internet?</summary><p>Para descobrir lugares na rua, sim. Também dá para baixar tours antes de sair e ouvir offline.</p></details>
+        <details><summary>Podemos testar antes?</summary><p>Sim: os primeiros 10 passes são grátis. Usem com clientes reais ou testem vocês mesmos na sua cidade.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="apply" id="register">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Piloto sem risco</p>
+        <h2>Seus primeiros 10 passes, <em>grátis.</em></h2>
+        <p>Cadastrem a agência. Aprovamos em 1–2 dias úteis e vocês emitem os passes pelo portal. Sem contrato.</p>
+        <p class="alt">Preferem não pagar nada? Com um <a href="/pt/affiliate.html">código de parceiro</a> seus clientes ganham 50% a mais de moedas na primeira compra e vocês recebem 15% do que eles comprarem.</p>
+      </div>
+      <form id="agencyForm" novalidate>
+        <label>Agência<input id="company" autocomplete="organization" placeholder="Viagens Exemplo"></label>
+        <div class="row">
+          <label>Seu nome *<input id="name" autocomplete="name" placeholder="Ana Souza"></label>
+          <label>Telefone<input id="phone" type="tel" autocomplete="tel" placeholder="+55 11 00000 0000"></label>
+        </div>
+        <label>E-mail *<input id="email" type="email" autocomplete="email" placeholder="ana@agencia.com.br"></label>
+        <label>Senha para o portal *<input id="password" type="password" autocomplete="new-password" placeholder="Mínimo de 8 caracteres"></label>
+        <button class="btn" type="submit" id="regBtn">Cadastrar minha agência</button>
+        <p id="fmsg" role="status" hidden></p>
+        <p class="fine">Já têm conta? <a style="color:var(--orange)" href="/agency.html">Entrem no portal</a></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© Urban Tales · Feito para viajantes que querem mais do que uma foto.</p>
+    <nav><ul><li><a href="/cities.html">Cidades</a></li><li><a href="/pt/affiliate.html">Programa de parceiros</a></li><li><a href="/contact.html">Contato</a></li><li><a href="/privacy.html">Privacidade</a></li><li><a href="/terms.html">Termos</a></li></ul></nav>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var API = 'https://friendly-fulfillment-production.up.railway.app/api';
+    var S = {"m_fill": "Preencham nome, e-mail e senha.", "m_pw": "A senha precisa de pelo menos 8 caracteres.", "m_sending": "Enviando…", "m_ok": "Recebemos o cadastro! Escrevemos assim que a agência for aprovada.", "m_fail": "Não foi possível enviar o cadastro. Tentem de novo.", "m_conn": "Erro de conexão. Verifiquem a rede e tentem de novo."};
+    var form = document.getElementById('agencyForm'), btn = document.getElementById('regBtn'), msg = document.getElementById('fmsg');
+    function show(text, ok) { msg.textContent = text; msg.style.color = ok ? '#7fd1a0' : 'var(--gold)'; msg.hidden = false; }
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      var v = function (id) { return document.getElementById(id).value.trim(); };
+      var body = { company: v('company'), name: v('name'), email: v('email'), phone: v('phone'), password: document.getElementById('password').value };
+      if (!body.name || !body.email || !body.password) { show(S.m_fill); return; }
+      if (body.password.length < 8) { show(S.m_pw); return; }
+      btn.disabled = true; show(S.m_sending, true);
+      try {
+        var res = await fetch(API + '/agency/register', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+        if (res.ok) { show(S.m_ok, true); form.reset(); }
+        else { var d = await res.json().catch(function () { return {}; }); show(typeof d.detail === 'string' ? d.detail : S.m_fail); }
+      } catch (err) { show(S.m_conn); }
+      finally { btn.disabled = false; }
+    });
+  })();
+</script>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "884cbcf6aa1245eb8c9201ec24135338"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
