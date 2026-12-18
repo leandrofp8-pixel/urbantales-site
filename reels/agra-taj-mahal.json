@@ -1,0 +1,97 @@
+{
+ "slug": "agra-taj-mahal",
+ "format": "C",
+ "landmark": "Taj Mahal",
+ "city": "Agra",
+ "hook_type": "unpopular",
+ "story": "Crowded at 11:00, nearly empty when the gates open. It opens 30 minutes before sunrise and is closed Fridays, and the big tour groups arrive later in the morning. The verses framing the arches get larger as they climb, so from the ground they all look the same size.",
+ "sources": [
+  "https://tajmahal.gov.in/faqs.aspx",
+  "https://tajmahal.gov.in/calligraphy.aspx",
+  "https://www.lonelyplanet.com/articles/guide-to-taj-mahal",
+  "https://www.aol.com/avoid-taj-mahal-crowds-secret-160000932.html",
+  "https://www.roughguides.com/india/uttar-pradesh/taj-mahal/",
+  "https://www.designingbuildings.co.uk/wiki/Taj_Mahal",
+  "https://www.iranicaonline.org/articles/amanat-khan-sirazi-abd-al-haqq",
+  "https://ranasafvi.com/the-calligrapher-of-taj-mahal",
+  "https://thewire.in/history/how-taj-mahal-and-aligarhs-jama-masjid-built-250-years-apart-share-a-calligrapher"
+ ],
+ "week": "2026-W52",
+ "created": "2026-12-18T17:37",
+ "media_sha": "e374db54c06aac2d8d2a40795d365df4928c8205",
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/e374db54c06aac2d8d2a40795d365df4928c8205/reels/agra-taj-mahal-es.mp4",
+  "caption": "Opinión impopular: el Taj Mahal a las 6:40 le gana al Taj Mahal al atardecer. 👇\n\nEl Taj Mahal abre 30 minutos antes del amanecer y cierra los viernes; los grandes grupos llegan más tarde, a media mañana. Ya adentro, mira los versos del Corán que enmarcan los arcos: las letras de arriba son más grandes, para que desde el suelo parezcan todas iguales.\n\nCada monumento tiene una historia así. Urban Tales te la cuenta mientras caminas.\n.\n.\n.\n#TajMahal #Agra #India #TipsDeViaje #UrbanTales",
+  "dm": "Esos versos los diseñó un calígrafo de Shiraz, Abd al-Haqq, a quien Shah Jahan le dio en 1632 el título de Amanat Khan. Firmó su trabajo dentro del mausoleo, en la base de la cúpula, con la fecha 1048 de la hégira, el año doce del reinado del emperador. Cuando entres, busca su nombre."
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/e374db54c06aac2d8d2a40795d365df4928c8205/reels/agra-taj-mahal-en.mp4",
+  "caption": "Unpopular opinion: the Taj Mahal at 6:40 a.m. beats the Taj Mahal at sunset. 👇\n\nThe Taj Mahal opens 30 minutes before sunrise and is closed on Fridays; the big tour groups arrive later in the morning. Once inside, look at the Quranic verses framing the arches: the letters higher up are larger, so from the ground they all look the same size.\n\nEvery landmark has a story like this. Urban Tales plays them as you walk past.\n.\n.\n.\n#TajMahal #Agra #India #TravelTips #UrbanTales",
+  "dm": "Those verses were designed by a calligrapher from Shiraz, Abd al-Haqq, whom Shah Jahan gave the title Amanat Khan in 1632. He signed his work inside the mausoleum, at the base of the dome, dated 1048 AH, the twelfth year of the emperor's reign. When you go in, look for his name."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-16577288.mp4",
+   "url": "https://www.pexels.com/video/taj-mahal-india-the-white-marble-mausoleum-of-the-mughal-emperor-16577288/",
+   "author": "kabita Darlami",
+   "w": 720,
+   "h": 1280,
+   "dur": 18,
+   "query": "Taj Mahal"
+  },
+  {
+   "file": "pexels-30061655.mp4",
+   "url": "https://www.pexels.com/video/tourists-visiting-the-taj-mahal-main-entrance-30061655/",
+   "author": "Vikas Sagar 🇮🇳",
+   "w": 720,
+   "h": 1280,
+   "dur": 6,
+   "query": "Taj Mahal"
+  },
+  {
+   "file": "pexels-34379970.mp4",
+   "url": "https://www.pexels.com/video/majestic-view-of-the-taj-mahal-in-agra-india-34379970/",
+   "author": "Chandan Kumar",
+   "w": 1280,
+   "h": 720,
+   "dur": 11,
+   "query": "Taj Mahal"
+  },
+  {
+   "file": "pexels-10507250.mp4",
+   "url": "https://www.pexels.com/video/tilt-shot-of-the-taj-mahal-10507250/",
+   "author": "Puneet Singh Rawat",
+   "w": 1280,
+   "h": 720,
+   "dur": 37,
+   "query": "Taj Mahal"
+  },
+  {
+   "file": "pexels-19717370.mp4",
+   "url": "https://www.pexels.com/video/taj-mahal-side-view-19717370/",
+   "author": "Rapstar Nsp",
+   "w": 1280,
+   "h": 720,
+   "dur": 3,
+   "query": "Taj Mahal empty morning"
+  },
+  {
+   "file": "pexels-27911058.mp4",
+   "url": "https://www.pexels.com/video/the-taj-mahal-is-seen-through-trees-27911058/",
+   "author": "Chalta Phirta",
+   "w": 1280,
+   "h": 720,
+   "dur": 2,
+   "query": "Taj Mahal empty morning"
+  },
+  {
+   "file": "pexels-28240530.mp4",
+   "url": "https://www.pexels.com/video/taj-mahal-india-time-lapse-28240530/",
+   "author": "Daniel Isola",
+   "w": 1280,
+   "h": 720,
+   "dur": 9,
+   "query": "Taj Mahal empty morning"
+  }
+ ]
+}

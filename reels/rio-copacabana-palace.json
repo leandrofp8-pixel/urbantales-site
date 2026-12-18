@@ -1,0 +1,76 @@
+{
+ "slug": "rio-copacabana-palace",
+ "format": "A",
+ "landmark": "Copacabana Palace, from Copacabana beach",
+ "city": "Rio de Janeiro",
+ "hook_type": "consensus",
+ "story": "About 100 m on foot from the beachside promenade. President Epitácio Pessoa wanted the hotel ready for the 1922 Independence Centenary, and Octávio Guinle asked for a casino licence in return. Imported marble and crystal, 14 m foundations and a 1922 storm surge delayed it, so it opened on 13 Aug 1923, almost a year late.",
+ "sources": [
+  "https://pt.wikipedia.org/wiki/Copacabana_Palace",
+  "https://en.wikipedia.org/wiki/Copacabana_Palace",
+  "https://diariodorio.com/historia-do-copacabana-palace/",
+  "https://agenciabrasil.ebc.com.br/es/geral/noticia/2023-08/copacabana-palace-el-hotel-mas-famoso-de-brasil-cumple-100-anos",
+  "https://nominatim.openstreetmap.org/search?q=Copacabana+Palace&format=json&limit=3",
+  "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-43.1779849,-22.9670132;-43.1791849,-22.9670132?overview=false"
+ ],
+ "week": "2026-W52",
+ "created": "2026-12-18T17:37",
+ "media_sha": "e374db54c06aac2d8d2a40795d365df4928c8205",
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/e374db54c06aac2d8d2a40795d365df4928c8205/reels/rio-copacabana-palace-es.mp4",
+  "caption": "Todos van a Copacabana por la playa. La mejor historia está enfrente. ¿De acuerdo? 👇\n\nEl presidente Epitácio Pessoa pidió un gran hotel para recibir a los visitantes del Centenario de la Independencia de 1922; Octávio Guinle lo construyó a cambio de incentivos fiscales y una licencia de casino. El mármol importado, unos cimientos de 14 metros y un temporal que destrozó la Avenida Atlântica lo retrasaron: el Copacabana Palace abrió el 13 de agosto de 1923.\n\nCada monumento tiene una historia así. Urban Tales te la cuenta mientras caminas.\n.\n.\n.\n#RioDeJaneiro #Copacabana #CopacabanaPalace #HistoriasDeViaje #UrbanTales",
+  "dm": "Mistinguett, la estrella francesa famosa por tener \"las piernas más bonitas del mundo\", estuvo en la fiesta de inauguración... y le prohibieron mostrarlas. Cuando Brasil prohibió el juego en 1946, el casino del hotel se convirtió en sala de espectáculos, y en diciembre de 1950 Fernanda Montenegro debutó en su teatro."
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/e374db54c06aac2d8d2a40795d365df4928c8205/reels/rio-copacabana-palace-en.mp4",
+  "caption": "Everyone goes to Copacabana for the beach. The best story is across the avenue. Agree? 👇\n\nPresident Epitácio Pessoa wanted a grand hotel for visitors to Brazil's 1922 Independence Centenary; Octávio Guinle built it in exchange for tax breaks and a casino licence. Imported marble, 14-metre foundations and a storm surge that wrecked Avenida Atlântica held it up: the Copacabana Palace opened on August 13, 1923.\n\nEvery landmark has a story like this. Urban Tales plays them as you walk past.\n.\n.\n.\n#RioDeJaneiro #Copacabana #CopacabanaPalace #TravelStories #UrbanTales",
+  "dm": "Mistinguett, the French star famous for having \"the most beautiful legs in the world\", was at the opening party... and she was forbidden to show them. When Brazil banned gambling in 1946, the hotel's casino became a show venue, and in December 1950 Fernanda Montenegro made her stage debut in its theatre."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-37051082.mp4",
+   "url": "https://www.pexels.com/video/nighttime-aerial-view-of-illuminated-city-buildings-37051082/",
+   "author": "ERASMO FEIJOLI",
+   "w": 1280,
+   "h": 720,
+   "dur": 19,
+   "query": "Copacabana Palace"
+  },
+  {
+   "file": "pexels-18420377.mp4",
+   "url": "https://www.pexels.com/video/copacabana-rio-de-janeiro-18420377/",
+   "author": "Rodrigo Tavares",
+   "w": 1280,
+   "h": 720,
+   "dur": 36,
+   "query": "Copacabana Palace"
+  },
+  {
+   "file": "pexels-37595354.mp4",
+   "url": "https://www.pexels.com/video/stunning-view-of-copacabana-beach-and-sugarloaf-37595354/",
+   "author": "Marcelo Aut",
+   "w": 720,
+   "h": 1280,
+   "dur": 14,
+   "query": "Copacabana Palace"
+  },
+  {
+   "file": "pexels-13326453.mp4",
+   "url": "https://www.pexels.com/video/people-on-copacabana-13326453/",
+   "author": "Matheus De Moraes Gugelmim",
+   "w": 1280,
+   "h": 720,
+   "dur": 44,
+   "query": "Copacabana beach Rio"
+  },
+  {
+   "file": "pexels-13326452.mp4",
+   "url": "https://www.pexels.com/video/people-on-copacabana-beach-13326452/",
+   "author": "Matheus De Moraes Gugelmim",
+   "w": 1280,
+   "h": 720,
+   "dur": 79,
+   "query": "Copacabana beach Rio"
+  }
+ ]
+}
