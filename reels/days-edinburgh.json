@@ -1,0 +1,193 @@
+{
+ "slug": "days-edinburgh",
+ "landmark": "Edinburgh · 3 days",
+ "city": "Edinburgh",
+ "series": "days",
+ "hook_style": "constraint",
+ "hook_type": "pick_one",
+ "story": "Three days in Edinburgh in the plan's order: the castle at opening time, the Old Town and Mary King's Close, then Calton Hill, Holyroodhouse and Holyrood Park at sunset.",
+ "sources": [
+  "https://www.edinburghcastle.scot/plan-your-visit/opening-times",
+  "https://www.historicenvironment.scot/visit-a-place/places/edinburgh-castle/prices-and-opening-times/",
+  "https://realmarykingsclose.com/",
+  "https://www.rct.uk/visit/palace-of-holyroodhouse",
+  "https://www.royal.uk/holyrood-week",
+  "https://www.lonelyplanet.com/articles/top-things-to-do-in-edinburgh",
+  "https://www.visitscotland.com/destinations-maps/edinburgh/see-do/",
+  "https://planetware.com/tourist-attractions-/edinburgh-sco-loth-edin.htm"
+ ],
+ "week": "2026-12-19",
+ "created": "2026-12-18T17:10",
+ "media_sha": "5c10ee1a6cd3916cc55b2d5be4caefb4f008c020",
+ "ig_lang": "en",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=43d890f6-c763-413f-b304-c2c327e5ed34&lang=en",
+  "bundle": "43d890f6-c763-413f-b304-c2c327e5ed34",
+  "lang": "en"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/5c10ee1a6cd3916cc55b2d5be4caefb4f008c020/reels/days-edinburgh-en.mp4",
+  "caption": "Only 3 days in Edinburgh? Sunset: Calton Hill or Arthur's Seat? 👇\n\nBe at the castle at 9:30 with your ticket booked online, book Mary King's Close ahead, and check the dates before Holyroodhouse, which closes while the King is staying.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#Edinburgh #Scotland #EdinburghTravel #TravelTips #Itinerary",
+  "dm": "Day 1: Edinburgh Castle → Flodden Wall → Fountain Park → Royal Botanic Garden Edinburgh\nDay 2: The Real Mary King's Close → St Giles' Cathedral → National Museum of Scotland → Greyfriars Bobby Statue → Royal Mile\nDay 3: National Gallery → Scott Monument → Nelson Monument → National Monument of Scotland → Palace of Holyroodhouse → Holyrood Park\nTip: book the castle and Mary King's Close online; Holyroodhouse closes while the King is staying."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/5c10ee1a6cd3916cc55b2d5be4caefb4f008c020/reels/days-edinburgh-es.mp4",
+  "caption": "¿Solo 3 días en Edimburgo? Atardecer: ¿Calton Hill o Arthur's Seat? 👇\n\nLlega al castillo a las 9:30 con la entrada comprada en línea, reserva antes Mary King's Close y revisa las fechas de Holyroodhouse, que cierra cuando el rey se hospeda ahí.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#Edimburgo #Escocia #ViajarAEscocia #TipsDeViaje #Itinerario",
+  "dm": "Día 1: Castillo de Edimburgo → Muralla de Flodden → Fountain Park → Real Jardín Botánico\nDía 2: The Real Mary King's Close → Catedral de St Giles → Museo Nacional de Escocia → Greyfriars Bobby → Royal Mile\nDía 3: Galería Nacional → Monumento a Scott → Nelson Monument → Monumento Nacional → Palacio de Holyroodhouse → Holyrood Park\nTip: compra en línea el castillo y Mary King's Close; Holyroodhouse cierra cuando el rey se hospeda ahí."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-30615495.mp4",
+   "url": "https://www.pexels.com/video/vibrant-edinburgh-castle-with-visitors-in-summer-30615495/",
+   "author": "Media Hopper Studio",
+   "w": 1280,
+   "h": 720,
+   "dur": 41,
+   "query": "Edinburgh Castle"
+  },
+  {
+   "file": "pexels-18587364.mp4",
+   "url": "https://www.pexels.com/video/edinburgh-castle-18587364/",
+   "author": "Nick Hawkes",
+   "w": 1280,
+   "h": 720,
+   "dur": 22,
+   "query": "Edinburgh Castle"
+  },
+  {
+   "file": "pexels-30614459.mp4",
+   "url": "https://www.pexels.com/video/majestic-edinburgh-castle-at-sunset-30614459/",
+   "author": "Media Hopper Studio",
+   "w": 1280,
+   "h": 720,
+   "dur": 37,
+   "query": "Edinburgh Castle"
+  },
+  {
+   "file": "pexels-38682240.mp4",
+   "url": "https://www.pexels.com/video/majestic-aerial-view-of-edinburgh-castle-38682240/",
+   "author": "Mateusz Max Maksiak",
+   "w": 1280,
+   "h": 720,
+   "dur": 20,
+   "query": "Edinburgh Castle"
+  },
+  {
+   "file": "pexels-38682236.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-historic-edinburgh-street-38682236/",
+   "author": "Mateusz Max Maksiak",
+   "w": 1280,
+   "h": 720,
+   "dur": 50,
+   "query": "Edinburgh city"
+  },
+  {
+   "file": "pexels-19951743.mp4",
+   "url": "https://www.pexels.com/video/edinburgh-scotland-19951743/",
+   "author": "Nick Hawkes",
+   "w": 1280,
+   "h": 720,
+   "dur": 42,
+   "query": "Edinburgh city"
+  },
+  {
+   "file": "pexels-30615232.mp4",
+   "url": "https://www.pexels.com/video/st-giles-cathedral-in-edinburgh-on-a-sunny-day-30615232/",
+   "author": "Media Hopper Studio",
+   "w": 1280,
+   "h": 720,
+   "dur": 40,
+   "query": "Royal Mile Edinburgh"
+  },
+  {
+   "file": "pexels-32511645.mp4",
+   "url": "https://www.pexels.com/video/historic-streetscape-with-st-giles-cathedral-32511645/",
+   "author": "Fernando Sánchez Aranguren",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "Royal Mile Edinburgh"
+  },
+  {
+   "file": "pexels-35783618.mp4",
+   "url": "https://www.pexels.com/video/rainy-day-stroll-on-edinburgh-s-royal-mile-35783618/",
+   "author": "Yousaf Abbasi",
+   "w": 720,
+   "h": 1280,
+   "dur": 12,
+   "query": "Royal Mile Edinburgh"
+  },
+  {
+   "file": "pexels-18509265.mp4",
+   "url": "https://www.pexels.com/video/a-man-in-a-kilt-playing-the-bagpipes-in-front-of-a-building-18509265/",
+   "author": "Siarhei Dalivelia",
+   "w": 720,
+   "h": 1280,
+   "dur": 10,
+   "query": "St Giles Cathedral Edinburgh"
+  },
+  {
+   "file": "pexels-13846407.mp4",
+   "url": "https://www.pexels.com/video/historic-architecture-on-hill-in-edinburgh-13846407/",
+   "author": "Martyn Day",
+   "w": 1280,
+   "h": 720,
+   "dur": 18,
+   "query": "Calton Hill"
+  },
+  {
+   "file": "pexels-39554300.mp4",
+   "url": "https://www.pexels.com/video/edinburgh-aerial-view-featuring-calton-hill-and-skyline-39554300/",
+   "author": "Media Hopper Studio",
+   "w": 1280,
+   "h": 720,
+   "dur": 42,
+   "query": "Calton Hill"
+  },
+  {
+   "file": "pexels-16461869.mp4",
+   "url": "https://www.pexels.com/video/drone-footage-of-the-scott-monument-in-edinburgh-scotland-16461869/",
+   "author": "Julien Goettelmann",
+   "w": 1280,
+   "h": 720,
+   "dur": 7,
+   "query": "Scott Monument"
+  },
+  {
+   "file": "pexels-16848312.mp4",
+   "url": "https://www.pexels.com/video/arthur-s-seat-from-above-16848312/",
+   "author": "Julien Goettelmann",
+   "w": 1280,
+   "h": 720,
+   "dur": 7,
+   "query": "Arthur's Seat Edinburgh"
+  },
+  {
+   "file": "pexels-39553984.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-edinburgh-and-arthur-s-seat-39553984/",
+   "author": "Media Hopper Studio",
+   "w": 1280,
+   "h": 720,
+   "dur": 65,
+   "query": "Arthur's Seat Edinburgh"
+  },
+  {
+   "file": "pexels-13848990.mp4",
+   "url": "https://www.pexels.com/video/edinburgh-scotland-in-birds-eye-view-13848990/",
+   "author": "Martyn Day",
+   "w": 1280,
+   "h": 720,
+   "dur": 20,
+   "query": "Holyrood Palace"
+  },
+  {
+   "file": "pexels-19959279.mp4",
+   "url": "https://www.pexels.com/video/princes-street-edinburgh-19959279/",
+   "author": "Nick Hawkes",
+   "w": 1280,
+   "h": 720,
+   "dur": 62,
+   "query": "Holyrood Palace"
+  }
+ ]
+}

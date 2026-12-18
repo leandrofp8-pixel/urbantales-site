@@ -1,0 +1,183 @@
+{
+ "slug": "days-seoul",
+ "landmark": "Seoul · 3 days",
+ "city": "Seoul",
+ "series": "days",
+ "hook_style": "dont",
+ "hook_type": "dilemma",
+ "story": "Save N Seoul Tower for the last night: palaces and hanok lanes on day one, modern Seoul on day two, museums and Namsan on day three.",
+ "sources": [
+  "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=124533",
+  "https://seoulstart.com/places/starfield-library",
+  "https://ktriptips.com/eng/culture/2642344",
+  "https://www.museum.go.kr/ENG/contents/E0101010000.do",
+  "https://gocity.com/en/seoul/blog/seoul-most-popular-tourist-attractions-top-10",
+  "https://planetware.com/south-korea/top-rated-tourist-attractions-in-seoul-kor-1-3.htm",
+  "https://www.fodors.com/world/asia/south-korea/seoul/things-to-do/sights"
+ ],
+ "week": "2026-12-19",
+ "created": "2026-12-18T17:10",
+ "media_sha": "5c10ee1a6cd3916cc55b2d5be4caefb4f008c020",
+ "ig_lang": "en",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=28ffac2a-bf43-4241-a6f5-27847e2ecceb&lang=en",
+  "bundle": "28ffac2a-bf43-4241-a6f5-27847e2ecceb",
+  "lang": "en"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/5c10ee1a6cd3916cc55b2d5be4caefb4f008c020/reels/days-seoul-en.mp4",
+  "caption": "Don't start Seoul at N Seoul Tower. Saving it for last: smart or a mistake? 👇\n\nGyeongbokgung is closed on Tuesdays, Starfield Library is free from 10:30, and the National Museum of Korea is free and open until 9 p.m. on Wednesdays and Saturdays.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#Seoul #Korea #SeoulTravel #TravelTips #Itinerary",
+  "dm": "Day 1: Gyeongbokgung Palace → Bukchon Hanok Village → Changdeokgung → Gwangjang Market → Dongdaemun Design Plaza\nDay 2: SEA LIFE COEX Aquarium → Starfield Library → Lotte World → Lotte World Tower\nDay 3: National Museum of Korea → War Memorial of Korea → Namdaemun Market → Deoksugung Palace → N Seoul Tower\nTip: Gyeongbokgung is closed on Tuesdays; guard ceremony at 10:00."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/5c10ee1a6cd3916cc55b2d5be4caefb4f008c020/reels/days-seoul-es.mp4",
+  "caption": "No empieces Seúl por la N Seoul Tower. ¿Dejarla al final: inteligente o error? 👇\n\nGyeongbokgung cierra los martes, la Biblioteca Starfield es gratis desde las 10:30 y el Museo Nacional de Corea es gratis y abre hasta las 21:00 los miércoles y sábados.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#Seúl #Corea #ViajarACorea #TipsDeViaje #Itinerario",
+  "dm": "Día 1: Palacio Gyeongbokgung → Bukchon Hanok Village → Changdeokgung → Mercado Gwangjang → Dongdaemun Design Plaza\nDía 2: SEA LIFE COEX Aquarium → Biblioteca Starfield → Lotte World → Lotte World Tower\nDía 3: Museo Nacional de Corea → Memorial de la Guerra → Mercado Namdaemun → Palacio Deoksugung → N Seoul Tower\nTip: Gyeongbokgung cierra los martes; cambio de guardia a las 10:00."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-12079562.mp4",
+   "url": "https://www.pexels.com/video/trains-crossing-a-railway-bridge-over-han-river-in-korea-12079562/",
+   "author": "FREE VIDEO HAPPY",
+   "w": 1280,
+   "h": 720,
+   "dur": 36,
+   "query": "Seoul city"
+  },
+  {
+   "file": "pexels-31251627.mp4",
+   "url": "https://www.pexels.com/video/aerial-cityscape-at-sunset-with-majestic-mountains-31251627/",
+   "author": "PUWOOK Kwak",
+   "w": 1280,
+   "h": 720,
+   "dur": 15,
+   "query": "Seoul city"
+  },
+  {
+   "file": "pexels-37448949.mp4",
+   "url": "https://www.pexels.com/video/seoul-skyline-with-modern-architectural-landmarks-37448949/",
+   "author": "Tomaž Rakovec",
+   "w": 1280,
+   "h": 720,
+   "dur": 9,
+   "query": "Seoul city"
+  },
+  {
+   "file": "pexels-11825002.mp4",
+   "url": "https://www.pexels.com/video/people-visiting-gyeongbok-palace-in-seoul-11825002/",
+   "author": "FREE VIDEO HAPPY",
+   "w": 1280,
+   "h": 720,
+   "dur": 11,
+   "query": "Gyeongbokgung"
+  },
+  {
+   "file": "pexels-30120707.mp4",
+   "url": "https://www.pexels.com/video/exploring-traditional-korean-village-streets-30120707/",
+   "author": "Mohammed  Mehdaoui",
+   "w": 1080,
+   "h": 1440,
+   "dur": 16,
+   "query": "Bukchon Hanok Village"
+  },
+  {
+   "file": "pexels-40156295.mp4",
+   "url": "https://www.pexels.com/video/exploring-changdeokgung-palace-in-seoul-40156295/",
+   "author": "FREE VIDEO HAPPY",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "Changdeokgung"
+  },
+  {
+   "file": "pexels-36718310.mp4",
+   "url": "https://www.pexels.com/video/bustling-street-market-in-seoul-south-korea-36718310/",
+   "author": "FREE VIDEO HAPPY",
+   "w": 1440,
+   "h": 1080,
+   "dur": 10,
+   "query": "Gwangjang Market"
+  },
+  {
+   "file": "pexels-40590001.mp4",
+   "url": "https://www.pexels.com/video/modern-architectural-landmark-daylight-scene-40590001/",
+   "author": "FREE VIDEO HAPPY",
+   "w": 1280,
+   "h": 720,
+   "dur": 12,
+   "query": "Dongdaemun Design Plaza"
+  },
+  {
+   "file": "pexels-39815150.mp4",
+   "url": "https://www.pexels.com/video/seoul-skyline-from-lotte-world-tower-observation-39815150/",
+   "author": "なかむーちょ Nakamuhcho",
+   "w": 720,
+   "h": 1280,
+   "dur": 12,
+   "query": "Lotte World Tower"
+  },
+  {
+   "file": "pexels-38736478.mp4",
+   "url": "https://www.pexels.com/video/lotte-world-tower-through-the-clouds-38736478/",
+   "author": "Jueon Kim 김주언",
+   "w": 1280,
+   "h": 720,
+   "dur": 17,
+   "query": "Lotte World Tower"
+  },
+  {
+   "file": "pexels-38259257.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-lotte-world-tower-in-seoul-38259257/",
+   "author": "vignesh srivatsav",
+   "w": 1280,
+   "h": 720,
+   "dur": 35,
+   "query": "Lotte World Tower"
+  },
+  {
+   "file": "pexels-27828564.mp4",
+   "url": "https://www.pexels.com/video/the-people-are-sitting-on-the-steps-of-a-building-27828564/",
+   "author": "FREE VIDEO HAPPY",
+   "w": 1280,
+   "h": 720,
+   "dur": 7,
+   "query": "National Museum of Korea"
+  },
+  {
+   "file": "pexels-20072854.mp4",
+   "url": "https://www.pexels.com/video/former-imperial-palace-in-seoul-korea-20072854/",
+   "author": "FREE VIDEO HAPPY",
+   "w": 1280,
+   "h": 720,
+   "dur": 12,
+   "query": "Deoksugung"
+  },
+  {
+   "file": "pexels-29078492.mp4",
+   "url": "https://www.pexels.com/video/exploring-bustling-namdaemun-market-in-seoul-29078492/",
+   "author": "FREE VIDEO HAPPY",
+   "w": 1280,
+   "h": 720,
+   "dur": 7,
+   "query": "Namdaemun Market"
+  },
+  {
+   "file": "pexels-36949165.mp4",
+   "url": "https://www.pexels.com/video/n-seoul-tower-with-scenic-surroundings-36949165/",
+   "author": "Nicholaus Choi",
+   "w": 720,
+   "h": 1280,
+   "dur": 21,
+   "query": "N Seoul Tower night"
+  },
+  {
+   "file": "pexels-7855643.mp4",
+   "url": "https://www.pexels.com/video/time-lapse-at-namsan-tower-7855643/",
+   "author": "Giang",
+   "w": 1280,
+   "h": 720,
+   "dur": 9,
+   "query": "N Seoul Tower night"
+  }
+ ]
+}
