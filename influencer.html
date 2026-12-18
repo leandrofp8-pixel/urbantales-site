@@ -158,6 +158,11 @@ function jsArg(value) {
     .empty-table { text-align: center; color: var(--muted); padding: 2.5rem; font-size: .88rem; }
 
     .loading-portal { text-align: center; color: var(--muted); padding: 3rem; font-size: .9rem; }
+    /* 18 Dec 2026: EN · ES · PT */
+    .lang-switch { position: fixed; top: 12px; right: 14px; z-index: 50; display: flex; gap: 4px; }
+    .lang-switch button { all: unset; cursor: pointer; font-size: .75rem; font-weight: 700; padding: 4px 9px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted); }
+    .lang-switch button.active { color: var(--text); border-color: var(--accent); }
+    #portal .portal-header { padding-right: 150px; }
   </style>
 </head>
 <body>
@@ -165,43 +170,44 @@ function jsArg(value) {
 <!-- ══════════════════════════════════════════
      AUTH SCREENS
 ══════════════════════════════════════════ -->
+<div class="lang-switch" id="langSwitch"><button data-lang="en">EN</button><button data-lang="es">ES</button><button data-lang="pt">PT</button></div>
 <div id="authWrap" class="auth-wrap">
 
   <!-- LOGIN -->
   <div class="auth-card" id="loginCard">
     <div class="auth-logo">
       <img src="icon.png" alt="Urban Tales" class="brand-icon" />
-      <p>Urban Tales · Affiliate Portal</p>
+      <p data-i18n="brand">Urban Tales · Affiliate Portal</p>
     </div>
-    <h2>Sign in</h2>
-    <div class="field"><label>Email</label><input type="email" id="loginEmail" placeholder="you@example.com" autocomplete="email" /></div>
-    <div class="field"><label>Password</label><input type="password" id="loginPassword" placeholder="••••••••" autocomplete="current-password" /></div>
-    <button class="btn-primary" id="loginBtn" onclick="doLogin()">Sign In</button>
+    <h2 data-i18n="signIn">Sign in</h2>
+    <div class="field"><label data-i18n="email">Email</label><input type="email" id="loginEmail" placeholder="you@example.com" autocomplete="email" /></div>
+    <div class="field"><label data-i18n="password">Password</label><input type="password" id="loginPassword" placeholder="••••••••" autocomplete="current-password" /></div>
+    <button class="btn-primary" id="loginBtn" onclick="doLogin()" data-i18n="signInBtn">Sign In</button>
     <div class="msg" id="loginMsg"></div>
     <div class="auth-footer">
-      <a onclick="showScreen('forgot')">Forgot password?</a>
+      <a onclick="showScreen('forgot')" data-i18n="forgot">Forgot password?</a>
       &nbsp;·&nbsp;
-      <a href="/affiliate.html">Apply to become an affiliate →</a>
+      <a href="/affiliate.html" id="applyLink" data-i18n="apply">Apply to become an affiliate →</a>
     </div>
   </div>
 
   <!-- FORGOT PASSWORD -->
   <div class="auth-card" id="forgotCard" style="display:none">
-    <div class="auth-logo"><svg width="36" height="36" viewBox="0 0 24 24"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg><p>Reset your password</p></div>
-    <h2>Forgot password</h2>
-    <div class="field"><label>Email</label><input type="email" id="forgotEmail" placeholder="you@example.com" /></div>
-    <button class="btn-primary" id="forgotBtn" onclick="doForgot()">Send Reset Link</button>
+    <div class="auth-logo"><svg width="36" height="36" viewBox="0 0 24 24"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg><p data-i18n="resetYour">Reset your password</p></div>
+    <h2 data-i18n="forgotTitle">Forgot password</h2>
+    <div class="field"><label data-i18n="email">Email</label><input type="email" id="forgotEmail" placeholder="you@example.com" /></div>
+    <button class="btn-primary" id="forgotBtn" onclick="doForgot()" data-i18n="sendLink">Send Reset Link</button>
     <div class="msg" id="forgotMsg"></div>
     <div class="auth-footer"><a onclick="showScreen('login')">← Back to sign in</a></div>
   </div>
 
   <!-- RESET PASSWORD -->
   <div class="auth-card" id="resetCard" style="display:none">
-    <div class="auth-logo"><svg width="36" height="36" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><p>Set a new password</p></div>
-    <h2>New password</h2>
-    <div class="field"><label>New Password</label><input type="password" id="resetPw" placeholder="Min. 8 characters" /></div>
-    <div class="field"><label>Confirm</label><input type="password" id="resetPw2" placeholder="Repeat password" /></div>
-    <button class="btn-primary" id="resetBtn" onclick="doReset()">Set Password</button>
+    <div class="auth-logo"><svg width="36" height="36" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><p data-i18n="setNew">Set a new password</p></div>
+    <h2 data-i18n="newPw">New password</h2>
+    <div class="field"><label data-i18n="newPwLabel">New Password</label><input type="password" id="resetPw" placeholder="Min. 8 characters" data-i18n-ph="min8" /></div>
+    <div class="field"><label data-i18n="confirm">Confirm</label><input type="password" id="resetPw2" placeholder="Repeat password" data-i18n-ph="repeat" /></div>
+    <button class="btn-primary" id="resetBtn" onclick="doReset()" data-i18n="setPwBtn">Set Password</button>
     <div class="msg" id="resetMsg"></div>
     <div class="auth-footer"><a onclick="showScreen('login')">← Back to sign in</a></div>
   </div>
@@ -213,10 +219,10 @@ function jsArg(value) {
 ══════════════════════════════════════════ -->
 <div id="portal">
   <header class="portal-header">
-    <div class="portal-brand"><img src="icon.png" alt="" /> Urban Tales Affiliates</div>
+    <div class="portal-brand"><img src="icon.png" alt="" /> <span data-i18n="portalBrand">Urban Tales Affiliates</span></div>
     <div class="portal-right">
       <span class="portal-name" id="portalName"></span>
-      <button class="btn-logout" onclick="doLogout()">Sign out</button>
+      <button class="btn-logout" onclick="doLogout()" data-i18n="signOut">Sign out</button>
     </div>
   </header>
 
@@ -225,26 +231,26 @@ function jsArg(value) {
     <!-- Promo code + invite link -->
     <div class="code-box" id="codeBox">
       <div class="code-info">
-        <div class="code-label">Primary Promo Code</div>
+        <div class="code-label" data-i18n="primaryCode">Primary Promo Code</div>
         <div class="code-value" id="promoCodeDisplay">—</div>
         <div class="code-pct" id="payoutPctDisplay"></div>
-        <div class="code-all" id="allCodesDisplay" style="display:none">Tracking: <span id="allCodesList"></span></div>
+        <div class="code-all" id="allCodesDisplay" style="display:none"><span data-i18n="tracking">Tracking:</span> <span id="allCodesList"></span></div>
       </div>
       <div class="code-actions">
         <button class="btn-copy" id="btnCopyCode" onclick="copyCode()">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-          Copy Code
+          <span data-i18n="copyCode">Copy Code</span>
         </button>
         <button class="btn-copy" id="btnCopyLink" onclick="copyLink()">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-          Copy Invite Link
+          <span data-i18n="copyLink">Copy Invite Link</span>
         </button>
       </div>
     </div>
 
     <!-- Month selector -->
     <div class="month-row">
-      <h2>Monthly Stats</h2>
+      <h2 data-i18n="monthly">Monthly Stats</h2>
       <select class="month-select" id="monthSelect" onchange="loadStats()"></select>
     </div>
 
@@ -256,15 +262,15 @@ function jsArg(value) {
     <!-- All-time -->
     <div class="alltime-row" id="alltimeRow" style="display:none">
       <div class="alltime-item">
-        <div class="klabel">All-time Signups</div>
+        <div class="klabel" data-i18n="atSignups">All-time Signups</div>
         <div class="kvalue" id="atSignups">—</div>
       </div>
       <div class="alltime-item">
-        <div class="klabel">All-time Revenue</div>
+        <div class="klabel" data-i18n="atRevenue">All-time Revenue</div>
         <div class="kvalue" id="atRevenue">—</div>
       </div>
       <div class="alltime-item">
-        <div class="klabel">All-time Payout</div>
+        <div class="klabel" data-i18n="atPayout">All-time Payout</div>
         <div class="kvalue" id="atPayout" style="color:var(--accent)">—</div>
       </div>
     </div>
@@ -272,13 +278,13 @@ function jsArg(value) {
     <!-- Referrals table -->
     <div>
       <div class="section-head">
-        <h3 id="referralsTitle">Referrals this month</h3>
+        <h3 id="referralsTitle" data-i18n="refsTitle">Referrals this month</h3>
         <span style="font-size:.82rem;color:var(--muted)" id="referralsCount"></span>
       </div>
       <div class="table-wrap">
         <table>
           <thead>
-            <tr><th>Name</th><th>Code</th><th>Status</th><th>Date</th></tr>
+            <tr><th data-i18n="thName">Name</th><th data-i18n="thCode">Code</th><th data-i18n="thStatus">Status</th><th data-i18n="thDate">Date</th></tr>
           </thead>
           <tbody id="referralsBody">
             <tr><td colspan="4" class="empty-table">Loading…</td></tr>
@@ -332,8 +338,8 @@ async function doLogin() {
   const btn = document.getElementById('loginBtn');
   const msg = document.getElementById('loginMsg');
   msg.style.display = 'none';
-  if (!email || !password) { showMsg(msg, 'Enter your email and password.', 'error'); return; }
-  btn.disabled = true; btn.textContent = 'Signing in…';
+  if (!email || !password) { showMsg(msg, t('mEnter'), 'error'); return; }
+  btn.disabled = true; btn.textContent = t('mSigningIn');
   try {
     const { res, data } = await apiFetch('/influencer/login', {
       method: 'POST', body: JSON.stringify({ email, password })
@@ -344,14 +350,14 @@ async function doLogin() {
       showPortal(data.name);
       loadStats();
     } else if (res.status === 403 && data.detail === 'pending') {
-      showMsg(msg, "⏳ Your application is still pending approval. We'll email you when you're approved.", 'warning');
+      showMsg(msg, t('mPending'), 'warning');
     } else {
-      showMsg(msg, data.detail || 'Invalid email or password.', 'error');
+      showMsg(msg, data.detail || t('mInvalid'), 'error');
     }
   } catch(e) {
-    showMsg(msg, 'Connection error. Try again.', 'error');
+    showMsg(msg, t('mConn'), 'error');
   } finally {
-    btn.disabled = false; btn.textContent = 'Sign In';
+    btn.disabled = false; btn.textContent = t('signInBtn');
   }
 }
 
@@ -361,15 +367,15 @@ async function doForgot() {
   const btn   = document.getElementById('forgotBtn');
   const msg   = document.getElementById('forgotMsg');
   msg.style.display = 'none';
-  if (!email) { showMsg(msg, 'Enter your email address.', 'error'); return; }
-  btn.disabled = true; btn.textContent = 'Sending…';
+  if (!email) { showMsg(msg, t('mEnterEmail'), 'error'); return; }
+  btn.disabled = true; btn.textContent = t('mSending');
   try {
     await apiFetch('/influencer/forgot-password', { method: 'POST', body: JSON.stringify({ email }) });
-    showMsg(msg, "✓ If that email is registered, you'll receive a reset link shortly.", 'success');
+    showMsg(msg, t('mResetSent'), 'success');
   } catch(e) {
-    showMsg(msg, 'Connection error. Try again.', 'error');
+    showMsg(msg, t('mConn'), 'error');
   } finally {
-    btn.disabled = false; btn.textContent = 'Send Reset Link';
+    btn.disabled = false; btn.textContent = t('sendLink');
   }
 }
 
@@ -381,23 +387,23 @@ async function doReset() {
   const btn   = document.getElementById('resetBtn');
   const msg   = document.getElementById('resetMsg');
   msg.style.display = 'none';
-  if (!pw || pw.length < 8) { showMsg(msg, 'Password must be at least 8 characters.', 'error'); return; }
-  if (pw !== pw2)            { showMsg(msg, "Passwords don't match.", 'error'); return; }
-  btn.disabled = true; btn.textContent = 'Saving…';
+  if (!pw || pw.length < 8) { showMsg(msg, t('mPw8'), 'error'); return; }
+  if (pw !== pw2)            { showMsg(msg, t('mPwMatch'), 'error'); return; }
+  btn.disabled = true; btn.textContent = t('mSaving');
   try {
     const { res, data } = await apiFetch('/influencer/reset-password', {
       method: 'POST', body: JSON.stringify({ token, new_password: pw })
     });
     if (res.ok) {
-      showMsg(msg, '✓ Password updated! You can now sign in.', 'success');
+      showMsg(msg, t('mPwUpdated'), 'success');
       setTimeout(() => { history.replaceState({}, '', '/influencer.html'); showScreen('login'); }, 1800);
     } else {
-      showMsg(msg, data.detail || 'Invalid or expired link.', 'error');
+      showMsg(msg, data.detail || t('mExpired'), 'error');
     }
   } catch(e) {
-    showMsg(msg, 'Connection error. Try again.', 'error');
+    showMsg(msg, t('mConn'), 'error');
   } finally {
-    btn.disabled = false; btn.textContent = 'Set Password';
+    btn.disabled = false; btn.textContent = t('setPwBtn');
   }
 }
 
@@ -416,7 +422,7 @@ function fmtUsd(n) { return '$' + (n || 0).toFixed(2); }
 function fmtPct(n) { return (n || 0).toFixed(1) + '%'; }
 function fmtDate(s) {
   if (!s) return '—';
-  return new Date(s + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+  return new Date(s + 'T00:00:00Z').toLocaleDateString(LOCALE, { month: 'short', day: 'numeric' });
 }
 
 // ── MONTH OPTIONS ──
@@ -427,7 +433,7 @@ function buildMonthOptions() {
   for (let i = 0; i < 7; i++) {
     const d = new Date(now.getFullYear(), now.getMonth() - i, 1);
     const val = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
-    const label = d.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
+    const label = d.toLocaleDateString(LOCALE, { month: 'long', year: 'numeric' });
     const opt = document.createElement('option');
     opt.value = val; opt.textContent = label;
     sel.appendChild(opt);
@@ -438,9 +444,9 @@ function buildMonthOptions() {
 async function loadStats() {
   const month = document.getElementById('monthSelect').value;
   document.getElementById('monthlyKpis').innerHTML =
-    `<div class="loading-portal" style="grid-column:1/-1">Loading…</div>`;
+    `<div class="loading-portal" style="grid-column:1/-1">${t('loading')}</div>`;
   document.getElementById('referralsBody').innerHTML =
-    `<tr><td colspan="3" class="empty-table">Loading…</td></tr>`;
+    `<tr><td colspan="3" class="empty-table">${t('loading')}</td></tr>`;
 
   try {
     const { res, data } = await apiFetch(`/influencer/my-stats?month=${month}`);
@@ -457,7 +463,7 @@ async function loadStats() {
 function renderStats(d) {
   // Promo code
   document.getElementById('promoCodeDisplay').textContent = d.promo_code;
-  document.getElementById('payoutPctDisplay').textContent = `${d.payout_rate_pct}% commission rate`;
+  document.getElementById('payoutPctDisplay').textContent = t('rate', {p: d.payout_rate_pct});
   _inviteUrl = d.invite_url;
   if (d.all_codes && d.all_codes.length > 1) {
     document.getElementById('allCodesList').textContent = d.all_codes.join(' · ');
@@ -469,24 +475,24 @@ function renderStats(d) {
                   : d.conversion_rate_this_month >= 7  ? '#fbbf24' : '#f87171';
   document.getElementById('monthlyKpis').innerHTML = `
     <div class="kpi-card">
-      <div class="klabel">Signups</div>
+      <div class="klabel">${t('kSignups')}</div>
       <div class="kvalue">${fmt(d.signups_this_month)}</div>
-      <div class="ksub">New users with your code</div>
+      <div class="ksub">${t('kSignupsSub')}</div>
     </div>
     <div class="kpi-card">
-      <div class="klabel">Purchases</div>
+      <div class="klabel">${t('kPurchases')}</div>
       <div class="kvalue">${fmt(d.purchases_this_month)}</div>
-      <div class="ksub">Made a coin pack purchase</div>
+      <div class="ksub">${t('kPurchasesSub')}</div>
     </div>
     <div class="kpi-card">
-      <div class="klabel">Conversion</div>
+      <div class="klabel">${t('kConv')}</div>
       <div class="kvalue" style="color:${convClass}">${fmtPct(d.conversion_rate_this_month)}</div>
-      <div class="ksub">Signups → purchases</div>
+      <div class="ksub">${t('kConvSub')}</div>
     </div>
     <div class="kpi-card highlight">
-      <div class="klabel">Your Payout</div>
+      <div class="klabel">${t('kPayout')}</div>
       <div class="kvalue">${fmtUsd(d.payout_this_month)}</div>
-      <div class="ksub">${fmtUsd(d.revenue_this_month)} revenue × ${d.payout_rate_pct}%</div>
+      <div class="ksub">${t('kPayoutSub', {r: fmtUsd(d.revenue_this_month), p: d.payout_rate_pct})}</div>
     </div>
   `;
 
@@ -498,15 +504,15 @@ function renderStats(d) {
 
   // Referrals
   const refs = d.referrals || [];
-  document.getElementById('referralsCount').textContent = `${refs.length} referral${refs.length !== 1 ? 's' : ''}`;
+  document.getElementById('referralsCount').textContent = t(refs.length === 1 ? 'refOne' : 'refMany', {n: refs.length});
   document.getElementById('referralsBody').innerHTML = refs.length === 0
-    ? `<tr><td colspan="4" class="empty-table">No referrals this month yet.</td></tr>`
+    ? `<tr><td colspan="4" class="empty-table">${t('noRefs')}</td></tr>`
     : refs.map(r => {
         const cls = r.status === 'purchased' ? 'pill-green' : 'pill-blue';
         return `<tr>
-          <td>${escapeHtml(r.name || 'Explorer')}</td>
+          <td>${escapeHtml(r.name || t('explorer'))}</td>
           <td style="color:var(--muted);font-size:.78rem;font-weight:700;letter-spacing:.04em">${escapeHtml(r.code || '')}</td>
-          <td><span class="pill ${cls}">${escapeHtml(r.status)}</span></td>
+          <td><span class="pill ${cls}">${escapeHtml(STATUS[r.status] ? t(STATUS[r.status]) : r.status)}</span></td>
           <td style="color:var(--muted)">${fmtDate(r.date)}</td>
         </tr>`;
       }).join('');
@@ -515,10 +521,10 @@ function renderStats(d) {
 // ── COPY BUTTONS ──
 function copyCode() {
   const code = document.getElementById('promoCodeDisplay').textContent;
-  navigator.clipboard.writeText(code).then(() => flashCopy('btnCopyCode', '✓ Copied!'));
+  navigator.clipboard.writeText(code).then(() => flashCopy('btnCopyCode', t('copied')));
 }
 function copyLink() {
-  navigator.clipboard.writeText(_inviteUrl).then(() => flashCopy('btnCopyLink', '✓ Link copied!'));
+  navigator.clipboard.writeText(_inviteUrl).then(() => flashCopy('btnCopyLink', t('linkCopied')));
 }
 function flashCopy(id, text) {
   const btn = document.getElementById(id);
@@ -532,6 +538,64 @@ function flashCopy(id, text) {
 document.getElementById('loginPassword').addEventListener('keydown', e => { if (e.key === 'Enter') doLogin(); });
 document.getElementById('forgotEmail').addEventListener('keydown',   e => { if (e.key === 'Enter') doForgot(); });
 document.getElementById('resetPw2').addEventListener('keydown',      e => { if (e.key === 'Enter') doReset(); });
+
+
+// ── LANGUAGE (18 Dec 2026: EN · ES · PT, one page; ?lang=, then the last choice, then the browser) ──
+const STR = {
+  en: {brand:'Urban Tales · Affiliate Portal', signIn:'Sign in', email:'Email', password:'Password', signInBtn:'Sign In', forgot:'Forgot password?', apply:'Apply to become an affiliate →',
+       resetYour:'Reset your password', forgotTitle:'Forgot password', sendLink:'Send Reset Link', setNew:'Set a new password', newPw:'New password', newPwLabel:'New Password', confirm:'Confirm', min8:'Min. 8 characters', repeat:'Repeat password', setPwBtn:'Set Password',
+       portalBrand:'Urban Tales Affiliates', signOut:'Sign out', primaryCode:'Primary Promo Code', tracking:'Tracking:', copyCode:'Copy Code', copyLink:'Copy Invite Link', monthly:'Monthly Stats',
+       atSignups:'All-time Signups', atRevenue:'All-time Revenue', atPayout:'All-time Payout', refsTitle:'Referrals this month', thName:'Name', thCode:'Code', thStatus:'Status', thDate:'Date',
+       mEnter:'Enter your email and password.', mPending:"⏳ Your application is still pending approval. We'll email you when you're approved.", mInvalid:'Invalid email or password.', mSigningIn:'Signing in…', mEnterEmail:'Enter your email address.', mSending:'Sending…',
+       mResetSent:"✓ If that email is registered, you'll receive a reset link shortly.", mPw8:'Password must be at least 8 characters.', mPwMatch:"Passwords don't match.", mSaving:'Saving…', mPwUpdated:'✓ Password updated! You can now sign in.', mExpired:'Invalid or expired link.', mConn:'Connection error. Try again.',
+       loading:'Loading…', rate:'{p}% commission rate', kSignups:'Signups', kSignupsSub:'New users with your code', kPurchases:'Purchases', kPurchasesSub:'Made a coin pack purchase', kConv:'Conversion', kConvSub:'Signups → purchases', kPayout:'Your Payout', kPayoutSub:'{r} revenue × {p}%',
+       refOne:'{n} referral', refMany:'{n} referrals', noRefs:'No referrals this month yet.', explorer:'Explorer', stPurchased:'purchased', stSignedUp:'signed up', copied:'✓ Copied!', linkCopied:'✓ Link copied!'},
+  es: {brand:'Urban Tales · Portal de socios', signIn:'Entrar', email:'Correo', password:'Contraseña', signInBtn:'Entrar', forgot:'¿Olvidaste tu contraseña?', apply:'Solicita ser socio →',
+       resetYour:'Restablece tu contraseña', forgotTitle:'Olvidé mi contraseña', sendLink:'Enviar enlace', setNew:'Crea una nueva contraseña', newPw:'Nueva contraseña', newPwLabel:'Nueva contraseña', confirm:'Confírmala', min8:'Mínimo 8 caracteres', repeat:'Repite la contraseña', setPwBtn:'Guardar contraseña',
+       portalBrand:'Socios de Urban Tales', signOut:'Salir', primaryCode:'Tu código principal', tracking:'Seguimos:', copyCode:'Copiar código', copyLink:'Copiar enlace de invitación', monthly:'Resultados del mes',
+       atSignups:'Registros totales', atRevenue:'Ingresos totales', atPayout:'Comisión total', refsTitle:'Registros de este mes', thName:'Nombre', thCode:'Código', thStatus:'Estado', thDate:'Fecha',
+       mEnter:'Escribe tu correo y tu contraseña.', mPending:'⏳ Tu solicitud todavía está en revisión. Te escribimos cuando te aprobemos.', mInvalid:'Correo o contraseña incorrectos.', mSigningIn:'Entrando…', mEnterEmail:'Escribe tu correo.', mSending:'Enviando…',
+       mResetSent:'✓ Si ese correo está registrado, en unos minutos recibirás un enlace.', mPw8:'La contraseña debe tener al menos 8 caracteres.', mPwMatch:'Las contraseñas no coinciden.', mSaving:'Guardando…', mPwUpdated:'✓ ¡Contraseña actualizada! Ya puedes entrar.', mExpired:'El enlace no es válido o ya venció.', mConn:'Error de conexión. Inténtalo de nuevo.',
+       loading:'Cargando…', rate:'{p}% de comisión', kSignups:'Registros', kSignupsSub:'Personas nuevas con tu código', kPurchases:'Compras', kPurchasesSub:'Compraron un paquete de monedas', kConv:'Conversión', kConvSub:'Registros → compras', kPayout:'Tu comisión', kPayoutSub:'{r} en compras × {p}%',
+       refOne:'{n} registro', refMany:'{n} registros', noRefs:'Todavía no hay registros este mes.', explorer:'Explorador', stPurchased:'compró', stSignedUp:'registrado', copied:'✓ ¡Copiado!', linkCopied:'✓ ¡Enlace copiado!'},
+  pt: {brand:'Urban Tales · Portal de parceiros', signIn:'Entrar', email:'E-mail', password:'Senha', signInBtn:'Entrar', forgot:'Esqueceu a senha?', apply:'Quero ser parceiro →',
+       resetYour:'Redefina sua senha', forgotTitle:'Esqueci a senha', sendLink:'Enviar link', setNew:'Crie uma nova senha', newPw:'Nova senha', newPwLabel:'Nova senha', confirm:'Confirme', min8:'Mínimo de 8 caracteres', repeat:'Repita a senha', setPwBtn:'Salvar senha',
+       portalBrand:'Parceiros Urban Tales', signOut:'Sair', primaryCode:'Seu código principal', tracking:'Acompanhando:', copyCode:'Copiar código', copyLink:'Copiar link de convite', monthly:'Resultados do mês',
+       atSignups:'Cadastros no total', atRevenue:'Receita total', atPayout:'Comissão total', refsTitle:'Cadastros deste mês', thName:'Nome', thCode:'Código', thStatus:'Status', thDate:'Data',
+       mEnter:'Digite seu e-mail e sua senha.', mPending:'⏳ Seu cadastro ainda está em análise. Avisamos por e-mail quando for aprovado.', mInvalid:'E-mail ou senha incorretos.', mSigningIn:'Entrando…', mEnterEmail:'Digite seu e-mail.', mSending:'Enviando…',
+       mResetSent:'✓ Se esse e-mail estiver cadastrado, você vai receber um link em instantes.', mPw8:'A senha precisa de pelo menos 8 caracteres.', mPwMatch:'As senhas não coincidem.', mSaving:'Salvando…', mPwUpdated:'✓ Senha atualizada! Já pode entrar.', mExpired:'O link é inválido ou expirou.', mConn:'Erro de conexão. Tente de novo.',
+       loading:'Carregando…', rate:'{p}% de comissão', kSignups:'Cadastros', kSignupsSub:'Pessoas novas com o seu código', kPurchases:'Compras', kPurchasesSub:'Compraram um pacote de moedas', kConv:'Conversão', kConvSub:'Cadastros → compras', kPayout:'Sua comissão', kPayoutSub:'{r} em compras × {p}%',
+       refOne:'{n} cadastro', refMany:'{n} cadastros', noRefs:'Ainda não há cadastros neste mês.', explorer:'Explorador', stPurchased:'comprou', stSignedUp:'cadastrado', copied:'✓ Copiado!', linkCopied:'✓ Link copiado!'},
+};
+const STATUS = {purchased: 'stPurchased', signed_up: 'stSignedUp', 'signed up': 'stSignedUp', signup: 'stSignedUp'};
+const APPLY = {en: '/affiliate.html', es: '/es/affiliate.html', pt: '/pt/affiliate.html'};
+function detectLang() {
+  const q = new URLSearchParams(location.search).get('lang');
+  if (q && STR[q.slice(0, 2)]) return q.slice(0, 2);
+  try { const saved = localStorage.getItem('inf_lang'); if (saved && STR[saved]) return saved; } catch (e) {}
+  const nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+  return STR[nav] ? nav : 'en';
+}
+let LANG = detectLang();
+let LOCALE = {en: 'en-US', es: 'es-MX', pt: 'pt-BR'}[LANG];
+function t(key, vars) {
+  let s = (STR[LANG] && STR[LANG][key]) || STR.en[key] || key;
+  if (vars) s = s.replace(/\{(\w+)\}/g, (m, k) => vars[k] != null ? vars[k] : '');
+  return s;
+}
+function applyLang(lang) {
+  LANG = lang; LOCALE = {en: 'en-US', es: 'es-MX', pt: 'pt-BR'}[lang];
+  try { localStorage.setItem('inf_lang', lang); } catch (e) {}
+  document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
+  document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
+  document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
+  document.getElementById('applyLink').href = APPLY[lang];
+  document.querySelectorAll('#langSwitch button').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+  if (document.getElementById('monthSelect').options.length) { const v = document.getElementById('monthSelect').value; buildMonthOptions(); document.getElementById('monthSelect').value = v; }
+  if (_stats) renderStats(_stats);
+}
+document.querySelectorAll('#langSwitch button').forEach(b => b.addEventListener('click', () => applyLang(b.dataset.lang)));
+applyLang(LANG);
 
 // ── INIT ──
 const params = new URLSearchParams(window.location.search);
