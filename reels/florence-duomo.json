@@ -1,0 +1,97 @@
+{
+ "slug": "florence-duomo",
+ "format": "C",
+ "landmark": "Florence Cathedral (Santa Maria del Fiore), Piazza del Duomo",
+ "city": "Florence",
+ "hook_type": "dilemma",
+ "story": "Busy with tour groups by mid-morning, nearly empty before 8 (the square is public and never closes). The marble facade looks medieval but was only finished in 1887: the original was taken down in 1587 and the front stood bare for almost three centuries.",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Florence_Cathedral",
+  "https://en.wikipedia.org/wiki/Emilio_De_Fabris",
+  "https://mymodernmet.com/florence-cathedral/",
+  "https://hellotickets.co.uk/italy/florence/piazza-del-duomo-florence/sc-123-2545",
+  "https://www.thetraveler.org/how-to-visit-florences-duomo-without-endless-lines/",
+  "https://www.fhhotelgroup.it/en/florence-in-the-morning",
+  "https://www.theartnewspaper.com/news/reopened-duomo-s-original-facade-reconstructed-in-florence",
+  "https://www.lonelyplanet.com/italy/florence/duomo-and-piazza-della-signoria/attractions/museo-dell-opera-del-duomo/a/poi-sig/388799/1317530",
+  "https://www.pexels.com/video/iconic-florence-cathedral-at-dawn-38405593/"
+ ],
+ "week": "2026-W53",
+ "created": "2026-12-19T02:35",
+ "media_sha": "6119721d1e1a62b132f5fec40cb7e159babe2059",
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/6119721d1e1a62b132f5fec40cb7e159babe2059/reels/florence-duomo-es.mp4",
+  "caption": "Madrugar para ver la catedral de Florencia casi vacía: ¿inteligente o error? 👇\n\nA las once, la Piazza del Duomo está llena de grupos; antes de las ocho, es casi tuya. La fachada de mármol parece medieval, pero se terminó en 1887: la original se desmontó en 1587 y el frente quedó desnudo casi tres siglos.\n\nCada monumento tiene una historia así. Urban Tales te la cuenta mientras caminas.\n.\n.\n.\n#Florencia #Firenze #Italia #TipsDeViaje #Duomo",
+  "dm": "La fachada medieval no se perdió del todo. A pocos pasos de la catedral, en el Museo dell'Opera del Duomo, hay una reconstrucción a tamaño real del frente que diseñó Arnolfo di Cambio, con unas cuarenta estatuas de Arnolfo, Donatello y Nanni di Banco en sus lugares originales. Es la cara que la catedral tuvo hasta 1587."
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/6119721d1e1a62b132f5fec40cb7e159babe2059/reels/florence-duomo-en.mp4",
+  "caption": "Getting up early to see Florence Cathedral almost empty: smart or a mistake? 👇\n\nAt 11 a.m. the Piazza del Duomo is full of tour groups; before 8 it's almost yours. The marble facade looks medieval, but it was only finished in 1887: the original was taken down in 1587 and the front stood bare for nearly three centuries.\n\nEvery landmark has a story like this. Urban Tales plays them as you walk past.\n.\n.\n.\n#Florence #Firenze #Italy #TravelTips #Duomo",
+  "dm": "The medieval facade isn't entirely gone. A few steps from the cathedral, in the Museo dell'Opera del Duomo, there's a full-size reconstruction of the front Arnolfo di Cambio designed, with some forty statues by Arnolfo, Donatello and Nanni di Banco set back in their original places. It's the face the cathedral wore until 1587."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-38405593.mp4",
+   "url": "https://www.pexels.com/video/iconic-florence-cathedral-at-dawn-38405593/",
+   "author": "Ch  Jawad",
+   "w": 720,
+   "h": 1280,
+   "dur": 5,
+   "query": "by id"
+  },
+  {
+   "file": "pexels-40691329.mp4",
+   "url": "https://www.pexels.com/video/bustling-piazza-del-duomo-in-florence-40691329/",
+   "author": "Earth Photart",
+   "w": 1280,
+   "h": 720,
+   "dur": 12,
+   "query": "by id"
+  },
+  {
+   "file": "pexels-39761569.mp4",
+   "url": "https://www.pexels.com/video/vibrant-scene-at-florence-s-duomo-cathedral-39761569/",
+   "author": "Lena Netkach",
+   "w": 720,
+   "h": 1280,
+   "dur": 7,
+   "query": "by id"
+  },
+  {
+   "file": "pexels-36590722.mp4",
+   "url": "https://www.pexels.com/video/stunning-architectural-detail-of-florence-cathedral-36590722/",
+   "author": "Инна Ковтун",
+   "w": 1280,
+   "h": 720,
+   "dur": 20,
+   "query": "by id"
+  },
+  {
+   "file": "pexels-39761571.mp4",
+   "url": "https://www.pexels.com/video/stunning-view-of-giotto-s-campanile-in-florence-39761571/",
+   "author": "Lena Netkach",
+   "w": 720,
+   "h": 1280,
+   "dur": 5,
+   "query": "by id"
+  },
+  {
+   "file": "pexels-36484575.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-florence-cathedral-dome-at-sunrise-36484575/",
+   "author": "Alberto Escalona",
+   "w": 1280,
+   "h": 720,
+   "dur": 16,
+   "query": "by id"
+  },
+  {
+   "file": "pexels-36484574.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-iconic-florence-cathedral-36484574/",
+   "author": "Alberto Escalona",
+   "w": 1280,
+   "h": 720,
+   "dur": 13,
+   "query": "by id"
+  }
+ ]
+}

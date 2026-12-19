@@ -1,0 +1,96 @@
+{
+ "slug": "istanbul-basilica-cistern",
+ "format": "A",
+ "landmark": "Basilica Cistern, from the Hagia Sophia queue",
+ "city": "Istanbul",
+ "hook_type": "consensus",
+ "story": "About 150 m from Hagia Sophia, Justinian's 6th-century underground reservoir was almost forgotten until 1545, when Petrus Gyllius heard that locals drew water, and even fish, through holes in their basements.",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Basilica_Cistern",
+  "https://istanbul.com/blog/fountains-cisterns/story-of-basilica-cistern",
+  "https://istanbul-su.rich.ru.nl/event/details/48/",
+  "https://www.komoot.com/es-es/highlight/550983",
+  "https://istanbul.com/basilica-cistern",
+  "https://istanbul.com/blog/sightseeing-in-istanbul/medusa-heads-basilica-cistern",
+  "https://www.worldhistory.org/image/20714/medusa-head-in-the-basilica-cistern-istanbul/",
+  "https://nominatim.openstreetmap.org/search?q=Yerebatan+Sarn%C4%B1c%C4%B1&format=json&limit=1"
+ ],
+ "week": "2026-W53",
+ "created": "2026-12-19T02:35",
+ "media_sha": "6119721d1e1a62b132f5fec40cb7e159babe2059",
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/6119721d1e1a62b132f5fec40cb7e159babe2059/reels/istanbul-basilica-cistern-es.mp4",
+  "caption": "Todos hacen fila en Santa Sofía, pero la mejor historia está a 150 metros. ¿De acuerdo? 👇\n\nLa Cisterna Basílica es el enorme depósito de agua que Justiniano mandó construir bajo la ciudad en el siglo VI, con 336 columnas. En 1545, el francés Petrus Gyllius oyó que los vecinos sacaban agua y hasta peces por agujeros en sus sótanos, y terminó recorriéndola en bote entre las columnas.\n\nCada monumento tiene una historia así. Urban Tales te la cuenta mientras caminas.\n.\n.\n.\n#Estambul #Istanbul #Turquia #TipsDeViaje #CisternaBasilica",
+  "dm": "Al fondo de la cisterna, dos columnas descansan sobre cabezas de Medusa: una está de cabeza y la otra de lado. Se cree que las sacaron de un edificio romano más antiguo y nadie sabe con certeza por qué quedaron así. Una teoría dice que era piedra reutilizada sin más; la leyenda dice que era para anular su mirada."
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/6119721d1e1a62b132f5fec40cb7e159babe2059/reels/istanbul-basilica-cistern-en.mp4",
+  "caption": "Everyone queues at Hagia Sophia, but the better story is 150 metres away. Agree? 👇\n\nThe Basilica Cistern is the vast reservoir Justinian had built beneath the city in the 6th century, held up by 336 columns. In 1545 the French scholar Petrus Gyllius heard that locals drew water, and even fish, through holes in their basements, and he ended up being rowed between the columns in a boat.\n\nEvery landmark has a story like this. Urban Tales plays them as you walk past.\n.\n.\n.\n#Istanbul #BasilicaCistern #Turkey #TravelTips #HagiaSophia",
+  "dm": "At the far end of the cistern, two columns rest on Medusa heads: one is upside down, the other on its side. They are thought to come from an older Roman building, and nobody knows for sure why they were placed that way. One theory says it was simply reused stone; legend says it was to cancel her gaze."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-31717852.mp4",
+   "url": "https://www.pexels.com/video/majestic-basilica-cistern-in-istanbul-31717852/",
+   "author": "Mihaela Claudia  Puscas",
+   "w": 720,
+   "h": 1280,
+   "dur": 11,
+   "query": "Basilica Cistern"
+  },
+  {
+   "file": "pexels-31717843.mp4",
+   "url": "https://www.pexels.com/video/majestic-basilica-cistern-reflections-in-istanbul-31717843/",
+   "author": "Mihaela Claudia  Puscas",
+   "w": 720,
+   "h": 1280,
+   "dur": 18,
+   "query": "Basilica Cistern"
+  },
+  {
+   "file": "pexels-39571016.mp4",
+   "url": "https://www.pexels.com/video/beautiful-fountain-near-historic-dome-39571016/",
+   "author": "Ahmed ؜",
+   "w": 720,
+   "h": 1280,
+   "dur": 14,
+   "query": "Basilica Cistern"
+  },
+  {
+   "file": "pexels-34687139.mp4",
+   "url": "https://www.pexels.com/video/busy-day-at-hagia-sophia-in-istanbul-34687139/",
+   "author": "Sururi Ballıdağ Director",
+   "w": 1280,
+   "h": 720,
+   "dur": 9,
+   "query": "by id"
+  },
+  {
+   "file": "pexels-34687150.mp4",
+   "url": "https://www.pexels.com/video/tourists-at-hagia-sophia-in-istanbul-34687150/",
+   "author": "Sururi Ballıdağ Director",
+   "w": 1280,
+   "h": 720,
+   "dur": 11,
+   "query": "by id"
+  },
+  {
+   "file": "pexels-31802398.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-hagia-sophia-in-istanbul-31802398/",
+   "author": "Okan Demiray",
+   "w": 720,
+   "h": 1280,
+   "dur": 19,
+   "query": "by id"
+  },
+  {
+   "file": "pexels-34679504.mp4",
+   "url": "https://www.pexels.com/video/vibrant-day-outside-hagia-sophia-in-istanbul-34679504/",
+   "author": "Sururi Ballıdağ Director",
+   "w": 1280,
+   "h": 720,
+   "dur": 7,
+   "query": "by id"
+  }
+ ]
+}
