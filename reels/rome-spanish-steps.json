@@ -1,0 +1,102 @@
+{
+ "slug": "rome-spanish-steps",
+ "format": "B",
+ "landmark": "Spanish Steps (Scalinata di Trinità dei Monti)",
+ "city": "Rome",
+ "hook_type": "own_story",
+ "story": "A French diplomat, Étienne Gueffier, left money in his will for the stairs to the French church; Mazarin wanted a statue of Louis XIV on top, the papacy refused and the project stalled for decades; the steps opened in 1725, with no king, named after the square of the Spanish embassy.",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Spanish_Steps",
+  "https://www.througheternity.com/rome/guide-to-the-spanish-steps-in-rome",
+  "https://www.historyhit.com/?p=5147659",
+  "https://www.hmdb.org/m.asp?m=84492",
+  "https://en.wiki2.org/wiki/Spanish_Steps"
+ ],
+ "week": "2026-W53",
+ "created": "2026-12-19T02:35",
+ "media_sha": "6119721d1e1a62b132f5fec40cb7e159babe2059",
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/6119721d1e1a62b132f5fec40cb7e159babe2059/reels/rome-spanish-steps-es.mp4",
+  "caption": "La pagó un francés y lleva el nombre de España. ¿La adivinaste antes del final? 👇\n\nEl francés Étienne Gueffier dejó dinero en su testamento para unir la plaza con la iglesia de Trinità dei Monti. El cardenal Mazarino quiso coronarla con una estatua de Luis XIV, el papado se opuso y la escalinata se construyó entre 1723 y 1725, sin rey.\n\nCada monumento tiene una historia así. Urban Tales te la cuenta mientras caminas.\n.\n.\n.\n#Roma #Italia #PlazaDeEspaña #TipsDeViaje #Historia",
+  "dm": "El dinero casi desaparece: un sobrino de Gueffier impugnó el testamento y reclamó la mitad. Y el diseño ganador, elegido en un concurso de 1717, fue de un arquitecto poco conocido, Francesco de Sanctis; durante mucho tiempo el mérito se le atribuyó a Alessandro Specchi."
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/6119721d1e1a62b132f5fec40cb7e159babe2059/reels/rome-spanish-steps-en.mp4",
+  "caption": "A Frenchman paid for it, but it bears Spain's name. Did you guess it before the end? 👇\n\nÉtienne Gueffier, a French diplomat, left money in his will to link the square to the Trinità dei Monti church. Cardinal Mazarin wanted a statue of Louis XIV on top, the papacy objected, and the steps were finally built in 1723-1725, with no king.\n\nEvery landmark has a story like this. Urban Tales plays them as you walk past.\n.\n.\n.\n#Rome #SpanishSteps #Italy #TravelTips #History",
+  "dm": "The money almost vanished: Gueffier's nephew contested the will and claimed half of it. And the winning design, chosen in a 1717 competition, came from a little-known architect, Francesco de Sanctis; for a long time the credit went to Alessandro Specchi."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-38405561.mp4",
+   "url": "https://www.pexels.com/video/bustling-day-at-the-spanish-steps-rome-38405561/",
+   "author": "Ch  Jawad",
+   "w": 720,
+   "h": 1278,
+   "dur": 6,
+   "query": "Spanish Steps Rome"
+  },
+  {
+   "file": "pexels-36540551.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-piazza-del-popolo-in-rome-36540551/",
+   "author": "Alberto Escalona",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "Trinita dei Monti"
+  },
+  {
+   "file": "pexels-36425523.mp4",
+   "url": "https://www.pexels.com/video/sunset-view-of-st-peter-s-basilica-in-rome-36425523/",
+   "author": "Nicoló Monterotondo",
+   "w": 720,
+   "h": 1280,
+   "dur": 29,
+   "query": "Spanish Steps sunrise"
+  },
+  {
+   "file": "pexels-5912737.mp4",
+   "url": "https://www.pexels.com/video/italian-cityscape-5912737/",
+   "author": "Stefano Barbieri",
+   "w": 1280,
+   "h": 720,
+   "dur": 15,
+   "query": "Spanish Steps sunrise"
+  },
+  {
+   "file": "pexels-36811499.mp4",
+   "url": "https://www.pexels.com/video/panoramic-view-of-rome-s-historic-domes-36811499/",
+   "author": "Jesús Agudelo Martínez",
+   "w": 1280,
+   "h": 720,
+   "dur": 26,
+   "query": "by id"
+  },
+  {
+   "file": "pexels-29947197.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-rome-during-sunrise-29947197/",
+   "author": "Florian Delée",
+   "w": 1280,
+   "h": 720,
+   "dur": 9,
+   "query": "by id"
+  },
+  {
+   "file": "pexels-29947195.mp4",
+   "url": "https://www.pexels.com/video/rome-sunrise-over-vatican-and-tiber-river-29947195/",
+   "author": "Florian Delée",
+   "w": 1280,
+   "h": 720,
+   "dur": 16,
+   "query": "by id"
+  },
+  {
+   "file": "pexels-29319540.mp4",
+   "url": "https://www.pexels.com/video/historic-streetcar-on-a-quiet-rome-street-29319540/",
+   "author": "La Ville Nouvelle",
+   "w": 1280,
+   "h": 720,
+   "dur": 25,
+   "query": "by id"
+  }
+ ]
+}
