@@ -1,0 +1,85 @@
+{
+ "slug": "madrid-reloj-sol",
+ "format": "B",
+ "landmark": "Puerta del Sol clock (Real Casa de Correos)",
+ "city": "Madrid",
+ "hook_type": "own_story",
+ "story": "Newspapers called the clocks on the Real Casa de Correos 'relojes de pega' because they ran late, and a rhyme called the clock a mirror of the government below. José Rodríguez Losada, a clockmaker from León working in London, gave the city a new clock for free. It opened on 19 Nov 1866, and today millions eat the twelve grapes to its chimes.",
+ "sources": [
+  "https://es.wikipedia.org/wiki/Real_Casa_de_Correos",
+  "https://es.wikipedia.org/wiki/Reloj_de_Gobernación",
+  "https://es.wikipedia.org/wiki/José_Rodríguez_Losada",
+  "https://es.wikipedia.org/wiki/Doce_uvas",
+  "https://www.libertaddigital.com/cultura/historia/2019-12-18/dos-caracteristicas-que-hacen-al-reloj-de-la-puerta-del-sol-diferente-al-resto-1276649560/",
+  "https://museo.getafe.es/omeka/files/original/ElRelojDeLaTorreDeLosEscolapios2.pdf"
+ ],
+ "week": "2026-W52",
+ "created": "2026-12-18T17:37",
+ "media_sha": "e374db54c06aac2d8d2a40795d365df4928c8205",
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/e374db54c06aac2d8d2a40795d365df4928c8205/reels/madrid-reloj-sol-es.mp4",
+  "caption": "Lo llamaban reloj de pega. ¿Dónde vas a comer tus 12 uvas este año? 👇\n\nAntes de 1866, los periódicos de Madrid decían que los relojes de la Real Casa de Correos eran \"de pega\" porque se atrasaban. José Rodríguez Losada, un relojero de León que trabajaba en Londres, le regaló uno nuevo a la ciudad, y la reina Isabel II lo inauguró el 19 de noviembre de 1866. Hoy, sus campanadas marcan las doce uvas de cada fin de año.\n\nCada monumento tiene una historia así. Urban Tales te la cuenta mientras caminas.\n.\n.\n.\n#Madrid #PuertaDelSol #Nochevieja #HistoriasDeViaje #UrbanTales",
+  "dm": "El péndulo del reloj de Sol mide unos tres metros y marca un golpe cada dos segundos, no cada uno. Con un escape poco común, se atrasa solo unos cuatro segundos al mes y funciona una semana entera entre cuerda y cuerda. En 1952, Venezuela ofreció comprarlo, pero no hubo acuerdo."
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/e374db54c06aac2d8d2a40795d365df4928c8205/reels/madrid-reloj-sol-en.mp4",
+  "caption": "They called it a fake clock. Where are you eating your 12 grapes this year? 👇\n\nBefore 1866, Madrid's newspapers said the clocks on the Real Casa de Correos were fakes, because they kept running late. José Rodríguez Losada, a clockmaker from León working in London, gave the city a new one, and Queen Isabel II opened it on November 19, 1866. Today its chimes set the pace for Spain's twelve New Year's grapes.\n\nEvery landmark has a story like this. Urban Tales plays them as you walk past.\n.\n.\n.\n#Madrid #PuertaDelSol #NewYearsEve #TravelStories #UrbanTales",
+  "dm": "The Sol clock's pendulum is about three metres long and beats once every two seconds, not every one. Thanks to an unusual escapement, it loses only about four seconds a month and runs for a whole week between windings. In 1952, Venezuela offered to buy it, but no deal was reached."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-27651179.mp4",
+   "url": "https://www.pexels.com/video/madrid-bear-statue-27651179/",
+   "author": "Steven HAuse",
+   "w": 1280,
+   "h": 720,
+   "dur": 17,
+   "query": "Puerta del Sol Madrid"
+  },
+  {
+   "file": "pexels-39794854.mp4",
+   "url": "https://www.pexels.com/video/vibrant-plaza-in-madrid-with-iconic-statue-39794854/",
+   "author": "Hameen Reynolds",
+   "w": 1280,
+   "h": 720,
+   "dur": 13,
+   "query": "Puerta del Sol Madrid"
+  },
+  {
+   "file": "pexels-39416791.mp4",
+   "url": "https://www.pexels.com/video/vibrant-evening-at-puerta-del-sol-madrid-39416791/",
+   "author": "Narli's Journey Book",
+   "w": 720,
+   "h": 1280,
+   "dur": 12,
+   "query": "Puerta del Sol Madrid"
+  },
+  {
+   "file": "pexels-41366062.mp4",
+   "url": "https://www.pexels.com/video/iconic-tio-pepe-sign-and-madrid-landmark-41366062/",
+   "author": "Ludovic Delot",
+   "w": 1280,
+   "h": 720,
+   "dur": 6,
+   "query": "Puerta del Sol Madrid"
+  },
+  {
+   "file": "pexels-41366070.mp4",
+   "url": "https://www.pexels.com/video/equestrian-statue-at-madrid-s-puerta-del-sol-41366070/",
+   "author": "Ludovic Delot",
+   "w": 1280,
+   "h": 720,
+   "dur": 8,
+   "query": "Puerta del Sol Madrid"
+  },
+  {
+   "file": "pexels-37895495.mp4",
+   "url": "https://www.pexels.com/video/equestrian-statue-at-puerta-del-sol-37895495/",
+   "author": "Paul Bredt",
+   "w": 720,
+   "h": 1280,
+   "dur": 14,
+   "query": "Puerta del Sol Madrid"
+  }
+ ]
+}
