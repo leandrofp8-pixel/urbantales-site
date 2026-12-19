@@ -57,6 +57,9 @@ already in this repo, so the post's CTAs and internal links can point to it.
 
 | Type | City | Angle |
 |---|---|---|
+| City Guide | Madrid | New Year's Eve at Puerta del Sol: the story of the clock everyone eats grapes to, and a short walk around Sol (Scout 17 Dec: Madrid's New Year's Eve celebration at Puerta del Sol on Dec 31, 2026 (https://www.esmadrid.com/agenda/nochevieja-puerta-del-sol).) |
+| City Guide | Rio de Janeiro | Copacabana on New Year's Eve: the Copacabana Palace story and a walk along the beachfront (Scout 17 Dec: About 2.5M people are expected on Copacabana on Dec 31, 2026 (https://www.itatiaia.com.br/porlucasmachado/reveillon-2027-em-copacabana-combina-festa-na-praia-e-hoteis-de-luxo/).) |
+| City Guide | Paris | How the Eiffel Tower was built, and almost torn down: 140 years since work began, plus a walk from Trocadéro to the Champ de Mars (Scout 17 Dec: Jan 28, 2027 is 140 years since foundation work began (https://en.wikipedia.org/wiki/Eiffel_Tower).) |
 | City Guide | Copenhagen | Copenhagen at Christmas: a self-guided walk from Tivoli to Nyhavn, and why a king let Tivoli open (Scout 10 Dec: Christmas at Tivoli runs until Jan 3, 2027 (https://deeparrival.com/news/tivoli-gardens-christmas-november-13-2026-january-3-2027/).) |
 
 The formal Queue is now empty (see the 2026-11-30 run note below for why, and what the next run should do). Budapest (City Guide — Christmas market walk) was dropped from the list after sitting unconfirmed for two runs; as of 2026-10-28, independent sources mostly converged on a mid-November open (several cite Nov 13, one Nov 15) through Dec 31/Jan 1 for both Vörösmarty Square and the St. Stephen's Basilica market, but the two official sites (vorosmartyclassicxmas.hu, adventbazilika.hu) weren't cited as confirming an exact date — if it comes up again, either wait for official confirmation or use vaguer "mid-November" phrasing.
