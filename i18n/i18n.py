@@ -115,15 +115,16 @@ def localize_url(url, lang, pages):
     if m:
         path, rest = m.groups()
         page = path or "index.html"
-        if page in pages or ("/" in page and (ROOT / lang / page).exists()):
+        if page in pages or (page.endswith(".html") and (ROOT / lang / page).exists()):
             return f"{SITE}/{lang}/" + ("" if page == "index.html" else page) + rest
         return url
     if re.match(r"^(https?:|mailto:|tel:|data:|javascript:|#|/)", url) or not url:
         return url
     page, _, rest = url.partition("#")
     rest = "#" + rest if _ else ""
-    # Landmark pages translated by landmark-pages/build.py live at /<lang>/<city>/<slug>.html (20 Nov 2026).
-    if page in pages or ("/" in page and page.endswith(".html") and (ROOT / lang / page).exists()):
+    # Landmark pages translated by landmark-pages/build.py live at /<lang>/<city>/<slug>.html (20 Nov 2026);
+    # hand-made translations (es/agencies.html, es/affiliate.html) count too (20 Dec 2026).
+    if page in pages or (page.endswith(".html") and (ROOT / lang / page).exists()):
         return f"/{lang}/" + ("" if page == "index.html" else page) + rest
     return "/" + url  # shared asset or untranslated page at the site root
 
