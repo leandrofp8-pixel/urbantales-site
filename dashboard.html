@@ -973,6 +973,8 @@
         <button class="subtab active" data-sub="stories" role="tab" aria-selected="true" onclick="showSub('content','stories')">Stories</button>
         <button class="subtab" data-sub="places" role="tab" aria-selected="false" onclick="showSub('content','places')">Places</button>
         <button class="subtab" data-sub="tours" role="tab" aria-selected="false" onclick="showSub('content','tours')">Tours</button>
+        <button class="subtab" data-sub="recaps" role="tab" aria-selected="false" onclick="showSub('content','recaps')">Trip recaps</button>
+        <button class="subtab" data-sub="together" role="tab" aria-selected="false" onclick="showSub('content','together')">Listen together</button>
         <button class="subtab" data-sub="narration" role="tab" aria-selected="false" onclick="showSub('content','narration')">Narration Config</button>
       </div>
 
@@ -1100,6 +1102,51 @@
             </tbody>
           </table>
         </div>
+      </div>
+      </div>
+
+      <!-- ── Trip recaps (backend trip_recap.py, GET /admin/analytics/recaps) ── -->
+      <div class="panel-sub" data-sub="recaps" hidden>
+      <div class="card" style="margin-bottom:24px">
+        <div class="card-title">Trip recaps
+          <span style="font-size:0.75rem;color:var(--muted);font-weight:400;margin-left:8px" id="trMeta">A recap is made when a trip ends: 3+ stories in a city that isn't home. Real users only.</span>
+        </div>
+        <div class="grid-3" id="trKpis"><div class="card"><div class="loading">Loading…</div></div></div>
+        <div class="grid-2">
+          <div><div style="font-weight:600;font-size:0.9rem;margin-bottom:8px">From recap to new users</div><div class="table-wrap"><table id="trFunnel"></table></div>
+            <div style="font-size:0.75rem;color:var(--muted);margin-top:6px">Notifications sent is lower than recaps made: no push permission, an older app, or another recap was announced instead.</div></div>
+          <div><div style="font-weight:600;font-size:0.9rem;margin-bottom:8px">Where people leave the recap <span style="color:var(--muted);font-weight:400">(share of opened recaps that reached each screen)</span></div>
+            <div style="height:220px"><canvas id="chartRecapScreens"></canvas></div></div>
+        </div>
+        <div class="grid-2">
+          <div><div style="font-weight:600;font-size:0.9rem;margin-bottom:8px">Recaps per week</div><div style="height:220px"><canvas id="chartRecapWeeks"></canvas></div></div>
+          <div><div style="font-weight:600;font-size:0.9rem;margin-bottom:8px">How people open a recap</div><div class="table-wrap"><table id="trSources"></table></div>
+            <div style="font-weight:600;font-size:0.9rem;margin:14px 0 8px">iOS vs Android</div><div class="table-wrap"><table id="trPlatforms"></table></div></div>
+        </div>
+        <div style="font-weight:600;font-size:0.9rem;margin-bottom:8px">Latest recaps <span style="color:var(--muted);font-weight:400">(no names: city, size and what happened)</span></div>
+        <div class="table-wrap" style="max-height:360px;overflow-y:auto"><table id="trLatest"></table></div>
+      </div>
+      </div>
+
+      <!-- ── Listen together (backend listen_together.py, GET /admin/analytics/together) ── -->
+      <div class="panel-sub" data-sub="together" hidden>
+      <div class="card" style="margin-bottom:24px">
+        <div class="card-title">Listen together
+          <span style="font-size:0.75rem;color:var(--muted);font-weight:400;margin-left:8px" id="ltMeta">One Premium host, up to 5 guests nearby. Real users only.</span>
+        </div>
+        <div class="grid-3" id="ltKpis"><div class="card"><div class="loading">Loading…</div></div></div>
+        <div class="grid-2">
+          <div><div style="font-weight:600;font-size:0.9rem;margin-bottom:8px">What guests do afterwards</div><div class="table-wrap"><table id="ltAfter"></table></div>
+            <div style="font-size:0.75rem;color:var(--muted);margin-top:6px" id="ltBaseline"></div></div>
+          <div><div style="font-weight:600;font-size:0.9rem;margin-bottom:8px">How people find it</div><div class="table-wrap"><table id="ltDiscovery"></table></div></div>
+        </div>
+        <div class="grid-2">
+          <div><div style="font-weight:600;font-size:0.9rem;margin-bottom:8px">Group walks per week</div><div style="height:220px"><canvas id="chartTogetherWeeks"></canvas></div></div>
+          <div><div style="font-weight:600;font-size:0.9rem;margin-bottom:8px">How walks end</div><div class="table-wrap"><table id="ltEnds"></table></div>
+            <div style="font-size:0.75rem;color:var(--muted);margin-top:6px" id="ltLeaves"></div></div>
+        </div>
+        <div style="font-weight:600;font-size:0.9rem;margin-bottom:8px">Does it work in the street?</div>
+        <div class="table-wrap"><table id="ltStreet"></table></div>
       </div>
       </div>
 
@@ -1665,6 +1712,14 @@
       </div>
 
       <div class="panel-sub" data-sub="referrals" hidden>
+      <div class="card" style="margin-bottom:24px">
+        <div class="section-header">
+          <h2>New users from sharing features</h2>
+          <span style="font-size:0.8rem;color:var(--muted)" id="shareSrcMeta">Same period as the top of the page, vs the period before</span>
+        </div>
+        <div class="table-wrap"><table id="shareSourcesTable"><tr><td class="loading">Loading…</td></tr></table></div>
+        <div style="font-size:0.75rem;color:var(--muted);margin-top:6px">Shared trip recap: new accounts that used the sharer's invite code within 30 days after the recap was shared (the image carries the code). Listen together: guests whose account was made the day they joined a walk. Details in Content › Trip recaps and Content › Listen together.</div>
+      </div>
       <div class="card" style="margin-bottom:24px">
         <div class="section-header">
           <h2>Top MGM Users</h2>
@@ -3909,6 +3964,142 @@ function ensureCountriesMap() {
 
 // B2B Partners (Trip Pass agencies) loads when its subtab is first opened.
 // Web trip planner funnel (GET /admin/analytics/web-planner): this period vs the previous one of the same length.
+// ── Trip recaps + Listen together (Content subtabs) and their rows in Acquisition › Referrals ──
+// Every number: this period vs the one before (same length) and, on the weekly charts, a 4-week average.
+function _cmpBadge(c, pr, lowerIsBetter) {
+  if (c == null) return ['', 'yellow'];
+  if (!pr) return [c ? 'new' : '', 'yellow'];
+  const ch = (c - pr) / pr * 100;
+  if (Math.abs(ch) < 5) return ['→ ' + ch.toFixed(0) + '%', 'yellow'];
+  return [(ch > 0 ? '↑ ' : '↓ ') + Math.abs(ch).toFixed(0) + '%', (ch > 0) !== !!lowerIsBetter ? 'green' : 'red'];
+}
+function _ptsBadge(c, pr) {
+  if (c == null || pr == null) return ['', 'yellow'];
+  const d = c - pr;
+  if (Math.abs(d) < 1) return ['→ same', 'yellow'];
+  return [(d > 0 ? '↑ ' : '↓ ') + Math.abs(d).toFixed(0) + ' pts', d > 0 ? 'green' : 'red'];
+}
+const _pctOr = v => v == null ? '—' : v + '%';
+function _badge(b, cls) { return b ? `<span class="kpi-badge badge-${cls}" style="display:inline-block;margin:0">${b}</span>` : ''; }
+function _bars(rows, total, color) {  // rows: [label, value, extra]
+  return '<tbody>' + rows.map(([label, v, extra]) => {
+    const w = total ? Math.max(1, Math.round(v / total * 100)) : 0;
+    return `<tr><td style="width:38%">${label}</td><td><div style="height:14px;background:#242424;border-radius:4px;overflow:hidden"><div style="height:14px;width:${w}%;background:${color};border-radius:4px"></div></div></td>
+      <td style="text-align:right;white-space:nowrap"><b>${fmt(v)}</b> <span style="color:var(--muted)">${extra || ''}</span></td></tr>`;
+  }).join('') + '</tbody>';
+}
+function _weeksChart(id, weeks, barKeys, avgKey, avgLabel) {
+  destroyChart(id);
+  const el = document.getElementById(id);
+  if (!el) return;
+  CHARTS[id] = new Chart(el.getContext('2d'), {
+    data: { labels: weeks.map(w => w.week_start.slice(5)), datasets: [
+      ...barKeys.map(([key, label, color]) => ({ type: 'bar', label, data: weeks.map(w => w[key]), backgroundColor: color })),
+      { type: 'line', label: avgLabel, data: weeks.map(w => w[avgKey]), borderColor: C.blue, pointRadius: 2, tension: .3, spanGaps: true } ] },
+    options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { labels: { color: '#aaa' } } },
+      scales: { x: { ticks: { color: '#888' }, grid: { color: '#222' } }, y: { beginAtZero: true, ticks: { color: '#888', precision: 0 }, grid: { color: '#222' } } } },
+  });
+}
+let _shareSrc = { recaps: null, together: null };
+function renderShareSources() {
+  const el = document.getElementById('shareSourcesTable');
+  if (!el) return;
+  const r = _shareSrc.recaps, t = _shareSrc.together;
+  if (!r && !t) { el.innerHTML = '<tr><td style="color:var(--muted)">Not available yet (needs the backend for trip recaps and Listen together).</td></tr>'; return; }
+  const row = (name, c, pr, weeks, key) => {
+    const avg = weeks && weeks.length ? (weeks.slice(-4).reduce((n, w) => n + (w[key] || 0), 0) / Math.min(4, weeks.length)).toFixed(1) : '—';
+    const [b, cls] = _cmpBadge(c, pr);
+    return `<tr><td>${name}</td><td style="text-align:right;font-weight:700">${fmt(c)}</td><td style="text-align:right;color:var(--muted)">${fmt(pr)}</td><td style="text-align:right">${_badge(b, cls)}</td><td style="text-align:right;color:var(--muted)">${key ? avg + ' / wk' : '—'}</td></tr>`;
+  };
+  el.innerHTML = `<thead><tr><th>Source</th><th style="text-align:right">New users</th><th style="text-align:right">Before</th><th style="text-align:right">Change</th><th style="text-align:right">4-wk avg (feature use)</th></tr></thead><tbody>` +
+    (r ? row('🧳 Shared trip recap', r.current.installs, r.previous.installs, r.weeks, 'opened') : '') +
+    (t ? row('🎧 Listen together invite', t.current.new_accounts, t.previous.new_accounts, t.weeks, 'guests') : '') + '</tbody>';
+}
+
+async function loadTripRecaps() {
+  const kpis = document.getElementById('trKpis');
+  if (!kpis) return;
+  const r = await api(`/admin/analytics/recaps?days=${days}`).catch(() => null);
+  _shareSrc.recaps = r; renderShareSources();
+  if (!r) { kpis.innerHTML = '<div class="card" style="grid-column:1/-1"><div style="color:var(--muted);font-size:0.85rem">Could not load trip recaps (the backend may not have them yet).</div></div>'; return; }
+  const c = r.current, p = r.previous;
+  document.getElementById('trMeta').textContent = `Last ${r.days} days vs the ${r.days} before · a recap is made when a trip ends (3+ stories in a city that isn't home) · real users only`;
+  const avg4 = (r.weeks.filter(w => w.avg4_made != null).slice(-1)[0] || {}).avg4_made;
+  const k = (title, val, cmp, sub) => kpiCard(title, val, sub, cmp[0], cmp[1]);
+  kpis.innerHTML =
+    k('Recaps made', fmt(c.made), _cmpBadge(c.made, p.made), `before ${fmt(p.made)} · 4-wk avg ${avg4 ?? '—'} / week`) +
+    k('Opened', _pctOr(c.opened_pct), _ptsBadge(c.opened_pct, p.opened_pct), `${fmt(c.opened)} of ${fmt(c.made)} · before ${_pctOr(p.opened_pct)}`) +
+    k('Watched to the end', _pctOr(c.finished_pct), _ptsBadge(c.finished_pct, p.finished_pct), `${fmt(c.finished)} of ${fmt(c.opened)} opened · before ${_pctOr(p.finished_pct)}`) +
+    k('Shared', _pctOr(c.shared_pct), _ptsBadge(c.shared_pct, p.shared_pct), `${fmt(c.shared)} of ${fmt(c.opened)} opened · before ${_pctOr(p.shared_pct)}`) +
+    k('Installs from shares', fmt(c.installs), _cmpBadge(c.installs, p.installs), `before ${fmt(p.installs)} · invite code on the shared image`) +
+    k('Store rating prompt after a recap', fmt(c.rated), _cmpBadge(c.rated, p.rated), `before ${fmt(p.rated)} · shown by Apple/Google after the last screen`);
+  const steps = [['Recaps made', c.made, p.made], ['Notification sent', c.push_sent, p.push_sent], ['Opened', c.opened, p.opened],
+    ['Watched to the end', c.finished, p.finished], ['Shared', c.shared, p.shared], ['Friends installed', c.installs, p.installs]];
+  document.getElementById('trFunnel').innerHTML = `<thead><tr><th>Step</th><th style="text-align:right">Now</th><th style="text-align:right">Of recaps made</th><th style="text-align:right">Before</th><th style="text-align:right">Change</th></tr></thead><tbody>` +
+    steps.map(([name, v, pv]) => { const [b, cls] = _cmpBadge(v, pv); return `<tr><td>${name}</td><td style="text-align:right;font-weight:700">${fmt(v)}</td><td style="text-align:right">${c.made ? (v / c.made * 100).toFixed(0) + '%' : '—'}</td><td style="text-align:right;color:var(--muted)">${fmt(pv)}</td><td style="text-align:right">${_badge(b, cls)}</td></tr>`; }).join('') + '</tbody>';
+  const names = ['Cover', 'Your walk', 'Highlight', 'How you explore', 'Stamp', 'Share'];
+  destroyChart('chartRecapScreens');
+  CHARTS.chartRecapScreens = new Chart(document.getElementById('chartRecapScreens').getContext('2d'), {
+    type: 'bar', data: { labels: names, datasets: [{ label: '% of opened recaps', data: r.screen_reach.map(s => s.pct || 0), backgroundColor: C.primary + 'cc' }] },
+    options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } },
+      scales: { x: { ticks: { color: '#888' }, grid: { color: '#222' } }, y: { beginAtZero: true, max: 100, ticks: { color: '#888', callback: v => v + '%' }, grid: { color: '#222' } } } },
+  });
+  _weeksChart('chartRecapWeeks', r.weeks, [['made', 'Made', '#3a3a3a'], ['opened', 'Opened', C.primary + 'cc']], 'avg4_made', 'Made, 4-week average');
+  const src = r.sources, srcTotal = Object.values(src).reduce((a, b) => a + b, 0);
+  document.getElementById('trSources').innerHTML = _bars([['Evening notification', src.push], ['Walk card', src.walk_card], ['Profile › Your trips', src.trips], ['Past-trip sheet', src.past_sheet]]
+    .map(([l, v]) => [l, v || 0, srcTotal ? Math.round((v || 0) / srcTotal * 100) + '%' : '']), srcTotal, C.purple);
+  const pl = r.platforms;
+  document.getElementById('trPlatforms').innerHTML = `<thead><tr><th></th><th style="text-align:right">Made</th><th style="text-align:right">Opened</th><th style="text-align:right">To the end</th><th style="text-align:right">Shared</th></tr></thead><tbody>` +
+    [['iOS', pl.ios], ['Android', pl.android]].map(([n, x]) => `<tr><td>${n}</td><td style="text-align:right">${fmt(x.made)}</td><td style="text-align:right">${_pctOr(x.opened_pct)}</td><td style="text-align:right">${_pctOr(x.finished_pct)}</td><td style="text-align:right">${_pctOr(x.shared_pct)}</td></tr>`).join('') + '</tbody>';
+  const fromName = { push: 'Notification', walk_card: 'Walk card', trips: 'Your trips', past_sheet: 'Past-trip sheet' };
+  document.getElementById('trLatest').innerHTML = `<thead><tr><th>Trip</th><th style="text-align:right">Stories</th><th>Saved by</th><th>Notification</th><th>Opened from</th><th>Furthest screen</th><th>Shared</th></tr></thead><tbody>` +
+    (r.latest.length ? r.latest.map(x => `<tr><td>${x.city || '—'} · ${x.start_date === x.end_date ? x.start_date : x.start_date + ' → ' + (x.end_date || '').slice(5)}</td>
+      <td style="text-align:right">${fmt(x.stories)}</td><td>${x.saved_by === 'nightly' ? 'Nightly' : 'App'}</td><td>${x.push || '—'}</td>
+      <td>${x.opened_from ? fromName[x.opened_from] || x.opened_from : '<span style="color:var(--muted)">Not opened</span>'}</td>
+      <td>${x.max_screen ? x.max_screen + ' · ' + names[x.max_screen - 1] : '—'}</td><td>${x.shared ? '<span class="kpi-badge badge-green" style="display:inline-block;margin:0">Yes</span>' : '—'}</td></tr>`).join('')
+      : '<tr><td colspan="7" style="color:var(--muted)">No recaps in this period yet.</td></tr>') + '</tbody>';
+}
+
+async function loadTogether() {
+  const kpis = document.getElementById('ltKpis');
+  if (!kpis) return;
+  const r = await api(`/admin/analytics/together?days=${days}`).catch(() => null);
+  _shareSrc.together = r; renderShareSources();
+  if (!r) { kpis.innerHTML = '<div class="card" style="grid-column:1/-1"><div style="color:var(--muted);font-size:0.85rem">Could not load Listen together (the backend may not have it yet).</div></div>'; return; }
+  const c = r.current, p = r.previous;
+  document.getElementById('ltMeta').textContent = `Last ${r.days} days vs the ${r.days} before · one Premium host, up to 5 guests nearby · real users only`;
+  const avg4 = (r.weeks.filter(w => w.avg4_walks != null).slice(-1)[0] || {}).avg4_walks;
+  const k = (title, val, cmp, sub) => kpiCard(title, val, sub, cmp[0], cmp[1]);
+  kpis.innerHTML =
+    k('Group walks', fmt(c.walks), _cmpBadge(c.walks, p.walks), `before ${fmt(p.walks)} · 4-wk avg ${avg4 ?? '—'} / week`) +
+    k('Hosts', fmt(c.hosts), _cmpBadge(c.hosts, p.hosts), `before ${fmt(p.hosts)}`) +
+    k('Guests per walk', c.guests_per_walk ?? '—', _cmpBadge(c.guests_per_walk, p.guests_per_walk), `${fmt(c.guests)} guests · before ${p.guests_per_walk ?? '—'}`) +
+    k('Stories heard by guests', fmt(c.guest_stories), _cmpBadge(c.guest_stories, p.guest_stories), `before ${fmt(p.guest_stories)} · no extra story cost`) +
+    k('Average walk', c.avg_minutes != null ? c.avg_minutes + ' min' : '—', _cmpBadge(c.avg_minutes, p.avg_minutes), `${c.stories_per_walk ?? '—'} stories per walk · before ${p.avg_minutes ?? '—'} min`) +
+    k('New accounts from invites', fmt(c.new_accounts), _cmpBadge(c.new_accounts, p.new_accounts), `before ${fmt(p.new_accounts)} · ${c.guests ? Math.round(c.new_accounts / c.guests * 100) : 0}% of guests were new`);
+  const a = r.guests_after;
+  document.getElementById('ltAfter').innerHTML = _bars([['Joined a walk', a.joined, ''], ['New to Urban Tales', a.new, a.joined ? Math.round(a.new / a.joined * 100) + '%' : ''],
+    ['Own story within 7 days', a.own_story_7d, a.joined ? Math.round(a.own_story_7d / a.joined * 100) + '%' : ''],
+    ['Paid within 30 days', a.paid_30d, a.joined ? Math.round(a.paid_30d / a.joined * 100) + '%' : '']], a.joined, C.primary);
+  document.getElementById('ltBaseline').textContent = `The money question: do guests become customers? For comparison, all new sign-ups 30–60 days ago: ${_pctOr(a.baseline_paid_pct)} paid within 30 days.`;
+  const d = r.discovery || {}, dc = d.current || {}, dp = d.previous || {};
+  const disc = [['Saw the tooltip', 'tooltip_seen'], ['Tapped the icon', 'icon_tap'], ['… Premium (can start a walk)', 'icon_tap_premium'],
+    ['Free: saw the upsell', 'upsell_shown'], ['Free: bought within a day', 'upsell_bought'], ['Guests who used Catch up', 'catch_up']];
+  document.getElementById('ltDiscovery').innerHTML = `<thead><tr><th>Step</th><th style="text-align:right">Now</th><th style="text-align:right">Before</th><th style="text-align:right">Change</th></tr></thead><tbody>` +
+    disc.map(([n, key]) => { const [b, cls] = _cmpBadge(dc[key] || 0, dp[key] || 0); return `<tr><td>${n}</td><td style="text-align:right;font-weight:700">${fmt(dc[key] || 0)}</td><td style="text-align:right;color:var(--muted)">${fmt(dp[key] || 0)}</td><td style="text-align:right">${_badge(b, cls)}</td></tr>`; }).join('') + '</tbody>';
+  _weeksChart('chartTogetherWeeks', r.weeks, [['walks', 'Walks', C.primary + 'cc'], ['guests', 'Guests', '#3a3a3a']], 'avg4_walks', 'Walks, 4-week average');
+  const e = r.ends, eTotal = Object.values(e).reduce((x, y) => x + y, 0);
+  document.getElementById('ltEnds').innerHTML = _bars([['Host ended it', e.host_ended], ['No story for 30 min', e.idle], ['Pass ran out', e.pass_ended],
+    ['Host offline 10 min', e.host_offline], ['6-hour limit', e.max_length]].map(([l, v]) => [l, v || 0, eTotal ? Math.round((v || 0) / eTotal * 100) + '%' : '']), eTotal, C.purple);
+  const l = r.guest_leaves;
+  document.getElementById('ltLeaves').textContent = `Guests: ${fmt(l.left)} left on their own, ${fmt(l.removed)} removed by the host, ${fmt(l.too_far)} too far from the host for 3 min, ${fmt(l.joined_other)} joined another walk, ${fmt(l.stayed_to_end)} stayed to the end.`;
+  const s = r.street;
+  document.getElementById('ltStreet').innerHTML = `<thead><tr><th>Check</th><th style="text-align:right">Value</th><th></th></tr></thead><tbody>
+    <tr><td>Guests in sync with the host (within 1 s)</td><td style="text-align:right;font-weight:700">${_pctOr(s.in_sync_pct)}</td><td>${s.in_sync_pct == null ? '' : _badge(s.in_sync_pct >= 90 ? 'OK' : 'Look', s.in_sync_pct >= 90 ? 'green' : 'red')}</td></tr>
+    <tr><td>Story didn't start on a guest phone (10 s after the host's)</td><td style="text-align:right;font-weight:700">${fmt(s.not_started)}</td><td>${s.not_started ? _badge('Look', 'orange') : ''}</td></tr>
+    <tr><td>Join attempts refused: too far from the host</td><td style="text-align:right;font-weight:700">${fmt(s.join_refused_far)}</td><td></td></tr></tbody>`;
+}
+
 async function loadWebPlanner() {
   const kpis = document.getElementById('wpKpis');
   if (!kpis) return;
@@ -7689,6 +7880,8 @@ function downloadCountriesMap(square) {
 async function loadAllData() {
   loadStoreOverview(_storeSelected);  // independent: a failure elsewhere can't block it
   loadWebPlanner();  // independent too
+  loadTripRecaps();  // Content › Trip recaps (+ Referrals row)
+  loadTogether();    // Content › Listen together (+ Referrals row)
   loadSignupFunnel();  // independent: an older backend just shows a note
   loadOfferTiming();
   loadTripRetention(days);  // independent too (reads every story event)
