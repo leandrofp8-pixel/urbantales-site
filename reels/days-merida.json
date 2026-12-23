@@ -1,0 +1,183 @@
+{
+ "slug": "days-merida",
+ "landmark": "Mérida · 2 days",
+ "city": "Mérida",
+ "series": "days",
+ "hook_style": "constraint",
+ "hook_type": "own_story",
+ "story": "The colonial centre first (Cathedral of San Ildefonso, Plaza Grande, Casa de Montejo, closed on Mondays), then Paseo de Montejo from Palacio Cantón to the Monumento a la Patria at sunset, with the Sunday-morning Biciruta.",
+ "sources": [
+  "https://www.zonaturistica.com/que-hacer-en/yucatan/merida/museo-casa-de-montejo",
+  "https://www.posta.com.mx/yucatan/que-ver-en-merida-conoce-la-casa-de-montejo-donde-vivio-el-fundador-de-la-ciudad/vl2091101",
+  "https://www.posta.com.mx/yucatan/biciruta-de-merida-cumple-20-anos-este-domingo/vl2254561",
+  "https://yucatantoday.com/en/events/biciruta",
+  "https://lugares.inah.gob.mx/en/node/4258",
+  "https://www.lonelyplanet.com/mexico/yucatan-peninsula/merida/sights",
+  "https://explorial.com/es/los-10-lugares-imprescindibles-de-merida-el-corazon-de-yucatan/"
+ ],
+ "week": "2026-12-23",
+ "created": "2026-12-23T11:19",
+ "media_sha": "8c6e4db9d08fd6669991e3907d2e8a32045e9edd",
+ "ig_lang": "es",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=b1adda58-5884-491e-9ae4-be2f21d4bc87&lang=es",
+  "bundle": "b1adda58-5884-491e-9ae4-be2f21d4bc87",
+  "lang": "es"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/8c6e4db9d08fd6669991e3907d2e8a32045e9edd/reels/days-merida-en.mp4",
+  "caption": "Only two days in Mérida? Which spot would you go back to tomorrow? 👇\n\nTwo days in order: the centre first (Casa de Montejo is closed on Mondays), then Paseo de Montejo, best on a Sunday morning when the Biciruta fills it with bikes, and the Monumento a la Patria at sunset.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#merida #yucatan #mexicotravel #traveltips #urbantales",
+  "dm": "Day 1: Santa Lucía Park → Cathedral of San Ildefonso → Plaza Grande → Casa de Montejo → Centenario Park\nDay 2: Quinta Montes Molina → Palacio Cantón → Remate of Paseo de Montejo → Gran Parque La Plancha → Monumento a la Patria at sunset\nTip: Casa de Montejo is closed on Mondays; on Sundays from 8 to 12:30 the Biciruta takes over Paseo de Montejo."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/8c6e4db9d08fd6669991e3907d2e8a32045e9edd/reels/days-merida-es.mp4",
+  "caption": "¿Solo dos días en Mérida? ¿Qué lugar repetirías mañana? 👇\n\nDos días en orden: primero el centro (la Casa de Montejo cierra los lunes), luego el Paseo de Montejo, mejor un domingo en la mañana con la Biciruta, y el Monumento a la Patria al atardecer.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#merida #yucatan #mexico #tipsdeviaje #urbantales",
+  "dm": "Día 1: Parque de Santa Lucía → Catedral de San Ildefonso → Plaza Grande → Casa de Montejo → Parque del Centenario\nDía 2: Quinta Montes Molina → Palacio Cantón → Remate del Paseo de Montejo → Gran Parque La Plancha → Monumento a la Patria al atardecer\nTip: la Casa de Montejo cierra los lunes; los domingos de 8:00 a 12:30 la Biciruta llena el Paseo de Montejo."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-40182602.mp4",
+   "url": "https://www.pexels.com/video/aerial-twilight-view-of-merida-cityscape-40182602/",
+   "author": "DAIMON",
+   "w": 1280,
+   "h": 720,
+   "dur": 24,
+   "query": "Merida Yucatan"
+  },
+  {
+   "file": "pexels-18949323.mp4",
+   "url": "https://www.pexels.com/video/centro-historico-de-merida-18949323/",
+   "author": "23  Audiovisual",
+   "w": 1280,
+   "h": 720,
+   "dur": 9,
+   "query": "Merida Yucatan"
+  },
+  {
+   "file": "pexels-40182603.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-merida-streets-at-sunset-40182603/",
+   "author": "DAIMON",
+   "w": 1280,
+   "h": 720,
+   "dur": 39,
+   "query": "Merida Yucatan"
+  },
+  {
+   "file": "pexels-29627579.mp4",
+   "url": "https://www.pexels.com/video/historic-cathedral-in-merida-yucatan-29627579/",
+   "author": "23  Audiovisual",
+   "w": 720,
+   "h": 1280,
+   "dur": 4,
+   "query": "Merida cathedral"
+  },
+  {
+   "file": "pexels-18904176.mp4",
+   "url": "https://www.pexels.com/video/catedral-de-merida-al-atardecer-18904176/",
+   "author": "23  Audiovisual",
+   "w": 1280,
+   "h": 720,
+   "dur": 11,
+   "query": "Merida cathedral"
+  },
+  {
+   "file": "pexels-29508637.mp4",
+   "url": "https://www.pexels.com/video/historic-merida-cathedral-through-stone-archway-29508637/",
+   "author": "23  Audiovisual",
+   "w": 720,
+   "h": 1280,
+   "dur": 5,
+   "query": "Merida cathedral"
+  },
+  {
+   "file": "pexels-40182729.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-merida-cathedral-at-night-40182729/",
+   "author": "DAIMON",
+   "w": 720,
+   "h": 1280,
+   "dur": 19,
+   "query": "Plaza Grande Merida"
+  },
+  {
+   "file": "pexels-18778179.mp4",
+   "url": "https://www.pexels.com/video/centro-historico-de-merida-18778179/",
+   "author": "23  Audiovisual",
+   "w": 1280,
+   "h": 720,
+   "dur": 7,
+   "query": "Plaza Grande Merida"
+  },
+  {
+   "file": "pexels-36808341.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-monumento-a-la-patria-in-merida-36808341/",
+   "author": "Anton Lukin",
+   "w": 1280,
+   "h": 720,
+   "dur": 19,
+   "query": "Casa de Montejo Merida"
+  },
+  {
+   "file": "pexels-14749577.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-traffic-at-paseo-de-montejo-in-merida-mexico-14749577/",
+   "author": "23  Audiovisual",
+   "w": 1280,
+   "h": 720,
+   "dur": 6,
+   "query": "Casa de Montejo Merida"
+  },
+  {
+   "file": "pexels-14749544.mp4",
+   "url": "https://www.pexels.com/video/drone-footage-of-traffic-at-paseo-de-montejo-in-merida-mexico-14749544/",
+   "author": "23  Audiovisual",
+   "w": 1280,
+   "h": 720,
+   "dur": 5,
+   "query": "Paseo de Montejo"
+  },
+  {
+   "file": "pexels-40232547.mp4",
+   "url": "https://www.pexels.com/video/scenic-aerial-view-of-city-landscape-at-dusk-40232547/",
+   "author": "DAIMON",
+   "w": 720,
+   "h": 1280,
+   "dur": 16,
+   "query": "Paseo de Montejo"
+  },
+  {
+   "file": "pexels-38198718.mp4",
+   "url": "https://www.pexels.com/video/aerial-night-view-of-palacio-da-liberdade-38198718/",
+   "author": "Malcoln Oliveira",
+   "w": 1280,
+   "h": 720,
+   "dur": 25,
+   "query": "Palacio Canton Merida"
+  },
+  {
+   "file": "pexels-38198716.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-palacio-da-liberdade-at-night-38198716/",
+   "author": "Malcoln Oliveira",
+   "w": 1280,
+   "h": 720,
+   "dur": 27,
+   "query": "Palacio Canton Merida"
+  },
+  {
+   "file": "pexels-29067906.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-monument-in-merida-mexico-29067906/",
+   "author": "Jorge Betancourt",
+   "w": 720,
+   "h": 1280,
+   "dur": 41,
+   "query": "Monumento a la Patria Merida"
+  },
+  {
+   "file": "pexels-18904178.mp4",
+   "url": "https://www.pexels.com/video/momumento-a-la-patria-en-merida-18904178/",
+   "author": "23  Audiovisual",
+   "w": 1280,
+   "h": 720,
+   "dur": 5,
+   "query": "Monumento a la Patria Merida"
+  }
+ ]
+}

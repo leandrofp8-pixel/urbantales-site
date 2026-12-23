@@ -1,0 +1,147 @@
+{
+ "slug": "days-krakow",
+ "landmark": "Kraków · 2 days",
+ "city": "Kraków",
+ "series": "days",
+ "hook_style": "time",
+ "hook_type": "consensus",
+ "story": "The hourly trumpet call from St. Mary's tower, the Old Town with the altarpiece opening at 11:50, then Wawel (State Rooms tickets capped daily), Schindler's Factory and sunset on Krakus Mound.",
+ "sources": [
+  "https://mariacki.com/en/tours-of-the-basilica/",
+  "https://www.inyourpocket.com/krakow/sightseeing/churches/St-Marys-Basilica_17091v",
+  "https://en.wikipedia.org/wiki/Hejna%C5%82_mariacki",
+  "https://wawel.krakow.pl/en/hours-tickets-reservations-luggage",
+  "https://wawel.krakow.pl/en/regulations-for-the-ticket-sales-and-exhibition-tours-at-the-wawel-royal-castle",
+  "https://www.muzeumkrakowa.pl/en/branches/oskar-schindlers-enamel-factory",
+  "https://www.lonelyplanet.com/articles/top-things-to-do-in-krakow"
+ ],
+ "week": "2026-12-23",
+ "created": "2026-12-23T11:19",
+ "media_sha": "8c6e4db9d08fd6669991e3907d2e8a32045e9edd",
+ "ig_lang": "en",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=795e8d17-91e2-4fd0-954c-f57f16ab6989&lang=en",
+  "bundle": "795e8d17-91e2-4fd0-954c-f57f16ab6989",
+  "lang": "en"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/8c6e4db9d08fd6669991e3907d2e8a32045e9edd/reels/days-krakow-en.mp4",
+  "caption": "In Kraków, be under St. Mary's on the hour. One day? You need two. Agree? 👇\n\nTwo days that beat the crowds: the Main Square early, St. Mary's altarpiece opened at 11:50 (Monday to Saturday), Wawel's State Rooms booked online because tickets are capped each day, and sunset on Krakus Mound.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#krakow #poland #wawel #traveltips #urbantales",
+  "dm": "Day 1: Main Market Square (early) → Cloth Hall → St. Mary's Basilica → Planty Park → St. Florian's Gate\nDay 2: Wawel Dragon → Wawel Royal Castle → Wawel Cathedral → Ghetto Heroes Square → Schindler's Factory → MOCAK → Krakus Mound at sunset\nTip: Wawel State Rooms tickets are capped each day, so book online."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/8c6e4db9d08fd6669991e3907d2e8a32045e9edd/reels/days-krakow-es.mp4",
+  "caption": "Ponte bajo Santa María a la hora en punto. ¿Un día en Cracovia? Necesitas dos 👇\n\nDos días para ganarle a las multitudes: la Plaza del Mercado temprano, el retablo de Santa María que se abre a las 11:50 (de lunes a sábado), los Salones de Estado de Wawel reservados en línea porque tienen cupo diario y el atardecer en el Montículo de Krakus.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#cracovia #polonia #wawel #tipsdeviaje #urbantales",
+  "dm": "Día 1: Plaza del Mercado (temprano) → Lonja de los Paños → Basílica de Santa María → Parque Planty → Puerta de San Florián\nDía 2: Dragón de Wawel → Castillo Real de Wawel → Catedral de Wawel → Plaza de los Héroes del Gueto → Fábrica de Schindler → MOCAK → Montículo de Krakus al atardecer\nTip: las entradas a los Salones de Estado de Wawel tienen cupo diario: resérvalas en línea."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-19558619.mp4",
+   "url": "https://www.pexels.com/video/wawel-castel-19558619/",
+   "author": "Pawel Graniczny",
+   "w": 1280,
+   "h": 720,
+   "dur": 16,
+   "query": "Krakow old town aerial"
+  },
+  {
+   "file": "pexels-9455577.mp4",
+   "url": "https://www.pexels.com/video/aerial-footage-of-buildings-9455577/",
+   "author": "Fernando Sánchez Aranguren",
+   "w": 1280,
+   "h": 720,
+   "dur": 19,
+   "query": "Krakow old town aerial"
+  },
+  {
+   "file": "pexels-13209612.mp4",
+   "url": "https://www.pexels.com/video/vistula-river-in-krakow-13209612/",
+   "author": "CAPTKHO kho",
+   "w": 1280,
+   "h": 720,
+   "dur": 20,
+   "query": "Krakow old town aerial"
+  },
+  {
+   "file": "pexels-10352751.mp4",
+   "url": "https://www.pexels.com/video/view-on-the-buildings-in-the-market-square-and-carriage-with-horses-10352751/",
+   "author": "Alex  Midence",
+   "w": 720,
+   "h": 1280,
+   "dur": 14,
+   "query": "Krakow main market square"
+  },
+  {
+   "file": "pexels-10500391.mp4",
+   "url": "https://www.pexels.com/video/christmas-tree-in-city-at-night-10500391/",
+   "author": "Sylwia Bartyzel",
+   "w": 720,
+   "h": 1280,
+   "dur": 11,
+   "query": "Krakow main market square"
+  },
+  {
+   "file": "pexels-10500390.mp4",
+   "url": "https://www.pexels.com/video/christmas-tree-by-church-at-night-10500390/",
+   "author": "Sylwia Bartyzel",
+   "w": 720,
+   "h": 1280,
+   "dur": 11,
+   "query": "Krakow main market square"
+  },
+  {
+   "file": "pexels-6833930.mp4",
+   "url": "https://www.pexels.com/video/people-walking-on-the-street-during-winter-6833930/",
+   "author": "Paweł Wojtasiński",
+   "w": 1280,
+   "h": 720,
+   "dur": 168,
+   "query": "Cloth Hall Krakow"
+  },
+  {
+   "file": "pexels-30309421.mp4",
+   "url": "https://www.pexels.com/video/historic-clock-tower-in-krakow-poland-30309421/",
+   "author": "Dominik Gryzbon",
+   "w": 1280,
+   "h": 720,
+   "dur": 5,
+   "query": "Cloth Hall Krakow"
+  },
+  {
+   "file": "pexels-36427345.mp4",
+   "url": "https://www.pexels.com/video/scenic-walkway-along-historic-wawel-castle-36427345/",
+   "author": "NoomaN YolchU",
+   "w": 1280,
+   "h": 720,
+   "dur": 11,
+   "query": "St Mary's Basilica Krakow"
+  },
+  {
+   "file": "pexels-32201657.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-historical-hill-in-urban-park-32201657/",
+   "author": "Pexels User Poliakova",
+   "w": 1280,
+   "h": 720,
+   "dur": 30,
+   "query": "Planty park Krakow"
+  },
+  {
+   "file": "pexels-37443837.mp4",
+   "url": "https://www.pexels.com/video/wawel-castle-by-the-vistula-river-at-sunset-37443837/",
+   "author": "OleksiiPexel",
+   "w": 1280,
+   "h": 720,
+   "dur": 6,
+   "query": "Wawel dragon"
+  },
+  {
+   "file": "pexels-30309396.mp4",
+   "url": "https://www.pexels.com/video/cyclist-by-vistula-river-in-krakow-poland-30309396/",
+   "author": "Dominik Gryzbon",
+   "w": 1280,
+   "h": 720,
+   "dur": 5,
+   "query": "Vistula river Krakow"
+  }
+ ]
+}
