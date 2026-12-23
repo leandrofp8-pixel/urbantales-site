@@ -1,0 +1,220 @@
+{
+ "slug": "days-san-francisco",
+ "landmark": "San Francisco · 3 days",
+ "city": "San Francisco",
+ "series": "days",
+ "hook_style": "dont",
+ "hook_type": "dilemma",
+ "story": "Book Alcatraz first and keep it for day three: the wild west side (Golden Gate Park, Sutro Baths, Legion of Honor, closed Mondays), the Golden Gate Bridge on foot in the morning, then Alcatraz, the Pier 39 sea lions, Coit Tower and Chinatown.",
+ "sources": [
+  "https://alcatrazcruises.com/frequently-asked-questions/purchasing-tickets/",
+  "https://alcatrazcruises.com/plan-your-trip/helpful-tips/",
+  "https://www.lonelyplanet.com/points-of-interest/legion-of-honor/383911",
+  "https://www.timeout.com/san-francisco/museums/california-palace-of-the-legion-of-honor",
+  "https://goldengate.org/bridge/visiting-the-bridge/bikes-pedestrians",
+  "https://www.pier39.com/attraction/sea-lions/",
+  "https://www.fishermanswharf.org/things-to-do/attractions/sea-lions/",
+  "https://www.lonelyplanet.com/usa/san-francisco/attractions"
+ ],
+ "week": "2026-12-23",
+ "created": "2026-12-23T11:19",
+ "media_sha": "8c6e4db9d08fd6669991e3907d2e8a32045e9edd",
+ "ig_lang": "en",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=e41ba36f-8240-4c8a-958e-b86dcbedc608&lang=en",
+  "bundle": "e41ba36f-8240-4c8a-958e-b86dcbedc608",
+  "lang": "en"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/8c6e4db9d08fd6669991e3907d2e8a32045e9edd/reels/days-san-francisco-en.mp4",
+  "caption": "Don't start San Francisco at Alcatraz. Skipping it entirely: smart or a mistake? 👇\n\nBook the Alcatraz ferry first (it often sells out weeks ahead), skip Mondays for the Legion of Honor, walk the Golden Gate Bridge before the east sidewalk closes at 6:30 p.m. in winter, and find the sea lions on Pier 39's K-Dock.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#sanfrancisco #goldengatebridge #alcatraz #traveltips #urbantales",
+  "dm": "Day 1: Golden Gate Park → Murphy Windmill → Sutro Baths → USS San Francisco Memorial → Legion of Honor\nDay 2: Golden Gate Bridge (morning) → Fort Point → Crissy Field → Yoda Fountain → Palace of Fine Arts\nDay 3: Alcatraz → Musée Mécanique → Pier 39 → Coit Tower → Chinatown → Ferry Building\nTip: book Alcatraz first, ferries often sell out weeks ahead."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/8c6e4db9d08fd6669991e3907d2e8a32045e9edd/reels/days-san-francisco-es.mp4",
+  "caption": "No empieces San Francisco por Alcatraz. Saltártelo: ¿inteligente o error? 👇\n\nReserva primero el ferri a Alcatraz (suele agotarse con semanas de anticipación), evita el lunes para el Legion of Honor, cruza el Golden Gate antes de que el lado peatonal cierre a las 6:30 p. m. en invierno y busca a los leones marinos en el muelle K del Pier 39.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#sanfrancisco #goldengate #alcatraz #tipsdeviaje #urbantales",
+  "dm": "Día 1: Golden Gate Park → Molino Murphy → Sutro Baths → Memorial USS San Francisco → Legion of Honor\nDía 2: Puente Golden Gate (mañana) → Fort Point → Crissy Field → Fuente de Yoda → Palacio de Bellas Artes\nDía 3: Alcatraz → Musée Mécanique → Pier 39 → Coit Tower → Barrio chino → Ferry Building\nTip: reserva Alcatraz primero, los ferris suelen agotarse con semanas de anticipación."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-8493717.mp4",
+   "url": "https://www.pexels.com/video/drone-footage-of-a-city-8493717/",
+   "author": "ArtHouse Studio",
+   "w": 1366,
+   "h": 720,
+   "dur": 35,
+   "query": "San Francisco skyline aerial"
+  },
+  {
+   "file": "pexels-10689266.mp4",
+   "url": "https://www.pexels.com/video/aerial-cityscape-of-san-francisco-10689266/",
+   "author": "Mey Sam",
+   "w": 1280,
+   "h": 720,
+   "dur": 46,
+   "query": "San Francisco skyline aerial"
+  },
+  {
+   "file": "pexels-7462559.mp4",
+   "url": "https://www.pexels.com/video/ducks-swimming-in-lake-7462559/",
+   "author": "Euripedes Dasilva",
+   "w": 1280,
+   "h": 720,
+   "dur": 60,
+   "query": "Golden Gate Park"
+  },
+  {
+   "file": "pexels-36179617.mp4",
+   "url": "https://www.pexels.com/video/golden-gate-bridge-view-from-san-francisco-park-36179617/",
+   "author": "AP Vibes",
+   "w": 1280,
+   "h": 720,
+   "dur": 9,
+   "query": "Golden Gate Park"
+  },
+  {
+   "file": "pexels-40950975.mp4",
+   "url": "https://www.pexels.com/video/peaceful-park-with-historic-windmill-40950975/",
+   "author": "zeynep sipahi",
+   "w": 720,
+   "h": 1280,
+   "dur": 6,
+   "query": "Golden Gate Park windmill"
+  },
+  {
+   "file": "pexels-32581824.mp4",
+   "url": "https://www.pexels.com/video/golden-gate-bridge-scenic-view-on-a-sunny-day-32581824/",
+   "author": "frank minjarez",
+   "w": 1280,
+   "h": 720,
+   "dur": 20,
+   "query": "Golden Gate Park windmill"
+  },
+  {
+   "file": "pexels-8319986.mp4",
+   "url": "https://www.pexels.com/video/crashing-waves-on-the-shore-8319986/",
+   "author": "Mikhail Nilov",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "Sutro Baths"
+  },
+  {
+   "file": "pexels-26838801.mp4",
+   "url": "https://www.pexels.com/video/a-view-of-the-ocean-with-rocks-and-waves-26838801/",
+   "author": "Dilip Kumar Ghosh",
+   "w": 1280,
+   "h": 720,
+   "dur": 18,
+   "query": "Sutro Baths"
+  },
+  {
+   "file": "pexels-7462909.mp4",
+   "url": "https://www.pexels.com/video/low-angle-shot-of-the-palace-of-fine-arts-7462909/",
+   "author": "Euripedes Dasilva",
+   "w": 1280,
+   "h": 720,
+   "dur": 60,
+   "query": "Legion of Honor San Francisco"
+  },
+  {
+   "file": "pexels-33163264.mp4",
+   "url": "https://www.pexels.com/video/golden-gate-bridge-tower-perspective-view-33163264/",
+   "author": "Chris",
+   "w": 720,
+   "h": 1280,
+   "dur": 9,
+   "query": "Golden Gate Bridge"
+  },
+  {
+   "file": "pexels-15810980.mp4",
+   "url": "https://www.pexels.com/video/the-golden-gate-bridge-is-seen-from-a-fort-15810980/",
+   "author": "Spencer Campbell",
+   "w": 720,
+   "h": 1280,
+   "dur": 13,
+   "query": "Golden Gate Bridge"
+  },
+  {
+   "file": "pexels-34368190.mp4",
+   "url": "https://www.pexels.com/video/golden-gate-bridge-scenic-view-on-sunny-day-34368190/",
+   "author": "Alex Romo",
+   "w": 720,
+   "h": 1280,
+   "dur": 10,
+   "query": "Fort Point Golden Gate"
+  },
+  {
+   "file": "pexels-36153020.mp4",
+   "url": "https://www.pexels.com/video/golden-gate-bridge-aerial-view-on-sunny-day-36153020/",
+   "author": "AP Vibes",
+   "w": 1280,
+   "h": 720,
+   "dur": 14,
+   "query": "Fort Point Golden Gate"
+  },
+  {
+   "file": "pexels-33499307.mp4",
+   "url": "https://www.pexels.com/video/alcatraz-island-at-twilight-in-san-francisco-33499307/",
+   "author": "Henry Wagner",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "Alcatraz"
+  },
+  {
+   "file": "pexels-41755427.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-iconic-alcatraz-island-41755427/",
+   "author": "Kenan Turguç",
+   "w": 1280,
+   "h": 720,
+   "dur": 6,
+   "query": "Alcatraz"
+  },
+  {
+   "file": "pexels-36118170.mp4",
+   "url": "https://www.pexels.com/video/playful-sea-lions-resting-on-pier-in-san-francisco-36118170/",
+   "author": "Audrey Zhang",
+   "w": 720,
+   "h": 1280,
+   "dur": 14,
+   "query": "Pier 39 sea lions"
+  },
+  {
+   "file": "pexels-4565428.mp4",
+   "url": "https://www.pexels.com/video/a-picturesque-town-4565428/",
+   "author": "ArtHouse Studio",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "Coit Tower"
+  },
+  {
+   "file": "pexels-31176720.mp4",
+   "url": "https://www.pexels.com/video/iconic-chinatown-gate-in-urban-setting-31176720/",
+   "author": "Teju",
+   "w": 720,
+   "h": 1280,
+   "dur": 11,
+   "query": "Chinatown San Francisco"
+  },
+  {
+   "file": "pexels-12599348.mp4",
+   "url": "https://www.pexels.com/video/drone-footage-of-the-san-francisco-ferry-building-12599348/",
+   "author": "Mey Sam",
+   "w": 1280,
+   "h": 720,
+   "dur": 32,
+   "query": "Ferry Building San Francisco"
+  },
+  {
+   "file": "pexels-8320373.mp4",
+   "url": "https://www.pexels.com/video/aerial-shot-of-a-landscape-8320373/",
+   "author": "Mikhail Nilov",
+   "w": 1280,
+   "h": 720,
+   "dur": 9,
+   "query": "Ferry Building San Francisco"
+  }
+ ]
+}

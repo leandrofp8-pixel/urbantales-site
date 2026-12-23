@@ -1,0 +1,201 @@
+{
+ "slug": "days-panama",
+ "landmark": "Panama City · 3 days",
+ "city": "Panama City",
+ "series": "days",
+ "hook_style": "wrong_order",
+ "hook_type": "pick_one",
+ "story": "Casco Viejo first (Canal Museum closed on Mondays), the coast and Frank Gehry's Biomuseo before it closes at 3, then Panamá Viejo in the morning and the Miraflores Locks between 3 and 5 p.m., when more ships come through.",
+ "sources": [
+  "https://panamacascoviejo.com/museo-del-canal-interoceanico-de-panama/?lang=es",
+  "https://museodelcanal.com/en/terminos-y-condiciones-de-membresias-del-museo-del-canal",
+  "https://biomuseo.org/en/",
+  "https://www.lonelyplanet.com/points-of-interest/miraflores-visitors-center/1331934",
+  "https://www.lonelyplanet.com/articles/top-things-to-do-in-casco-viejo",
+  "https://planetware.com/panama/top-rated-attractions-things-to-do-in-panama-city-panama-crc-1-4.htm",
+  "https://www.nationalgeographic.com/travel/article/what-to-see-do-eat-panama-city"
+ ],
+ "week": "2026-12-23",
+ "created": "2026-12-23T11:19",
+ "media_sha": "8c6e4db9d08fd6669991e3907d2e8a32045e9edd",
+ "ig_lang": "es",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=fa1ed530-b80a-47a5-84c9-d03769264519&lang=es",
+  "bundle": "fa1ed530-b80a-47a5-84c9-d03769264519",
+  "lang": "es"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/8c6e4db9d08fd6669991e3907d2e8a32045e9edd/reels/days-panama-en.mp4",
+  "caption": "Most people see Panama City in the wrong order. Canal or Casco Viejo first? 👇\n\nThree days that beat the crowds: the Canal Museum is closed on Mondays, the Biomuseo closes at 3, and the Miraflores Locks are busiest with ships between 3 and 5 p.m.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#panamacity #panama #panamacanal #traveltips #urbantales",
+  "dm": "Day 1: Cathedral → Panama Canal Museum → Arco Chato → Plaza Bolívar → sunset on Paseo de las Bóvedas\nDay 2: Cinta Costera → Mirador del Pacífico → Mi Pueblito → Flag Monument → Biomuseo\nDay 3: Panamá Viejo in the morning → Miraflores Locks in the afternoon\nTip: the Canal Museum is closed on Mondays, and the Biomuseo closes at 3 p.m."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/8c6e4db9d08fd6669991e3907d2e8a32045e9edd/reels/days-panama-es.mp4",
+  "caption": "La mayoría recorre Panamá en el orden equivocado. ¿Canal o Casco Viejo primero? 👇\n\nTres días para ganarle a las multitudes: el Museo del Canal cierra los lunes, el Biomuseo cierra a las 3 y en Miraflores pasan más barcos entre las 3 y las 5 de la tarde.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#panama #ciudaddepanama #canaldepanama #tipsdeviaje #urbantales",
+  "dm": "Día 1: Catedral → Museo del Canal → Arco Chato → Plaza Bolívar → atardecer en el Paseo de las Bóvedas\nDía 2: Cinta Costera → Mirador del Pacífico → Mi Pueblito → Monumento a la Bandera → Biomuseo\nDía 3: Panamá Viejo en la mañana → Esclusas de Miraflores en la tarde\nTip: el Museo del Canal cierra los lunes y el Biomuseo cierra a las 3 p. m."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-3845561.mp4",
+   "url": "https://www.pexels.com/video/footage-of-panama-flag-and-the-city-in-high-angle-3845561/",
+   "author": "Enrique",
+   "w": 1280,
+   "h": 720,
+   "dur": 37,
+   "query": "Panama City skyline"
+  },
+  {
+   "file": "pexels-17897476.mp4",
+   "url": "https://www.pexels.com/video/ciudad-de-panama-17897476/",
+   "author": "Ezequiel Alfonso",
+   "w": 1366,
+   "h": 720,
+   "dur": 8,
+   "query": "Panama City skyline"
+  },
+  {
+   "file": "pexels-33857389.mp4",
+   "url": "https://www.pexels.com/video/stunning-aerial-view-of-panama-city-skyline-33857389/",
+   "author": "Kelly",
+   "w": 1280,
+   "h": 720,
+   "dur": 15,
+   "query": "Panama City skyline"
+  },
+  {
+   "file": "pexels-35257072.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-panama-city-historic-architecture-35257072/",
+   "author": "Mariano Quintero",
+   "w": 1280,
+   "h": 720,
+   "dur": 12,
+   "query": "Casco Viejo Panama"
+  },
+  {
+   "file": "pexels-29754758.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-panama-city-s-colonial-zone-29754758/",
+   "author": "Mariano Quintero",
+   "w": 1280,
+   "h": 720,
+   "dur": 16,
+   "query": "Casco Viejo Panama"
+  },
+  {
+   "file": "pexels-35257068.mp4",
+   "url": "https://www.pexels.com/video/aerial-drone-view-of-historic-panama-city-35257068/",
+   "author": "Mariano Quintero",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "Casco Viejo Panama"
+  },
+  {
+   "file": "pexels-35257071.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-plaza-de-francia-in-panama-city-35257071/",
+   "author": "Mariano Quintero",
+   "w": 1280,
+   "h": 720,
+   "dur": 20,
+   "query": "Panama cathedral Casco Viejo"
+  },
+  {
+   "file": "pexels-33857350.mp4",
+   "url": "https://www.pexels.com/video/aerial-night-view-of-historic-panama-city-cathedral-33857350/",
+   "author": "Kelly",
+   "w": 1280,
+   "h": 720,
+   "dur": 16,
+   "query": "Panama cathedral Casco Viejo"
+  },
+  {
+   "file": "pexels-14436190.mp4",
+   "url": "https://www.pexels.com/video/back-view-of-a-woman-in-a-floral-dress-and-a-hat-walking-on-a-sidewalk-14436190/",
+   "author": "Deeana Arts 🇵🇷",
+   "w": 720,
+   "h": 1280,
+   "dur": 11,
+   "query": "Panama cathedral Casco Viejo"
+  },
+  {
+   "file": "pexels-29549057.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-panama-city-s-cinta-costera-at-sunset-29549057/",
+   "author": "Mariano Quintero",
+   "w": 1280,
+   "h": 720,
+   "dur": 21,
+   "query": "Cinta Costera Panama"
+  },
+  {
+   "file": "pexels-38236947.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-panama-city-skyscrapers-and-traffic-38236947/",
+   "author": "Mariano Quintero",
+   "w": 1280,
+   "h": 720,
+   "dur": 32,
+   "query": "Cinta Costera Panama"
+  },
+  {
+   "file": "pexels-32237338.mp4",
+   "url": "https://www.pexels.com/video/scenic-panama-city-flag-lined-street-view-32237338/",
+   "author": "Concep Arroyo",
+   "w": 1280,
+   "h": 720,
+   "dur": 22,
+   "query": "Amador Causeway Panama"
+  },
+  {
+   "file": "pexels-2317638.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-museum-on-an-island-2317638/",
+   "author": "Kelly",
+   "w": 1280,
+   "h": 720,
+   "dur": 25,
+   "query": "Biomuseo Panama"
+  },
+  {
+   "file": "pexels-2317637.mp4",
+   "url": "https://www.pexels.com/video/panama-s-tourist-attraction-bio-museo-2317637/",
+   "author": "Kelly",
+   "w": 1280,
+   "h": 720,
+   "dur": 17,
+   "query": "Biomuseo Panama"
+  },
+  {
+   "file": "pexels-32210910.mp4",
+   "url": "https://www.pexels.com/video/cargo-ship-passing-through-panama-canal-32210910/",
+   "author": "Concep Arroyo",
+   "w": 1280,
+   "h": 720,
+   "dur": 28,
+   "query": "Miraflores locks"
+  },
+  {
+   "file": "pexels-41329487.mp4",
+   "url": "https://www.pexels.com/video/cargo-ship-passing-through-panama-canal-locks-41329487/",
+   "author": "Nathan Luzardo",
+   "w": 1280,
+   "h": 720,
+   "dur": 119,
+   "query": "Miraflores locks"
+  },
+  {
+   "file": "pexels-41329482.mp4",
+   "url": "https://www.pexels.com/video/large-cargo-ship-navigating-canal-waters-41329482/",
+   "author": "Nathan Luzardo",
+   "w": 1280,
+   "h": 720,
+   "dur": 26,
+   "query": "Panama canal ship"
+  },
+  {
+   "file": "pexels-2402371.mp4",
+   "url": "https://www.pexels.com/video/ship-sailing-across-the-river-2402371/",
+   "author": "Kelly",
+   "w": 1280,
+   "h": 720,
+   "dur": 6,
+   "query": "Panama canal ship"
+  }
+ ]
+}
