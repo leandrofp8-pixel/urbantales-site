@@ -1,0 +1,128 @@
+{
+ "slug": "days-queretaro",
+ "landmark": "Querétaro · 2 days",
+ "city": "Querétaro",
+ "series": "days",
+ "hook_style": "wrong_order",
+ "hook_type": "pick_one",
+ "story": "Alameda Hidalgo and Plaza de Armas first, then the Mirador de los Arcos about 40 minutes before sunset and down to the aqueduct; day two is the baroque centre and its museums, not on a Monday.",
+ "sources": [
+  "https://www.civitatis.com/blog/?p=165020",
+  "https://escapadas.mexicodesconocido.com.mx/atractivos/acueducto-de-queretaro/",
+  "https://programadestinosmexico.com/museos/museo-de-arte-de-queretaro.html",
+  "https://lugares.inah.gob.mx/en/node/5165",
+  "https://www.lonelyplanet.com/mexico/northern-central-highlands/queretaro/attractions",
+  "https://lugares.inah.gob.mx/en/node/4620"
+ ],
+ "week": "2026-12-26",
+ "created": "2026-12-26T11:14",
+ "media_sha": "e5249e39343bfd72d1ea5ff38f883172caec2fb8",
+ "ig_lang": "es",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=83de85b0-4cc8-414e-b993-97f2a87394a0&lang=es",
+  "bundle": "83de85b0-4cc8-414e-b993-97f2a87394a0",
+  "lang": "es"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/e5249e39343bfd72d1ea5ff38f883172caec2fb8/reels/days-queretaro-en.mp4",
+  "caption": "Most people see Querétaro in the wrong order. Aqueduct at sunset or at night? 👇\n\nTwo days that beat the crowds: the Mirador de los Arcos about 40 minutes before sunset, and the museums any day but Monday, when they're closed.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#queretaro #mexico #mexicotravel #traveltips #urbantales",
+  "dm": "Day 1: Alameda Hidalgo (early) → Plaza de Armas → Plaza de los Fundadores → Mirador de los Arcos → Aqueduct at sunset\nDay 2: Santa Rosa de Viterbo → Jardín Guerrero → Museo de Arte → Museo Regional → San Francisco church → Jardín Zenea\nTip: the museums are closed on Mondays."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/e5249e39343bfd72d1ea5ff38f883172caec2fb8/reels/days-queretaro-es.mp4",
+  "caption": "La mayoría recorre Querétaro en el orden equivocado. ¿Acueducto al atardecer o de noche? 👇\n\nDos días para ganarle a las multitudes: el Mirador de los Arcos unos 40 minutos antes del atardecer, y los museos cualquier día menos el lunes, que cierran.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#queretaro #mexico #viajarpormexico #tipsdeviaje #urbantales",
+  "dm": "Día 1: Alameda Hidalgo (temprano) → Plaza de Armas → Plaza de los Fundadores → Mirador de los Arcos → Acueducto al atardecer\nDía 2: Santa Rosa de Viterbo → Jardín Guerrero → Museo de Arte → Museo Regional → Templo de San Francisco → Jardín Zenea\nTip: los museos cierran los lunes; al mirador llega unos 40 minutos antes del atardecer."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-12978847.mp4",
+   "url": "https://www.pexels.com/video/aqueduct-and-buildings-in-queretaro-12978847/",
+   "author": "El Mango Sabroso",
+   "w": 1280,
+   "h": 720,
+   "dur": 21,
+   "query": "Queretaro acueducto"
+  },
+  {
+   "file": "pexels-16932978.mp4",
+   "url": "https://www.pexels.com/video/arcos-de-queretaro-16932978/",
+   "author": "Juan TM",
+   "w": 1280,
+   "h": 720,
+   "dur": 19,
+   "query": "Queretaro acueducto"
+  },
+  {
+   "file": "pexels-35530382.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-famous-aqueduct-in-queretaro-35530382/",
+   "author": "Alexis Martìnez",
+   "w": 1144,
+   "h": 720,
+   "dur": 9,
+   "query": "Queretaro Mexico"
+  },
+  {
+   "file": "pexels-12978780.mp4",
+   "url": "https://www.pexels.com/video/aqueduct-in-queretaro-12978780/",
+   "author": "El Mango Sabroso",
+   "w": 1280,
+   "h": 720,
+   "dur": 23,
+   "query": "Queretaro Santa Rosa de Viterbo"
+  },
+  {
+   "file": "pexels-37373219.mp4",
+   "url": "https://www.pexels.com/video/colorful-night-view-of-lit-aqueduct-arches-37373219/",
+   "author": "Juan TM",
+   "w": 1280,
+   "h": 720,
+   "dur": 6,
+   "query": "Queretaro jardin Zenea"
+  },
+  {
+   "file": "pixabay-64006.mp4",
+   "url": "https://pixabay.com/videos/id-64006/",
+   "author": "esau_magos",
+   "w": 1920,
+   "h": 1080,
+   "dur": 29,
+   "query": "pb:Queretaro"
+  },
+  {
+   "file": "pixabay-115914.mp4",
+   "url": "https://pixabay.com/videos/id-115914/",
+   "author": "esau_magos",
+   "w": 2560,
+   "h": 1440,
+   "dur": 15,
+   "query": "pb:Queretaro"
+  },
+  {
+   "file": "pixabay-115906.mp4",
+   "url": "https://pixabay.com/videos/id-115906/",
+   "author": "esau_magos",
+   "w": 2560,
+   "h": 1440,
+   "dur": 17,
+   "query": "pb:Queretaro"
+  },
+  {
+   "file": "pexels-12978837.mp4",
+   "url": "https://www.pexels.com/video/buildings-in-queretaro-12978837/",
+   "author": "El Mango Sabroso",
+   "w": 1280,
+   "h": 720,
+   "dur": 82,
+   "query": "aqueduct Queretaro"
+  },
+  {
+   "file": "pexels-18018199.mp4",
+   "url": "https://www.pexels.com/video/queretaro-18018199/",
+   "author": "Juan TM",
+   "w": 720,
+   "h": 1280,
+   "dur": 12,
+   "query": "Queretaro acueducto"
+  }
+ ]
+}
