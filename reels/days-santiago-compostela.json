@@ -1,0 +1,139 @@
+{
+ "slug": "days-santiago-compostela",
+ "landmark": "Santiago · 2 days",
+ "city": "Santiago de Compostela",
+ "series": "days",
+ "hook_style": "mistake",
+ "hook_type": "unpopular",
+ "story": "The cathedral from 7 a.m. without a big backpack, San Martiño Pinario, Pazo de Fonseca and the Alameda at sunset; day two is Bonaval, the Museo do Pobo Galego, the Pórtico da Gloria with a reserved slot, Praterías and Santa María do Sar.",
+ "sources": [
+  "https://vivecamino.com/guia-de-santiago/catedral-de-santiago/",
+  "https://www.pilgrim.es/planificar/consejos-al-llegar-a-santiago/",
+  "https://visitas.catedraldesantiago.es/en-GB/informacion-recinto/2/portico-gloria",
+  "https://www.elcorreogallego.es/santiago/2026/09/18/misas-peregrino-abandonaran-catedral-santiago-134419936.html",
+  "https://www.diariodesantiago.es/santiago/las-misas-del-peregrino-se-trasladaran-a-san-agustin-por-las-obras-en-la-capilla-mayor-de-la-catedral/",
+  "https://www.spain.info/es/lugares-interes/colegiata-santa-maria-real-sar/",
+  "https://www.mochileandoporelmundo.com/cosas-que-ver-y-hacer-en-santiago-de-compostela/",
+  "https://planomato.com/es/santiago-de-compostela/p/museo-do-pobo-galego"
+ ],
+ "week": "2026-12-26",
+ "created": "2026-12-26T11:14",
+ "media_sha": "e5249e39343bfd72d1ea5ff38f883172caec2fb8",
+ "ig_lang": "es",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=1996aa63-3245-4733-940c-54c9998da989&lang=es",
+  "bundle": "1996aa63-3245-4733-940c-54c9998da989",
+  "lang": "es"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/e5249e39343bfd72d1ea5ff38f883172caec2fb8/reels/days-santiago-compostela-en.mp4",
+  "caption": "No big backpacks in Santiago's cathedral. Unpopular opinion: 7 a.m. beats noon. Agree? 👇\n\nTwo days that beat the crowds: the cathedral from 7 a.m. without a big bag, a booked slot for the Pórtico da Gloria, and the Alameda at sunset. During the altar works, the noon Pilgrim's Mass is at the church of San Agustín.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#santiagodecompostela #caminodesantiago #galicia #traveltips #urbantales",
+  "dm": "Day 1: Cathedral (from 7 a.m.) → San Martiño Pinario → Pazo de Fonseca → Alameda park at sunset\nDay 2: Bonaval park → Museo do Pobo Galego → CGAC → Pórtico da Gloria (book ahead) → Praza das Praterías → Santa María do Sar\nTip: large backpacks aren't allowed in the cathedral."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/e5249e39343bfd72d1ea5ff38f883172caec2fb8/reels/days-santiago-compostela-es.mp4",
+  "caption": "Sin mochila grande en la catedral de Santiago. Opinión impopular: mejor a las 7. ¿Tú? 👇\n\nDos días para ganarle a las multitudes: la catedral desde las 7 y sin mochila grande, el Pórtico de la Gloria con horario reservado y la Alameda al atardecer. Mientras duren las obras del altar, la misa del peregrino de las 12 es en la iglesia de San Agustín.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#santiagodecompostela #caminodesantiago #galicia #tipsdeviaje #urbantales",
+  "dm": "Día 1: Catedral (desde las 7) → San Martiño Pinario → Pazo de Fonseca → Parque de la Alameda al atardecer\nDía 2: Parque de Bonaval → Museo do Pobo Galego → CGAC → Museo da Maxia → Pórtico de la Gloria (con reserva) → Museo de la Catedral → Plaza de Praterías → Santa María do Sar\nTip: no se entra a la catedral con mochila grande. Por las obras del altar, la misa del peregrino de las 12 es en San Agustín."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-39889424.mp4",
+   "url": "https://www.pexels.com/video/santiago-de-compostela-cathedral-arched-view-39889424/",
+   "author": "Fábio Rocha",
+   "w": 1280,
+   "h": 720,
+   "dur": 9,
+   "query": "Santiago de Compostela cathedral"
+  },
+  {
+   "file": "pexels-39889418.mp4",
+   "url": "https://www.pexels.com/video/iconic-santiago-de-compostela-cathedral-facade-39889418/",
+   "author": "Fábio Rocha",
+   "w": 1280,
+   "h": 720,
+   "dur": 31,
+   "query": "Santiago de Compostela cathedral"
+  },
+  {
+   "file": "pexels-39834318.mp4",
+   "url": "https://www.pexels.com/video/majestic-santiago-de-compostela-cathedral-view-39834318/",
+   "author": "Fábio Rocha",
+   "w": 1280,
+   "h": 720,
+   "dur": 9,
+   "query": "Santiago de Compostela cathedral"
+  },
+  {
+   "file": "pexels-39834319.mp4",
+   "url": "https://www.pexels.com/video/tourists-gather-at-santiago-de-compostela-cathedral-39834319/",
+   "author": "Fábio Rocha",
+   "w": 1280,
+   "h": 720,
+   "dur": 19,
+   "query": "Santiago de Compostela cathedral"
+  },
+  {
+   "file": "pexels-39889705.mp4",
+   "url": "https://www.pexels.com/video/santiago-de-compostela-cathedral-spires-scenic-view-39889705/",
+   "author": "Fábio Rocha",
+   "w": 1280,
+   "h": 720,
+   "dur": 12,
+   "query": "Santiago de Compostela"
+  },
+  {
+   "file": "pexels-39834213.mp4",
+   "url": "https://www.pexels.com/video/ornate-baroque-facade-of-cathedral-in-spain-39834213/",
+   "author": "Fábio Rocha",
+   "w": 1280,
+   "h": 720,
+   "dur": 13,
+   "query": "Santiago de Compostela old town street"
+  },
+  {
+   "file": "pexels-39889875.mp4",
+   "url": "https://www.pexels.com/video/historic-cathedral-towering-against-clear-blue-sky-39889875/",
+   "author": "Fábio Rocha",
+   "w": 1280,
+   "h": 720,
+   "dur": 19,
+   "query": "Praza das Praterias Santiago de Compostela"
+  },
+  {
+   "file": "pexels-27847800.mp4",
+   "url": "https://www.pexels.com/video/a-group-of-people-walking-on-a-bridge-27847800/",
+   "author": "SHEMÁ    .",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "Alameda park Santiago de Compostela"
+  },
+  {
+   "file": "pexels-27907414.mp4",
+   "url": "https://www.pexels.com/video/a-woman-with-a-backpack-walking-down-a-sidewalk-27907414/",
+   "author": "SHEMÁ    .",
+   "w": 1280,
+   "h": 720,
+   "dur": 9,
+   "query": "Camino de Santiago pilgrims"
+  },
+  {
+   "file": "pexels-27907409.mp4",
+   "url": "https://www.pexels.com/video/a-group-of-people-with-backpacks-walking-down-a-dirt-road-27907409/",
+   "author": "SHEMÁ    .",
+   "w": 1280,
+   "h": 720,
+   "dur": 6,
+   "query": "Camino de Santiago pilgrims"
+  },
+  {
+   "file": "pexels-39889770.mp4",
+   "url": "https://www.pexels.com/video/santiago-de-compostela-cathedral-tower-view-39889770/",
+   "author": "Fábio Rocha",
+   "w": 1280,
+   "h": 720,
+   "dur": 20,
+   "query": "catedral de Santiago Compostela Galicia"
+  }
+ ]
+}

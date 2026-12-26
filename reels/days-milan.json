@@ -1,0 +1,227 @@
+{
+ "slug": "days-milan",
+ "landmark": "Milan · 2 days",
+ "city": "Milan",
+ "series": "days",
+ "hook_style": "dont",
+ "hook_type": "dilemma",
+ "story": "Book the Last Supper first and see it on day two. Day one: the Duomo at opening, the Galleria, La Scala and Brera (closed on Mondays). Day two: the Last Supper, Sant'Ambrogio, the Sforza Castle and the Arco della Pace at sunset.",
+ "sources": [
+  "https://pinacotecabrera.org/en/visit/entrances/",
+  "https://cenacolovinciano.org/en/info/",
+  "https://yesmilano-test.ecaas.comune.milano.it/en/buy-your-ticket-leonardos-last-supper",
+  "https://thebettervacation.com/milan/last-supper-official-website/",
+  "https://www.european-traveler.com/italy/visit-the-rooftop-of-milan-cathedral-on-stairs-or-lift-pass-tickets/",
+  "https://www.lonelyplanet.com/italy/milan/attractions"
+ ],
+ "week": "2026-12-26",
+ "created": "2026-12-26T11:14",
+ "media_sha": "e5249e39343bfd72d1ea5ff38f883172caec2fb8",
+ "ig_lang": "en",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=22abe26e-a3fc-4736-8497-965d34d6fd8a&lang=en",
+  "bundle": "22abe26e-a3fc-4736-8497-965d34d6fd8a",
+  "lang": "en"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/e5249e39343bfd72d1ea5ff38f883172caec2fb8/reels/days-milan-en.mp4",
+  "caption": "Don't start Milan at the Last Supper. Skipping it: smart or a mistake? 👇\n\nTwo days that beat the crowds: book the Last Supper about three months ahead, be at the Duomo when it opens, and avoid Mondays, when both the Last Supper and the Brera gallery are closed.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#milan #milano #italytravel #traveltips #urbantales",
+  "dm": "Day 1: Duomo and terraces at opening → Galleria Vittorio Emanuele II → Teatro alla Scala → Pinacoteca di Brera\nDay 2: Last Supper → Santa Maria delle Grazie → Leonardo da Vinci Museum → Sant'Ambrogio → Sforza Castle → Parco Sempione → Arco della Pace at sunset\nTip: book the Last Supper first, about three months ahead. It's closed on Mondays, and so is Brera."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/e5249e39343bfd72d1ea5ff38f883172caec2fb8/reels/days-milan-es.mp4",
+  "caption": "No empieces Milán por La Última Cena. Saltártela: ¿inteligente o error? 👇\n\nDos días para ganarle a las multitudes: reserva La Última Cena unos tres meses antes, llega al Duomo cuando abre y evita el lunes, cuando cierran La Última Cena y la Pinacoteca de Brera.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#milan #milano #italia #tipsdeviaje #urbantales",
+  "dm": "Día 1: Duomo y terrazas a la apertura → Galería Vittorio Emanuele II → Teatro alla Scala → Pinacoteca de Brera\nDía 2: La Última Cena → Santa Maria delle Grazie → Museo Leonardo da Vinci → San Ambrosio → Castillo Sforzesco → Parque Sempione → Arco de la Paz al atardecer\nTip: reserva primero La Última Cena, unos tres meses antes. Cierra los lunes, igual que Brera."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-12734951.mp4",
+   "url": "https://www.pexels.com/video/people-and-pigeons-around-cathedral-in-milan-12734951/",
+   "author": "Atlantic Ambience",
+   "w": 720,
+   "h": 1280,
+   "dur": 10,
+   "query": "Milan Duomo"
+  },
+  {
+   "file": "pexels-32697824.mp4",
+   "url": "https://www.pexels.com/video/stunning-view-inside-galleria-vittorio-emanuele-ii-32697824/",
+   "author": "Earth Photart",
+   "w": 1280,
+   "h": 720,
+   "dur": 7,
+   "query": "Galleria Vittorio Emanuele Milan"
+  },
+  {
+   "file": "pexels-32697839.mp4",
+   "url": "https://www.pexels.com/video/iconic-teatro-alla-scala-in-milan-italy-32697839/",
+   "author": "Earth Photart",
+   "w": 1280,
+   "h": 720,
+   "dur": 7,
+   "query": "Teatro alla Scala Milan"
+  },
+  {
+   "file": "pexels-34576137.mp4",
+   "url": "https://www.pexels.com/video/sforza-castle-tower-in-milan-italy-34576137/",
+   "author": "Earth Photart",
+   "w": 720,
+   "h": 1280,
+   "dur": 9,
+   "query": "Milan Brera"
+  },
+  {
+   "file": "pexels-31540850.mp4",
+   "url": "https://www.pexels.com/video/exploring-the-historic-sforza-castle-in-milan-31540850/",
+   "author": "Earth Photart",
+   "w": 1280,
+   "h": 720,
+   "dur": 8,
+   "query": "Sforza castle Milan"
+  },
+  {
+   "file": "pexels-19559220.mp4",
+   "url": "https://www.pexels.com/video/a-fountain-in-front-of-a-large-building-19559220/",
+   "author": "Kmeel.com Videos",
+   "w": 1280,
+   "h": 720,
+   "dur": 15,
+   "query": "Sforza castle Milan"
+  },
+  {
+   "file": "pexels-12309933.mp4",
+   "url": "https://www.pexels.com/video/time-lapse-of-people-walking-in-sampione-park-12309933/",
+   "author": "Kmeel.com Videos",
+   "w": 1280,
+   "h": 720,
+   "dur": 6,
+   "query": "Parco Sempione Milan"
+  },
+  {
+   "file": "pexels-19527871.mp4",
+   "url": "https://www.pexels.com/video/the-arch-of-triumph-in-milan-italy-19527871/",
+   "author": "Kmeel.com Videos",
+   "w": 1280,
+   "h": 720,
+   "dur": 18,
+   "query": "Arco della Pace Milan"
+  },
+  {
+   "file": "pexels-27196673.mp4",
+   "url": "https://www.pexels.com/video/arco-della-pace-27196673/",
+   "author": "Marco Carlotti",
+   "w": 720,
+   "h": 1256,
+   "dur": 6,
+   "query": "Arco della Pace Milan"
+  },
+  {
+   "file": "pexels-19395076.mp4",
+   "url": "https://www.pexels.com/video/person-enjoying-duomo-di-milano-architecture-19395076/",
+   "author": "Olga Kobylko",
+   "w": 720,
+   "h": 1280,
+   "dur": 5,
+   "query": "Milan cathedral rooftop"
+  },
+  {
+   "file": "pexels-31846457.mp4",
+   "url": "https://www.pexels.com/video/gothic-majesty-of-milan-cathedral-31846457/",
+   "author": "C1 Superstar",
+   "w": 720,
+   "h": 1280,
+   "dur": 9,
+   "query": "Milan cathedral rooftop"
+  },
+  {
+   "file": "pixabay-120303.mp4",
+   "url": "https://pixabay.com/videos/id-120303/",
+   "author": "Kmeel_com",
+   "w": 3840,
+   "h": 2160,
+   "dur": 13,
+   "query": "pb:Milan Italy"
+  },
+  {
+   "file": "pixabay-35259.mp4",
+   "url": "https://pixabay.com/videos/id-35259/",
+   "author": "VReel",
+   "w": 4096,
+   "h": 2160,
+   "dur": 15,
+   "query": "pb:Milan Italy"
+  },
+  {
+   "file": "pixabay-41342.mp4",
+   "url": "https://pixabay.com/videos/id-41342/",
+   "author": "BuonoDelTesoro",
+   "w": 1920,
+   "h": 1080,
+   "dur": 8,
+   "query": "pb:Milan Italy"
+  },
+  {
+   "file": "pixabay-118238.mp4",
+   "url": "https://pixabay.com/videos/id-118238/",
+   "author": "Kmeel_com",
+   "w": 3840,
+   "h": 2160,
+   "dur": 9,
+   "query": "pb:Milan cathedral"
+  },
+  {
+   "file": "pexels-32697846.mp4",
+   "url": "https://www.pexels.com/video/charming-street-scene-in-milan-s-historic-district-32697846/",
+   "author": "Earth Photart",
+   "w": 1280,
+   "h": 720,
+   "dur": 6,
+   "query": "Brera district Milan street"
+  },
+  {
+   "file": "pexels-19570019.mp4",
+   "url": "https://www.pexels.com/video/the-building-where-the-apartment-is-located-19570019/",
+   "author": "Kmeel.com Videos",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "Brera district Milan street"
+  },
+  {
+   "file": "pexels-29310298.mp4",
+   "url": "https://www.pexels.com/video/iconic-yellow-tram-in-milan-city-street-29310298/",
+   "author": "Marian Croitoru",
+   "w": 720,
+   "h": 1280,
+   "dur": 7,
+   "query": "Milan tram street"
+  },
+  {
+   "file": "pexels-36840753.mp4",
+   "url": "https://www.pexels.com/video/vibrant-milan-street-with-iconic-trams-36840753/",
+   "author": "Jesús Agudelo Martínez",
+   "w": 1280,
+   "h": 720,
+   "dur": 13,
+   "query": "Milan tram street"
+  },
+  {
+   "file": "pexels-31849641.mp4",
+   "url": "https://www.pexels.com/video/rainy-day-tram-ride-in-historic-european-city-31849641/",
+   "author": "ivan Perezzz",
+   "w": 720,
+   "h": 1280,
+   "dur": 12,
+   "query": "Milan tram street"
+  },
+  {
+   "file": "pexels-36210185.mp4",
+   "url": "https://www.pexels.com/video/gothic-architecture-of-milan-cathedral-36210185/",
+   "author": "Earth Photart",
+   "w": 720,
+   "h": 1280,
+   "dur": 16,
+   "query": "Last Supper Leonardo church Milan"
+  }
+ ]
+}
