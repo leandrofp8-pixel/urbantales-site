@@ -1,0 +1,167 @@
+{
+ "slug": "days-copenhagen",
+ "landmark": "Copenhagen · 3 days",
+ "city": "Copenhagen",
+ "series": "days",
+ "hook_style": "time",
+ "hook_type": "own_story",
+ "story": "The Little Mermaid before the tour buses, the royal guard change at Amalienborg at noon, then Nyhavn; the Round Tower and Rosenborg by time slot; Christiansborg, the National Museum and Tivoli at dusk (it closes between seasons).",
+ "sources": [
+  "https://kongehuset.dk/en/palaces-and-the-royal-yacht/changing-of-the-guard",
+  "https://kongernessamling.dk/en/amalienborg/palacesquare",
+  "https://www.european-traveler.com/denmark/visit-the-rosenborg-castle-with-danish-crown-jewels-in-copenhagen",
+  "https://copenhagencard.com/attractions/691",
+  "https://tivoli.dk/en/praktisk/aabningstider",
+  "https://www.copenhagentourism.org/little-mermaid-statue-copenhagen/",
+  "https://kbhmuseer.dk/en/museum/the-round-tower/",
+  "https://www.visitcopenhagen.com/copenhagen/planning/tower-christiansborg-palace-gdk917422",
+  "https://www.visitcopenhagen.com/copenhagen/activities/15-must-sees-copenhagen-c"
+ ],
+ "week": "2026-12-26",
+ "created": "2026-12-26T11:14",
+ "media_sha": "e5249e39343bfd72d1ea5ff38f883172caec2fb8",
+ "ig_lang": "en",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=d0d004a4-fe1d-4f4c-997b-0bd8534c0a2b&lang=en",
+  "bundle": "d0d004a4-fe1d-4f4c-997b-0bd8534c0a2b",
+  "lang": "en"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/e5249e39343bfd72d1ea5ff38f883172caec2fb8/reels/days-copenhagen-en.mp4",
+  "caption": "Be at Amalienborg at noon. Which Copenhagen spot would you go back to tomorrow? 👇\n\nThree days that beat the crowds: the Little Mermaid before the tour buses, the royal guard at 12 every day, a booked time slot for Rosenborg, and Tivoli at dusk (check its calendar: it closes between seasons).\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#copenhagen #denmark #nyhavn #traveltips #urbantales",
+  "dm": "Day 1: Little Mermaid (early) → Kastellet → Gefion Fountain → Amalienborg at 12 for the guard → Nyhavn\nDay 2: Church of Our Lady → Round Tower → Botanical Garden → Rosenborg Castle → King's Garden → David Collection → SMK\nDay 3: Christiansborg Palace → National Museum → Glyptotek → City Hall Square → Tivoli Gardens at dusk\nTip: Tivoli closes between seasons, so check its calendar before you choose dates."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/e5249e39343bfd72d1ea5ff38f883172caec2fb8/reels/days-copenhagen-es.mp4",
+  "caption": "Llega a Amalienborg a mediodía. ¿Qué lugar de Copenhague repetirías mañana? 👇\n\nTres días para ganarle a las multitudes: La Sirenita antes de los autobuses, la guardia real a las 12 todos los días, Rosenborg con horario reservado y Tivoli al anochecer (revisa su calendario: cierra entre temporadas).\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#copenhague #dinamarca #nyhavn #tipsdeviaje #urbantales",
+  "dm": "Día 1: La Sirenita (temprano) → Kastellet → Fuente de Gefion → Amalienborg a las 12 por la guardia → Nyhavn\nDía 2: Iglesia de Nuestra Señora → Torre Redonda → Jardín Botánico → Castillo de Rosenborg → Jardín del Rey → Colección David → SMK\nDía 3: Palacio de Christiansborg → Museo Nacional → Gliptoteca → Plaza del Ayuntamiento → Tivoli al anochecer\nTip: Tivoli cierra entre temporadas; revisa su calendario antes de elegir fechas."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-32209105.mp4",
+   "url": "https://www.pexels.com/video/scenic-copenhagen-waterfront-architecture-32209105/",
+   "author": "Travel with  Lenses",
+   "w": 720,
+   "h": 1280,
+   "dur": 11,
+   "query": "Little Mermaid Copenhagen"
+  },
+  {
+   "file": "pexels-30170394.mp4",
+   "url": "https://www.pexels.com/video/scenic-nyhavn-in-copenhagen-denmark-30170394/",
+   "author": "Efrem  Efre",
+   "w": 720,
+   "h": 1280,
+   "dur": 9,
+   "query": "Copenhagen Nyhavn"
+  },
+  {
+   "file": "pexels-34929442.mp4",
+   "url": "https://www.pexels.com/video/royal-guard-marching-band-in-formation-34929442/",
+   "author": "Pablo",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "Amalienborg Copenhagen guard"
+  },
+  {
+   "file": "pexels-34650669.mp4",
+   "url": "https://www.pexels.com/video/royal-guard-marching-in-copenhagen-streets-34650669/",
+   "author": "Martin Doyle",
+   "w": 720,
+   "h": 1280,
+   "dur": 27,
+   "query": "Amalienborg Copenhagen guard"
+  },
+  {
+   "file": "pexels-37719726.mp4",
+   "url": "https://www.pexels.com/video/charming-couples-at-rosenborg-castle-copenhagen-37719726/",
+   "author": "Mathias Bruun Nielsen",
+   "w": 1280,
+   "h": 720,
+   "dur": 8,
+   "query": "Kastellet Copenhagen"
+  },
+  {
+   "file": "pexels-18309899.mp4",
+   "url": "https://www.pexels.com/video/the-building-where-the-hotel-is-located-18309899/",
+   "author": "MetaX Studios",
+   "w": 720,
+   "h": 1280,
+   "dur": 8,
+   "query": "Rosenborg castle Copenhagen"
+  },
+  {
+   "file": "pexels-6208072.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-a-city-6208072/",
+   "author": "Nadezhda Moryak",
+   "w": 720,
+   "h": 1280,
+   "dur": 15,
+   "query": "Copenhagen Round Tower Rundetaarn"
+  },
+  {
+   "file": "pexels-20331882.mp4",
+   "url": "https://www.pexels.com/video/a-city-with-a-large-church-and-a-bus-20331882/",
+   "author": "Peace Panda",
+   "w": 720,
+   "h": 1280,
+   "dur": 10,
+   "query": "Copenhagen Round Tower Rundetaarn"
+  },
+  {
+   "file": "pexels-17870684.mp4",
+   "url": "https://www.pexels.com/video/a-street-with-yellow-buildings-and-people-riding-bikes-17870684/",
+   "author": "Alexis B",
+   "w": 1280,
+   "h": 720,
+   "dur": 30,
+   "query": "Copenhagen Christiansborg"
+  },
+  {
+   "file": "pexels-32106254.mp4",
+   "url": "https://www.pexels.com/video/relaxing-stroll-in-kongens-have-copenhagen-32106254/",
+   "author": "Mathias Bruun Nielsen",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "Copenhagen botanical garden"
+  },
+  {
+   "file": "pixabay-27312.mp4",
+   "url": "https://pixabay.com/videos/id-27312/",
+   "author": "dianakuehn30010",
+   "w": 1920,
+   "h": 1080,
+   "dur": 16,
+   "query": "pb:Little Mermaid Copenhagen"
+  },
+  {
+   "file": "pixabay-85784.mp4",
+   "url": "https://pixabay.com/videos/id-85784/",
+   "author": "juwelfahim480",
+   "w": 3840,
+   "h": 2160,
+   "dur": 14,
+   "query": "pb:Copenhagen Denmark"
+  },
+  {
+   "file": "pexels-32209107.mp4",
+   "url": "https://www.pexels.com/video/charming-nyhavn-waterfront-in-copenhagen-32209107/",
+   "author": "Travel with  Lenses",
+   "w": 720,
+   "h": 1280,
+   "dur": 18,
+   "query": "Copenhagen canal boat Christianshavn"
+  },
+  {
+   "file": "pexels-26292012.mp4",
+   "url": "https://www.pexels.com/video/a-boat-is-traveling-down-a-canal-in-a-city-26292012/",
+   "author": "Japanese girl  in europe",
+   "w": 720,
+   "h": 1280,
+   "dur": 23,
+   "query": "Copenhagen canal boat Christianshavn"
+  }
+ ]
+}
