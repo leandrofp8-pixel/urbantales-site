@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Listen Together on Urban Tales</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <meta property="og:title" content="Listen to the city together on Urban Tales">
+  <meta property="og:description" content="Same story, same moment, in everyone's headphones.">
+  <meta property="og:image" content="https://urbantales.net/together-invite.jpg">
+  <!-- Listen together invite (28 Dec 2026). The app shares https://urbantales.net/together?code=ABC123&name=Ana&lang=es.
+       With the app installed this page opens urbantales://together?code=...; without it, it shows the code and the
+       store buttons. The code is only useful near the host, so it's fine in the URL. -->
+  <style>
+    :root { --bg: #F7F1E8; --card: #FFFFFF; --ink: #221F1C; --muted: #6B6259; --line: #EDE7DE; --accent: #FF6B35; --accent-dark: #E2582B; --soft: #F5F1EB; }
+    * { box-sizing: border-box; }
+    body { background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin: 0; }
+    .page { min-height: 100vh; display: flex; justify-content: center; align-items: flex-start; padding: 0 0 32px; }
+    .card { width: 100%; max-width: 440px; background: var(--card); min-height: 100vh; box-shadow: 0 0 40px rgba(60,35,10,.08); }
+    @media (min-width: 480px) { .page { padding: 32px 16px; align-items: center; } .card { min-height: 0; border-radius: 28px; overflow: hidden; } }
+    .hero { position: relative; aspect-ratio: 1 / .78; background: var(--soft) url('together-invite.jpg') center 60% / cover no-repeat; }
+    .hero::after { content: ""; position: absolute; inset: auto 0 0; height: 45%; background: linear-gradient(to top, #fff 6%, rgba(255,255,255,.65) 45%, rgba(255,255,255,0)); }
+    .brand { position: absolute; top: 14px; left: 14px; display: flex; align-items: center; gap: 8px; background: rgba(20,16,12,.55); color: #fff;
+             border-radius: 999px; padding: 6px 12px 6px 6px; font-size: 13px; font-weight: 700; z-index: 1; }
+    .brand img { width: 24px; height: 24px; border-radius: 7px; }
+    .body { padding: 0 24px 28px; margin-top: -30px; position: relative; z-index: 1; }
+    h1 { font-size: 26px; line-height: 1.15; letter-spacing: -.4px; margin: 0 0 8px; text-wrap: balance; }
+    .sub { color: var(--muted); font-size: 15px; line-height: 1.45; margin: 0 0 20px; }
+    .open { display: block; width: 100%; padding: 16px; background: var(--accent); color: #fff; font-size: 17px; font-weight: 800;
+            border-radius: 14px; text-align: center; text-decoration: none; box-shadow: 0 8px 18px rgba(255,107,53,.3); }
+    .open:hover { background: var(--accent-dark); }
+    .codebox { margin-top: 18px; background: var(--soft); border-radius: 16px; padding: 14px; text-align: center; }
+    .codebox .lbl { font-size: 12px; font-weight: 700; letter-spacing: .8px; text-transform: uppercase; color: var(--muted); }
+    .code { display: flex; justify-content: center; gap: 5px; margin-top: 8px; }
+    .code span { width: 38px; height: 46px; border-radius: 10px; background: #fff; display: grid; place-items: center; font-size: 21px; font-weight: 800; }
+    .code span.gap { width: 6px; background: none; }
+    .codebox .how { font-size: 13px; color: var(--muted); margin: 10px 0 0; line-height: 1.4; }
+    .divider { font-size: 13px; color: var(--muted); margin: 22px 0 10px; text-align: center; }
+    .store-row { display: flex; gap: 10px; }
+    .store-btn { flex: 1; padding: 12px 8px; background: var(--ink); color: #fff; border-radius: 12px; font-size: 14px; font-weight: 700;
+                 text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 7px; }
+    .store-btn svg { width: 17px; height: 17px; fill: currentColor; flex-shrink: 0; }
+    .near { display: flex; gap: 10px; align-items: flex-start; margin-top: 20px; font-size: 13px; color: var(--muted); line-height: 1.4; }
+    .near b { color: var(--ink); }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="card">
+      <div class="hero" role="img" aria-label="Friends looking over the old town of Cusco">
+        <div class="brand"><img src="icon.png" alt="">Urban Tales</div>
+      </div>
+      <div class="body">
+        <h1 id="t-title">You're invited to listen together</h1>
+        <p class="sub" id="t-sub">Hear the same stories at the same moment, each in your own headphones.</p>
+        <a class="open" id="open-btn" href="urbantales://together">Join in Urban Tales</a>
+
+        <div class="codebox" id="codebox" hidden>
+          <div class="lbl" id="t-code-lbl">Invite code</div>
+          <div class="code" id="code"></div>
+          <p class="how" id="t-how">After installing, open the app, tap Listen together and enter this code.</p>
+        </div>
+
+        <div class="divider" id="t-divider">Don't have the app yet?</div>
+        <div class="store-row">
+          <a class="store-btn" href="https://apps.apple.com/app/id6760130598" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            App Store
+          </a>
+          <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.urbantales.app" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.18 23.76c.28.15.6.15.88.02l11.65-6.64-2.55-2.55L3.18 23.76zm-1.14-20.2C1.73 3.93 1.5 4.35 1.5 4.89v14.22c0 .54.23.96.54 1.32l.06.06 7.97-7.97v-.19L2.04 3.56zm16.84 8.73l-2.25-1.28-2.84 2.84 2.84 2.84 2.26-1.29c.64-.37.64-.97 0-1.34l-.01.03zM4.07.25l12.89 7.34-2.55 2.55L4.07.25z"/></svg>
+            Google Play
+          </a>
+        </div>
+        <div class="near"><span aria-hidden="true">📍</span><span id="t-near">You need to be near the person who invited you to join.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    var STRINGS = {
+      en: { title: function (n) { return n ? n + ' invited you to listen together' : "You're invited to listen together"; },
+            sub: 'Hear the same stories about the city at the same moment, each in your own headphones.',
+            open: 'Join in Urban Tales', lbl: 'Invite code', how: 'After installing, open the app, tap Listen together and enter this code.',
+            divider: "Don't have the app yet?", near: function (n) { return 'You need to be near ' + (n || 'the person who invited you') + ' to join.'; } },
+      es: { title: function (n) { return n ? n + ' te invitó a escuchar juntos' : 'Te invitaron a escuchar juntos'; },
+            sub: 'Escuchen las mismas historias de la ciudad al mismo tiempo, cada uno en sus audífonos.',
+            open: 'Unirme en Urban Tales', lbl: 'Código de invitación', how: 'Después de instalarla, abre la app, toca Escuchar juntos y escribe este código.',
+            divider: '¿Todavía no tienes la app?', near: function (n) { return 'Tienes que estar cerca de ' + (n || 'quien te invitó') + ' para unirte.'; } },
+      'es-ES': { title: function (n) { return n ? n + ' te ha invitado a escuchar juntos' : 'Te han invitado a escuchar juntos'; },
+            sub: 'Escuchad las mismas historias de la ciudad a la vez, cada uno con sus auriculares.',
+            open: 'Unirme en Urban Tales', lbl: 'Código de invitación', how: 'Después de instalarla, abre la app, pulsa Escuchar juntos y escribe este código.',
+            divider: '¿Aún no tienes la app?', near: function (n) { return 'Tienes que estar cerca de ' + (n || 'quien te ha invitado') + ' para unirte.'; } },
+      pt: { title: function (n) { return n ? n + ' convidou você para ouvir junto' : 'Você foi convidado para ouvir junto'; },
+            sub: 'Ouçam as mesmas histórias da cidade ao mesmo tempo, cada um no seu fone.',
+            open: 'Entrar no Urban Tales', lbl: 'Código do convite', how: 'Depois de instalar, abra o app, toque em Ouvir juntos e digite este código.',
+            divider: 'Ainda não tem o app?', near: function (n) { return 'Você precisa estar perto de ' + (n || 'quem te convidou') + ' para entrar.'; } },
+      fr: { title: function (n) { return n ? n + ' vous invite à écouter ensemble' : 'Vous êtes invité à écouter ensemble'; },
+            sub: 'Écoutez les mêmes histoires de la ville au même moment, chacun dans ses écouteurs.',
+            open: 'Rejoindre dans Urban Tales', lbl: "Code d'invitation", how: "Après l'installation, ouvrez l'app, touchez Écouter ensemble et saisissez ce code.",
+            divider: "Vous n'avez pas encore l'app ?", near: function (n) { return 'Vous devez être près de ' + (n || 'la personne qui vous invite') + ' pour rejoindre.'; } },
+      de: { title: function (n) { return n ? n + ' lädt dich zum gemeinsamen Hören ein' : 'Du bist zum gemeinsamen Hören eingeladen'; },
+            sub: 'Hört dieselben Geschichten über die Stadt im selben Moment, jeder mit seinen eigenen Kopfhörern.',
+            open: 'In Urban Tales beitreten', lbl: 'Einladungscode', how: 'Öffne nach der Installation die App, tippe auf Gemeinsam hören und gib diesen Code ein.',
+            divider: 'Noch keine App?', near: function (n) { return 'Du musst in der Nähe von ' + (n || 'der einladenden Person') + ' sein, um beizutreten.'; } },
+      it: { title: function (n) { return n ? n + ' ti ha invitato ad ascoltare insieme' : 'Sei invitato ad ascoltare insieme'; },
+            sub: 'Ascoltate le stesse storie della città nello stesso momento, ognuno nelle proprie cuffie.',
+            open: 'Unisciti in Urban Tales', lbl: 'Codice invito', how: "Dopo l'installazione, apri l'app, tocca Ascoltare insieme e inserisci questo codice.",
+            divider: "Non hai ancora l'app?", near: function (n) { return 'Devi essere vicino a ' + (n || 'chi ti ha invitato') + ' per unirti.'; } },
+      ja: { title: function (n) { return n ? n + 'さんから「一緒に聴く」への招待' : '「一緒に聴く」への招待'; },
+            sub: '同じ街の物語を、同じ瞬間に、それぞれのイヤホンで。',
+            open: 'Urban Tales で参加', lbl: '招待コード', how: 'インストール後、アプリで「一緒に聴く」をタップしてこのコードを入力してください。',
+            divider: 'まだアプリをお持ちでない方は', near: function (n) { return '参加するには' + (n ? n + 'さん' : '招待した人') + 'の近くにいる必要があります。'; } },
+      ko: { title: function (n) { return n ? n + '님이 함께 듣기에 초대했어요' : '함께 듣기에 초대받았어요'; },
+            sub: '같은 도시 이야기를 같은 순간에, 각자의 이어폰으로 들어요.',
+            open: 'Urban Tales에서 참여하기', lbl: '초대 코드', how: '설치 후 앱에서 함께 듣기를 누르고 이 코드를 입력하세요.',
+            divider: '아직 앱이 없으신가요?', near: function (n) { return '참여하려면 ' + (n ? n + '님' : '초대한 사람') + ' 근처에 있어야 해요.'; } }
+    };
+    function lang(p) {
+      var want = p.get('lang') || navigator.language || 'en';
+      if (STRINGS[want]) return want;
+      var base = want.split('-')[0].toLowerCase();
+      return STRINGS[base] ? base : 'en';
+    }
+    var p = new URLSearchParams(location.search);
+    var code = (p.get('code') || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
+    var name = (p.get('name') || '').replace(/[<>]/g, '').slice(0, 40);
+    var L = lang(p), s = STRINGS[L];
+    document.documentElement.lang = L;
+    document.getElementById('t-title').textContent = s.title(name);
+    document.getElementById('t-sub').textContent = s.sub;
+    document.getElementById('t-code-lbl').textContent = s.lbl;
+    document.getElementById('t-how').textContent = s.how;
+    document.getElementById('t-divider').textContent = s.divider;
+    document.getElementById('t-near').textContent = s.near(name);
+    var deepLink = code.length === 6 ? 'urbantales://together?code=' + code : 'urbantales://';
+    var btn = document.getElementById('open-btn');
+    btn.textContent = s.open;
+    btn.href = deepLink;
+    if (code.length === 6) {
+      var box = document.getElementById('code');
+      code.split('').forEach(function (ch, i) {
+        if (i === 3) { var g = document.createElement('span'); g.className = 'gap'; box.appendChild(g); }
+        var c = document.createElement('span'); c.textContent = ch; box.appendChild(c);
+      });
+      document.getElementById('codebox').hidden = false;
+      // On a phone, try the app right away; if it isn't installed, the page simply stays.
+      if (/iPhone|iPad|Android/i.test(navigator.userAgent)) setTimeout(function () { location.href = deepLink; }, 300);
+    }
+  </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "884cbcf6aa1245eb8c9201ec24135338"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="store-links.js" defer></script>
+</body>
+</html>
