@@ -1,0 +1,91 @@
+{
+ "slug": "days-cadiz",
+ "landmark": "Cádiz · 2 days",
+ "city": "Cádiz",
+ "series": "days",
+ "hook_style": "save",
+ "hook_type": "own_story",
+ "story": "The old town with Torre Tavira and the cathedral, then a day by the sea ending with sunset at La Caleta.",
+ "sources": [
+  "https://torretavira.com/en/reservas",
+  "https://guias-viajar.com/espana/cadiz-torre-tavira-camara-oscura/",
+  "https://turismo.cadiz.es/es/rutas-y-visitas-en-cadiz/castillo-de-santa-catalina",
+  "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/evento/castillo-de-santa-catalina-cadiz",
+  "https://www.spain.info/es/ruta/que-ver-cadiz-un-dia/"
+ ],
+ "week": "2026-12-30",
+ "created": "2026-12-30T10:39",
+ "media_sha": "5b2cc639cb411393d0621727aeae2d4f29ebfe9a",
+ "ig_lang": "es",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=1fa61ca0-32c5-4ef8-839f-079a814dd074&lang=es",
+  "bundle": "1fa61ca0-32c5-4ef8-839f-079a814dd074",
+  "lang": "es"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/5b2cc639cb411393d0621727aeae2d4f29ebfe9a/reels/days-cadiz-en.mp4",
+  "caption": "Save this before you go to Cádiz. Which corner of Cádiz would you go back to? 👇\n\nTwo days that beat the crowds: book the camera obscura at Torre Tavira ahead, and end at the Castillo de Santa Catalina, which is free, for the sunset over La Caleta.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#cadiz #andalucia #spaintravel #traveltips #urbantales",
+  "dm": "Day 1: Monument to the Constitution of 1812 → Museo de Cádiz → Torre Tavira → Cathedral → Roman Theatre\nDay 2: Parque Genovés → Gran Teatro Falla → Museo de las Cortes → Gadir site → Santa Cueva → Plaza de Mina → Candelaria → Castillo de Santa Catalina\nTip: book your camera obscura session at Torre Tavira ahead."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/5b2cc639cb411393d0621727aeae2d4f29ebfe9a/reels/days-cadiz-es.mp4",
+  "caption": "Guarda esto antes de ir a Cádiz. ¿A qué rincón de Cádiz volverías mañana? 👇\n\nDos días para ganarle a las multitudes: reserva la cámara oscura de la Torre Tavira y termina en el Castillo de Santa Catalina, que es gratis, para ver el atardecer en La Caleta.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#cadiz #andalucia #viajarporespaña #tipsdeviaje #urbantales",
+  "dm": "Día 1: Monumento a la Constitución de 1812 → Museo de Cádiz → Torre Tavira → Catedral → Teatro Romano\nDía 2: Parque Genovés → Gran Teatro Falla → Museo de las Cortes → Yacimiento Gadir → Santa Cueva → Plaza de Mina → Baluarte de la Candelaria → Castillo de Santa Catalina y atardecer en La Caleta\nTip: reserva antes tu sesión de cámara oscura en la Torre Tavira."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-34243513.mp4",
+   "url": "https://www.pexels.com/video/stunning-view-of-cadiz-cathedral-34243513/",
+   "author": "Stephan Leuzinger",
+   "w": 720,
+   "h": 1280,
+   "dur": 14,
+   "query": "Cadiz Spain"
+  },
+  {
+   "file": "pexels-34232287.mp4",
+   "url": "https://www.pexels.com/video/peaceful-coastal-waterscape-with-seagulls-34232287/",
+   "author": "Stephan Leuzinger",
+   "w": 720,
+   "h": 1280,
+   "dur": 19,
+   "query": "La Caleta Cadiz"
+  },
+  {
+   "file": "pexels-34232292.mp4",
+   "url": "https://www.pexels.com/video/scenic-view-of-mediterranean-coastline-34232292/",
+   "author": "Stephan Leuzinger",
+   "w": 720,
+   "h": 1280,
+   "dur": 11,
+   "query": "La Caleta Cadiz"
+  },
+  {
+   "file": "pexels-34232257.mp4",
+   "url": "https://www.pexels.com/video/scenic-marina-view-from-yacht-with-city-background-34232257/",
+   "author": "Stephan Leuzinger",
+   "w": 720,
+   "h": 1280,
+   "dur": 11,
+   "query": "La Caleta Cadiz"
+  },
+  {
+   "file": "pexels-35478984.mp4",
+   "url": "https://www.pexels.com/video/serene-sunset-over-ocean-beach-in-cadiz-35478984/",
+   "author": "Belquior G.",
+   "w": 720,
+   "h": 1280,
+   "dur": 15,
+   "query": "Cadiz beach sunset"
+  },
+  {
+   "file": "pexels-34232279.mp4",
+   "url": "https://www.pexels.com/video/scenic-view-of-historic-stone-fortress-by-the-sea-34232279/",
+   "author": "Stephan Leuzinger",
+   "w": 720,
+   "h": 1280,
+   "dur": 9,
+   "query": "Cadiz castle"
+  }
+ ]
+}
