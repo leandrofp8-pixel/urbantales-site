@@ -1,0 +1,164 @@
+{
+ "slug": "days-washington",
+ "landmark": "Washington · 4 days",
+ "city": "Washington, D.C.",
+ "series": "days",
+ "hook_style": "mistake",
+ "hook_type": "dilemma",
+ "story": "The free places that need a pass booked ahead, across the Capitol, the monuments, the big museums and the White House.",
+ "sources": [
+  "https://airandspace.si.edu/visit/museum-dc/frequently-asked-questions",
+  "https://www.nps.gov/wamo/planyourvisit/fees.htm",
+  "https://visit.archives.gov/visit/tips-guidelines",
+  "https://visit.archives.gov/visit/tickets",
+  "https://nmaahc.si.edu/visit/passes",
+  "https://www.lonelyplanet.com/articles/top-things-to-do-in-washington-dc"
+ ],
+ "week": "2026-12-30",
+ "created": "2026-12-30T10:39",
+ "media_sha": "5b2cc639cb411393d0621727aeae2d4f29ebfe9a",
+ "ig_lang": "en",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=0f8a4b8d-87c8-4fa2-8170-bb530ba1dc13&lang=en",
+  "bundle": "0f8a4b8d-87c8-4fa2-8170-bb530ba1dc13",
+  "lang": "en"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/5b2cc639cb411393d0621727aeae2d4f29ebfe9a/reels/days-washington-en.mp4",
+  "caption": "The Washington mistake: no pass. Four days of museums: smart or a mistake? 👇\n\nFour days that beat the crowds: free timed passes for Air and Space and for African American History, Washington Monument tickets 30 days ahead, and a reserved time at the National Archives.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#washingtondc #dctravel #usatravel #traveltips #urbantales",
+  "dm": "Day 1: Capitol → Botanic Garden → American Indian Museum → Air and Space → National Gallery\nDay 2: Lincoln early → Korean War → MLK → WWII → Jefferson → Washington Monument\nDay 3: American History → Natural History → National Archives → Portrait Gallery\nDay 4: National Mall → Holocaust Museum → African American History → President's Park → Lafayette Square and the White House\nTip: Air and Space and African American History need a free timed pass. Book both before you go."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/5b2cc639cb411393d0621727aeae2d4f29ebfe9a/reels/days-washington-es.mp4",
+  "caption": "El error en Washington: ir sin pase. ¿Cuatro días de museos: inteligente o error? 👇\n\nCuatro días para ganarle a las multitudes: pases gratis con horario para el Museo del Aire y el Espacio y el de Historia Afroamericana, boletos del Monumento a Washington 30 días antes, y hora reservada en los Archivos Nacionales.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#washingtondc #estadosunidos #viajes #tipsdeviaje #urbantales",
+  "dm": "Día 1: Capitolio → Jardín Botánico → Museo del Indígena Americano → Museo del Aire y el Espacio → Galería Nacional\nDía 2: Lincoln temprano → Corea → Martin Luther King → Segunda Guerra Mundial → Jefferson → Monumento a Washington\nDía 3: Historia Americana → Historia Natural → Archivos Nacionales → Galería de Retratos\nDía 4: National Mall → Museo del Holocausto → Historia Afroamericana → Parque del Presidente → Plaza Lafayette y la Casa Blanca\nTip: reserva antes los pases gratis del Museo del Aire y de Historia Afroamericana."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-29188206.mp4",
+   "url": "https://www.pexels.com/video/us-capitol-building-with-dramatic-sky-29188206/",
+   "author": "In Old News LLC",
+   "w": 1280,
+   "h": 720,
+   "dur": 18,
+   "query": "United States Capitol"
+  },
+  {
+   "file": "pexels-29188235.mp4",
+   "url": "https://www.pexels.com/video/iconic-view-of-the-united-states-capitol-29188235/",
+   "author": "In Old News LLC",
+   "w": 1280,
+   "h": 720,
+   "dur": 20,
+   "query": "United States Capitol"
+  },
+  {
+   "file": "pexels-4961476.mp4",
+   "url": "https://www.pexels.com/video/footage-of-a-capitol-building-4961476/",
+   "author": "Carlos Ewing",
+   "w": 1280,
+   "h": 720,
+   "dur": 24,
+   "query": "United States Capitol"
+  },
+  {
+   "file": "pexels-17907934.mp4",
+   "url": "https://www.pexels.com/video/the-white-house-is-surrounded-by-flowers-and-people-17907934/",
+   "author": "Sammy Marrco",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "Washington DC botanic garden"
+  },
+  {
+   "file": "pexels-9472395.mp4",
+   "url": "https://www.pexels.com/video/the-lincoln-memorial-is-a-statue-of-the-president-9472395/",
+   "author": "ara hi",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "query": "Lincoln Memorial"
+  },
+  {
+   "file": "pexels-6935677.mp4",
+   "url": "https://www.pexels.com/video/wide-angle-shot-of-washington-dc-6935677/",
+   "author": "Falk Puschmann",
+   "w": 1280,
+   "h": 720,
+   "dur": 182,
+   "query": "Washington Monument"
+  },
+  {
+   "file": "pexels-16551783.mp4",
+   "url": "https://www.pexels.com/video/washington-dc-monument-16551783/",
+   "author": "yanjun xu",
+   "w": 1280,
+   "h": 720,
+   "dur": 15,
+   "query": "Washington Monument"
+  },
+  {
+   "file": "pexels-29188236.mp4",
+   "url": "https://www.pexels.com/video/serene-view-of-washington-monument-from-park-29188236/",
+   "author": "In Old News LLC",
+   "w": 1280,
+   "h": 720,
+   "dur": 20,
+   "query": "Washington Monument"
+  },
+  {
+   "file": "pexels-29188205.mp4",
+   "url": "https://www.pexels.com/video/iconic-view-of-white-house-on-sunny-day-29188205/",
+   "author": "In Old News LLC",
+   "w": 1280,
+   "h": 720,
+   "dur": 20,
+   "query": "White House Washington"
+  },
+  {
+   "file": "pexels-29188216.mp4",
+   "url": "https://www.pexels.com/video/serene-view-of-the-white-house-lawn-29188216/",
+   "author": "In Old News LLC",
+   "w": 1280,
+   "h": 720,
+   "dur": 20,
+   "query": "White House Washington"
+  },
+  {
+   "file": "pexels-6581019.mp4",
+   "url": "https://www.pexels.com/video/an-empty-road-in-a-city-6581019/",
+   "author": "Kelly",
+   "w": 1280,
+   "h": 720,
+   "dur": 29,
+   "query": "Lafayette Square Washington"
+  },
+  {
+   "file": "pexels-29188212.mp4",
+   "url": "https://www.pexels.com/video/iconic-view-of-washington-monument-reflecting-pool-29188212/",
+   "author": "In Old News LLC",
+   "w": 1280,
+   "h": 720,
+   "dur": 19,
+   "query": "National Mall Washington"
+  },
+  {
+   "file": "pexels-29188232.mp4",
+   "url": "https://www.pexels.com/video/people-enjoying-the-national-mall-washington-dc-29188232/",
+   "author": "In Old News LLC",
+   "w": 1280,
+   "h": 720,
+   "dur": 20,
+   "query": "National Mall Washington"
+  },
+  {
+   "file": "pexels-25751664.mp4",
+   "url": "https://www.pexels.com/video/ducklings-in-washington-dc-25751664/",
+   "author": "Pablo Buendia",
+   "w": 720,
+   "h": 1280,
+   "dur": 14,
+   "query": "National Mall Washington"
+  }
+ ]
+}
