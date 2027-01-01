@@ -6547,7 +6547,12 @@ function renderSettings(data) {
     </div>`;
 
   document.getElementById('settingsForm').innerHTML =
-    `<div style="grid-column:1/-1;font-size:0.78rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;padding-bottom:4px;border-bottom:1px solid var(--border)">Paywall &amp; Access</div>` +
+    `<div style="grid-column:1/-1;font-size:0.78rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;padding-bottom:4px;border-bottom:1px solid var(--border)">New features (app 3.8.0)</div>` +
+    `<div style="grid-column:1/-1;font-size:0.78rem;color:var(--muted)">Off = only admins and test accounts see them. Older app versions never show these, and the recap notification only goes to 3.8.0 phones.</div>` +
+    `<div style="display:flex;flex-direction:column;justify-content:center">${toggle('listen_together_enabled', 'Listen together', s.listen_together_enabled ?? false)}</div>` +
+    `<div style="display:flex;flex-direction:column;justify-content:center">${toggle('trip_recap_enabled', 'Trip recaps', s.trip_recap_enabled ?? false)}</div>` +
+    `<div style="display:flex;flex-direction:column;justify-content:center">${toggle('trip_recap_push_enabled', 'Trip recap notification', s.trip_recap_push_enabled ?? false)}</div>` +
+    `<div style="grid-column:1/-1;font-size:0.78rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;padding-bottom:4px;border-bottom:1px solid var(--border);margin-top:12px">Paywall &amp; Access</div>` +
     field('daily_free_landmark_limit', 'Free Landmarks / Day', 'number', s.daily_free_landmark_limit ?? 3, 'min="0" max="100"') +
     field('day_pass_price_points', 'Day Pass Price (coins)', 'number', s.day_pass_price_points ?? 500, 'min="0"') +
     field('city_unlock_price_points', 'City Unlock Price (coins)', 'number', s.city_unlock_price_points ?? 1000, 'min="0"') +
@@ -6615,6 +6620,9 @@ async function saveSettings() {
     trip_pass_min_days: parseInt(document.getElementById('s_trip_pass_min_days').value),
     trip_pass_max_days: parseInt(document.getElementById('s_trip_pass_max_days').value),
     tours_creation_free: document.getElementById('s_tours_creation_free').checked,
+    listen_together_enabled: document.getElementById('s_listen_together_enabled').checked,
+    trip_recap_enabled: document.getElementById('s_trip_recap_enabled').checked,
+    trip_recap_push_enabled: document.getElementById('s_trip_recap_push_enabled').checked,
     min_reviews_to_show: parseInt(document.getElementById('s_min_reviews_to_show').value),
     must_see_min_rating: parseFloat(document.getElementById('s_must_see_min_rating').value),
     must_see_min_reviews: parseInt(document.getElementById('s_must_see_min_reviews').value),
