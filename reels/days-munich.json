@@ -1,0 +1,173 @@
+{
+ "slug": "days-munich",
+ "landmark": "Munich · 3 days",
+ "city": "Munich",
+ "series": "days",
+ "hook_style": "constraint",
+ "hook_type": "unpopular",
+ "story": "The old town in time for the Glockenspiel, the Eisbach surfers and the English Garden, then the Olympic Park and BMW.",
+ "sources": [
+  "https://www.muenchen.de/en/sights/munich-glockenspiel",
+  "https://www.munichtourism.org/eisbach-surfing/",
+  "https://www.thelocal.de/20260509/surfs-up-again-on-munich-river-after-choppy-year",
+  "https://www.muenchen.de/en/sights/eisbach-surferwelle",
+  "https://bmwgroup-classic.com/en/museum/opening-times.html",
+  "https://www.muenchen.de/en/sights/top-sights-and-attractions-munich"
+ ],
+ "week": "2026-12-30",
+ "created": "2026-12-30T10:39",
+ "media_sha": "5b2cc639cb411393d0621727aeae2d4f29ebfe9a",
+ "ig_lang": "en",
+ "tour": {
+  "share_url": "https://urbantales.net/tour.html?bundle=56e79305-9579-44c3-aad1-98f9fff77826&lang=en",
+  "bundle": "56e79305-9579-44c3-aad1-98f9fff77826",
+  "lang": "en"
+ },
+ "en": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/5b2cc639cb411393d0621727aeae2d4f29ebfe9a/reels/days-munich-en.mp4",
+  "caption": "Only 3 days in Munich? The surf wave beats the beer halls. Agree? 👇\n\nThree days that beat the crowds: Marienplatz at 11 or 12 for the Glockenspiel, the Eisbach surfers for free from the bridge, and the BMW Museum any day but Monday.\n\nUrban Tales plans your trip in a minute and tells you the story of every stop as you walk.\n.\n.\n.\n#munich #germanytravel #bavaria #traveltips #urbantales",
+  "dm": "Day 1: Karlsplatz → St. Michael's → Frauenkirche → Marienplatz at 11 or 12 → Viktualienmarkt → Residenz → Hofgarten → Alte Pinakothek → Siegestor\nDay 2: Deutsches Museum → Odeonsplatz → Eisbach wave → English Garden → Hofbräuhaus at night\nDay 3: Olympiapark → BMW Welt → BMW Museum\nTip: the BMW Museum is closed on Mondays."
+ },
+ "es": {
+  "video": "https://raw.githubusercontent.com/leandrofp8-pixel/urbantales-site/5b2cc639cb411393d0621727aeae2d4f29ebfe9a/reels/days-munich-es.mp4",
+  "caption": "¿Solo 3 días en Múnich? La ola del Eisbach le gana a la cerveza. ¿De acuerdo? 👇\n\nTres días para ganarle a las multitudes: Marienplatz a las 11 o a las 12 para ver el Glockenspiel, los surfistas del Eisbach gratis desde el puente, y el Museo BMW cualquier día menos el lunes.\n\nUrban Tales planea tu viaje en un minuto y te cuenta la historia de cada parada mientras caminas.\n.\n.\n.\n#munich #alemania #viajareuropa #tipsdeviaje #urbantales",
+  "dm": "Día 1: Karlsplatz → San Miguel → Frauenkirche → Marienplatz a las 11 o a las 12 → Viktualienmarkt → Residenz → Hofgarten → Alte Pinakothek → Siegestor\nDía 2: Deutsches Museum → Odeonsplatz → ola del Eisbach → Jardín Inglés → Hofbräuhaus de noche\nDía 3: Parque Olímpico → BMW Welt → Museo BMW\nTip: el Museo BMW cierra los lunes."
+ },
+ "footage_credits": [
+  {
+   "file": "pexels-37585740.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-marienplatz-in-munich-37585740/",
+   "author": "Marlon Castor",
+   "w": 720,
+   "h": 1280,
+   "dur": 9,
+   "query": "Marienplatz Munich"
+  },
+  {
+   "file": "pexels-37584060.mp4",
+   "url": "https://www.pexels.com/video/majestic-view-of-gothic-cathedral-towers-37584060/",
+   "author": "Marlon Castor",
+   "w": 720,
+   "h": 1280,
+   "dur": 9,
+   "query": "Munich Glockenspiel"
+  },
+  {
+   "file": "pexels-28087210.mp4",
+   "url": "https://www.pexels.com/video/a-group-of-people-sitting-on-benches-in-front-of-a-fountain-28087210/",
+   "author": "LATIF  SANI",
+   "w": 720,
+   "h": 1280,
+   "dur": 24,
+   "query": "Munich Glockenspiel"
+  },
+  {
+   "file": "pexels-38739093.mp4",
+   "url": "https://www.pexels.com/video/aerial-view-of-munich-s-iconic-frauenkirche-38739093/",
+   "author": "Marlon Castor",
+   "w": 720,
+   "h": 1280,
+   "dur": 8,
+   "query": "Munich Glockenspiel"
+  },
+  {
+   "file": "pexels-33388113.mp4",
+   "url": "https://www.pexels.com/video/stunning-aerial-view-of-munich-cityscape-33388113/",
+   "author": "Fich View Studio",
+   "w": 1280,
+   "h": 720,
+   "dur": 21,
+   "query": "Munich Residence"
+  },
+  {
+   "file": "pexels-4605084.mp4",
+   "url": "https://www.pexels.com/video/a-low-angle-shot-of-an-architectural-building-4605084/",
+   "author": "ArtHouse Studio",
+   "w": 720,
+   "h": 1280,
+   "dur": 8,
+   "query": "Munich Residence"
+  },
+  {
+   "file": "pexels-33603706.mp4",
+   "url": "https://www.pexels.com/video/luxury-car-passing-historic-statue-in-munich-33603706/",
+   "author": "Kostiantyn Zavhorodnii",
+   "w": 720,
+   "h": 1280,
+   "dur": 6,
+   "query": "Odeonsplatz Munich"
+  },
+  {
+   "file": "pexels-35181373.mp4",
+   "url": "https://www.pexels.com/video/urban-river-surfing-adventure-35181373/",
+   "author": "Alvin David",
+   "w": 720,
+   "h": 1280,
+   "dur": 32,
+   "query": "Eisbach surfing Munich"
+  },
+  {
+   "file": "pexels-37780546.mp4",
+   "url": "https://www.pexels.com/video/exploring-hofgarten-s-iconic-pavilion-in-munich-37780546/",
+   "author": "Levent Yucelman",
+   "w": 1280,
+   "h": 720,
+   "dur": 9,
+   "query": "English Garden Munich"
+  },
+  {
+   "file": "pexels-36130541.mp4",
+   "url": "https://www.pexels.com/video/surfing-in-urban-river-park-during-daylight-36130541/",
+   "author": "Shojol Islam",
+   "w": 720,
+   "h": 1280,
+   "dur": 7,
+   "query": "English Garden Munich"
+  },
+  {
+   "file": "pexels-12511812.mp4",
+   "url": "https://www.pexels.com/video/overflowing-beer-in-bar-12511812/",
+   "author": "Gianluca Filippi",
+   "w": 1280,
+   "h": 720,
+   "dur": 7,
+   "query": "Hofbrauhaus Munich"
+  },
+  {
+   "file": "pexels-35099668.mp4",
+   "url": "https://www.pexels.com/video/bmw-headquarters-tower-in-munich-skyline-35099668/",
+   "author": "Graphicpedia Creative",
+   "w": 1280,
+   "h": 720,
+   "dur": 15,
+   "query": "BMW Welt Munich"
+  },
+  {
+   "file": "pexels-31220571.mp4",
+   "url": "https://www.pexels.com/video/vintage-bmw-car-interior-close-up-shot-31220571/",
+   "author": "Kelly",
+   "w": 1280,
+   "h": 720,
+   "dur": 9,
+   "query": "BMW Welt Munich"
+  },
+  {
+   "file": "pexels-35141426.mp4",
+   "url": "https://www.pexels.com/video/iconic-bmw-headquarters-in-munich-35141426/",
+   "author": "Graphicpedia Creative",
+   "w": 1280,
+   "h": 720,
+   "dur": 8,
+   "query": "BMW Welt Munich"
+  },
+  {
+   "file": "pexels-19315847.mp4",
+   "url": "https://www.pexels.com/video/the-view-from-the-top-of-a-building-with-a-large-dome-19315847/",
+   "author": "Ekam Juneja",
+   "w": 1280,
+   "h": 720,
+   "dur": 19,
+   "query": "Munich aerial"
+  }
+ ]
+}

@@ -2038,7 +2038,21 @@
           </table>
         </div>
       </div>
-    
+
+      <!-- CITY UNLOCK AUDIT (31 Dec 2026) -->
+      <div class="card" id="unlockAuditCard">
+        <div class="card-title">City unlock check
+          <span style="font-size:0.75rem;color:var(--muted);font-weight:400;margin-left:8px">People who bought a city: were any treated as free there? "Charged as free" = stories counted against the free limit in a city they own (last 7 days). "ID didn't match" = stories in an owned city where the city sent didn't match the unlock (last 30 days; fixed 31 Dec by PR #149). No personal details: a short record reference per person.</span>
+        </div>
+        <div id="unlockAuditSummary" class="loading">Loading…</div>
+        <div class="table-wrap" style="margin-top:12px">
+          <table>
+            <thead><tr><th>Ref</th><th>Cities bought</th><th>Affected city</th><th>Stories in owned cities (30d)</th><th>ID didn't match (30d)</th><th>Charged as free (7d)</th></tr></thead>
+            <tbody id="unlockAuditBody"><tr><td colspan="6" class="loading">Loading…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+
       <h2 class="dash-section">Lifetime value <span>net $ per user by sign-up cohort</span></h2>
 
       <div class="card" style="margin-bottom:24px">
@@ -3184,6 +3198,29 @@ async function loadStoreOverview(store) {
 }
 
 // ── Revenue over time (Revenue tab): all-time history with D/W/M ──
+// City unlock check (31 Dec 2026): GET /admin/reports/unlock-audit (backend PR #149), read-only.
+async function loadUnlockAudit() {
+  const sum = document.getElementById('unlockAuditSummary');
+  const body = document.getElementById('unlockAuditBody');
+  try {
+    const d = await api('/admin/reports/unlock-audit');
+    const cities = Object.entries(d.by_city || {}).map(([c, n]) => `${escapeHtml(c)} (${n})`).join(', ');
+    const charged = d.users_charged_free_7d || 0;
+    sum.className = '';
+    sum.innerHTML = `<b style="color:${charged ? 'var(--red, #e5484d)' : 'var(--green, #3fbf6a)'}">${charged} of ${d.users_with_unlocks}</b> people with a city unlock were charged as free in a city they own (last 7 days). `
+      + `${d.users_affected} had at least one mismatch.` + (cities ? ` Cities: ${cities}.` : '');
+    body.innerHTML = (d.rows || []).map(r => `<tr><td><code>${escapeHtml(r.user_ref)}</code></td>`
+      + `<td>${escapeHtml((r.unlocked || []).join(', '))}</td><td>${escapeHtml((r.cities || []).join(', '))}</td>`
+      + `<td>${r.owned_city_listens_30d}</td><td>${r.id_mismatch_30d}</td>`
+      + `<td style="${r.free_in_owned_7d ? 'color:var(--red, #e5484d);font-weight:600' : ''}">${r.free_in_owned_7d}</td></tr>`).join('')
+      || `<tr><td colspan="6" class="loading">Nobody affected.</td></tr>`;
+  } catch (e) {
+    sum.className = 'loading';
+    sum.textContent = 'Could not load the unlock check.';
+    body.innerHTML = `<tr><td colspan="6" class="loading">—</td></tr>`;
+  }
+}
+
 async function loadRevenueHistory() {
   const kpis = document.getElementById('revHistoryKpis');
   const resp = await api('/admin/analytics/revenue?days=3650').catch(() => null);
@@ -3476,6 +3513,7 @@ function showTab(name) {
   if (name === 'revenue' && !_purchasesLoaded) {
     _purchasesLoaded = true;
     loadPurchases(true);
+    loadUnlockAudit();
   }
   if (name === 'profiles' && !_profilesTabLoaded) {
     _profilesTabLoaded = true;
